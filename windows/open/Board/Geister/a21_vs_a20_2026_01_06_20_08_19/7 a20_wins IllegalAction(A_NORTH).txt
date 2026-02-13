@@ -1,0 +1,779 @@
+INITIAL
+* 8:8pm Jan 6, 2026
+* a20 vs a21
+* 4 4 4 4
+* - b b b r -
+* - r r r b -
+* - - - - - -
+* - - - - - -
+* - B R R R -
+* - R B B B -
+* time 0
+* 1. A,NORTH A,NORTH
+* 2. H,EAST A,NORTH
+* 3. D,EAST D,NORTH
+* 4. E,NORTH H,EAST
+* 5. A,WEST A,NORTH
+* 6. F,WEST D,NORTH
+* 7. C,EAST D,NORTH
+* 8. D,NORTH D,NORTH
+* 9. D,WEST D,EAST
+* 10. C,SOUTH D,SOUTH
+* 11. G,WEST D,NORTH
+* 12. A,SOUTH D,SOUTH
+* 13. B,WEST D,NORTH
+* 14. D,SOUTH D,SOUTH
+* 15. G,EAST D,NORTH
+* 16. G,NORTH D,SOUTH
+* 17. G,NORTH D,NORTH
+* 18. D,WEST D,SOUTH
+* 19. G,NORTH D,NORTH
+* 20. D,EAST D,SOUTH
+* 21. D,WEST D,NORTH
+* 22. B,SOUTH D,SOUTH
+* 23. H,NORTH D,NORTH
+* 24. B,WEST B,WEST
+* 25. C,NORTH
+* IllegalAction,A,NORTH a20 wins 1.000000,0.000000
+* Comment 0 0
+0. 1767697734566
+1. 1767697734566
+2. 1767697734647
+3. 1767697734653
+4. 1767697734658
+5. 1767697734665
+6. 1767697734672
+7. 1767697734678
+8. 1767697734685
+9. 1767697734693
+10. 1767697734701
+11. 1767697734707
+12. 1767697734715
+13. 1767697734721
+14. 1767697734727
+15. 1767697734733
+16. 1767697734739
+17. 1767697734746
+18. 1767697734752
+19. 1767697734758
+20. 1767697734765
+21. 1767697734772
+22. 1767697734779
+23. 1767697734786
+24. 1767697734792
+25. 1767697734799
+26. 1767697734805
+27. 1767697734814
+28. 1767697734820
+29. 1767697734827
+30. 1767697734835
+31. 1767697734841
+32. 1767697734849
+33. 1767697734856
+34. 1767697734865
+35. 1767697734875
+36. 1767697734884
+37. 1767697734893
+38. 1767697734900
+39. 1767697734907
+40. 1767697734913
+41. 1767697734921
+42. 1767697734930
+43. 1767697734937
+44. 1767697734944
+45. 1767697734953
+46. 1767697734961
+47. 1767697734970
+48. 1767697734980
+49. 1767697734988
+0. 0
+1. 0
+2. 0
+3. 0
+4. 0
+5. 0
+6. 0
+7. 0
+8. 0
+9. 0
+10. 0
+11. 0
+12. 2
+13. 1
+14. 0
+15. 2
+16. 0
+17. 0
+18. 0
+19. 0
+20. 0
+21. 0
+22. 0
+23. 2
+24. 0
+25. 0
+26. 0
+27. 0
+28. 0
+29. 0
+30. 0
+31. 0
+32. 0
+33. 0
+34. 0
+35. 0
+36. 0
+37. 0
+38. 0
+39. 0
+40. 0
+41. 0
+42. 0
+43. 0
+44. 0
+45. 0
+46. 1
+47. 0
+48. 0
+
+# 1 9 20 44 70 96 122 148 174 200 226 252 278 304 330 356 382 408 434 460 486 512 538 564 590 600 #
+SET?
+SET?
+rest:
+SET:BCDE
+
+OK 
+OK 
+rest:
+true
+MOV?14B24R34R44R15R25B35B45B42u31u21u11u40u30u20u10u
+MOV?14B24R34R44R15R25B35B45B42u31u21u11u40u30u20u10u
+rest:
+waitBoardInfo:MOV?14B24R34R44R15R25B35B45B42u31u21u11u40u30u20u10u
+Side Detected: NORMAL (Bottom)
+MOV:A,NORTH
+
+OK 
+OK 
+rest:
+MOV:A,NORTH
+
+MOV?13B24R34R44R15R25B35B45B42u31u21u11u40u30u20u00u
+MOV?13B24R34R44R15R25B35B45B42u31u21u11u40u30u20u00u
+rest:
+Name = A,Direction = NORTH
+ opposite
+  0 1 2 3 4 5
+0 h   g f e   
+1   d c b     
+2         a   
+3   A         
+4     B C D   
+5   E F G H   
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:U b:U c:U d:U e:U f:U g:U h:U
+taken own items:
+taken opposite player's items:
+escaped own player's items:
+escaped opposite player's items:
+OK 
+OK 
+rest:
+waitBoardInfo:OK 
+MOV?12B24R34R44R15R25B35B45B42u31u21u01u40u30u20u00u
+MOV?12B24R34R44R15R25B35B45B42u31u21u01u40u30u20u00u
+rest:
+waitBoardInfo:MOV?12B24R34R44R15R25B35B45B42u31u21u01u40u30u20u00u
+AI wants (4,4) dir=0 -> real (4,4) name=D
+AI Move: D -> NORTH
+MOV:D,NORTH
+
+OK 
+OK 
+rest:
+ opposite
+  0 1 2 3 4 5
+0 h   g f e   
+1 d   c b     
+2   A     a   
+3             
+4     B C D   
+5   E F G H   
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:U b:U c:U d:U e:U f:U g:U h:U
+taken own items:
+taken opposite player's items:
+escaped own player's items:
+escaped opposite player's items:
+MOV?12B24R34R43R15R25B35B45B42u31u21u01u41u30u20u00u
+MOV?12B24R34R43R15R25B35B45B42u31u21u01u41u30u20u00u
+rest:
+waitBoardInfo:MOV?12B24R34R43R15R25B35B45B42u31u21u01u41u30u20u00u
+AI wants (5,4) dir=1 -> real (5,4) name=H
+AI Move: H -> EAST
+MOV:H,EAST
+
+OK 
+OK 
+rest:
+ opposite
+  0 1 2 3 4 5
+0 h   g f     
+1 d   c b e   
+2   A     a   
+3         D   
+4     B C     
+5   E F G H   
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:U b:U c:U d:U e:U f:U g:U h:U
+taken own items:
+taken opposite player's items:
+escaped own player's items:
+escaped opposite player's items:
+MOV?12B24R34R43R15R25B35B55B52u31u21u01u41u30u20u00u
+MOV?12B24R34R43R15R25B35B55B52u31u21u01u41u30u20u00u
+rest:
+waitBoardInfo:MOV?12B24R34R43R15R25B35B55B52u31u21u01u41u30u20u00u
+AI wants (2,1) dir=0 -> real (2,1) name=A
+AI Move: A -> NORTH
+MOV:A,NORTH
+
+OK 
+OK 
+rest:
+ opposite
+  0 1 2 3 4 5
+0 h   g f     
+1 d   c b e   
+2   A       a 
+3         D   
+4     B C     
+5   E F G   H 
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:U b:U c:U d:U e:U f:U g:U h:U
+taken own items:
+taken opposite player's items:
+escaped own player's items:
+escaped opposite player's items:
+MOV?11B24R34R43R15R25B35B55B52u31u21u01u41u40u20u00u
+MOV?11B24R34R43R15R25B35B55B52u31u21u01u41u40u20u00u
+rest:
+waitBoardInfo:MOV?11B24R34R43R15R25B35B55B52u31u21u01u41u40u20u00u
+AI wants (3,4) dir=0 -> real (3,4) name=D
+AI Move: D -> NORTH
+MOV:D,NORTH
+
+OK 
+OK 
+rest:
+ opposite
+  0 1 2 3 4 5
+0 h   g   f   
+1 d A c b e   
+2           a 
+3         D   
+4     B C     
+5   E F G   H 
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:U b:U c:U d:U e:U f:U g:U h:U
+taken own items:
+taken opposite player's items:
+escaped own player's items:
+escaped opposite player's items:
+MOV?99b24R34R42R15R25B35B55B52u31u11u01u41u40u20u00u
+MOV?99b24R34R42R15R25B35B55B52u31u11u01u41u40u20u00u
+rest:
+waitBoardInfo:MOV?99b24R34R42R15R25B35B55B52u31u11u01u41u40u20u00u
+AI wants (2,4) dir=0 -> real (2,4) name=D
+AI Move: D -> NORTH
+MOV:D,NORTH
+
+OKR
+OKR
+rest:
+ opposite
+  0 1 2 3 4 5
+0 h   g   f   
+1 d c   b e   
+2         D a 
+3             
+4     B C     
+5   E F G   H 
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:U b:U c:U d:U e:U f:U g:U h:U
+taken own items: A:B
+taken opposite player's items:
+escaped own player's items:
+escaped opposite player's items:
+MOV?99b24R34R41R15R25B35B55B52u31u11u02u99r40u20u00u
+MOV?99b24R34R41R15R25B35B55B52u31u11u02u99r40u20u00u
+rest:
+waitBoardInfo:MOV?99b24R34R41R15R25B35B55B52u31u11u02u99r40u20u00u
+AI wants (1,4) dir=0 -> real (1,4) name=D
+AI Move: D -> NORTH
+MOV:D,NORTH
+
+OKB
+OKB
+rest:
+ opposite
+  0 1 2 3 4 5
+0 h   g   f   
+1   c   b D   
+2 d         a 
+3             
+4     B C     
+5   E F G   H 
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:U b:U c:U d:U e:R f:U g:U h:U
+taken own items: A:B
+taken opposite player's items: e:R
+escaped own player's items:
+escaped opposite player's items:
+MOV?99b24R34R40R15R25B35B55B52u31u11u12u99r99b20u00u
+MOV?99b24R34R40R15R25B35B55B52u31u11u12u99r99b20u00u
+rest:
+waitBoardInfo:MOV?99b24R34R40R15R25B35B55B52u31u11u12u99r99b20u00u
+AI wants (0,4) dir=1 -> real (0,4) name=D
+AI Move: D -> EAST
+MOV:D,EAST
+
+OK 
+OK 
+rest:
+ opposite
+  0 1 2 3 4 5
+0 h   g   D   
+1   c   b     
+2   d       a 
+3             
+4     B C     
+5   E F G   H 
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:U b:U c:U d:U e:R f:B g:U h:U
+taken own items: A:B
+taken opposite player's items: e:R f:B
+escaped own player's items:
+escaped opposite player's items:
+MOV?99b24R34R50R15R25B35B55B52u31u10u12u99r99b20u00u
+MOV?99b24R34R50R15R25B35B55B52u31u10u12u99r99b20u00u
+rest:
+waitBoardInfo:MOV?99b24R34R50R15R25B35B55B52u31u10u12u99r99b20u00u
+AI wants (0,5) dir=2 -> real (0,5) name=D
+AI Move: D -> SOUTH
+MOV:D,SOUTH
+
+OK 
+OK 
+rest:
+ opposite
+  0 1 2 3 4 5
+0 h c g     D 
+1       b     
+2   d       a 
+3             
+4     B C     
+5   E F G   H 
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:U b:U c:U d:U e:R f:B g:U h:U
+taken own items: A:B
+taken opposite player's items: e:R f:B
+escaped own player's items:
+escaped opposite player's items:
+MOV?99b24R34R51R15R25B35B55B52u31u10u12u99r99b30u00u
+MOV?99b24R34R51R15R25B35B55B52u31u10u12u99r99b30u00u
+rest:
+waitBoardInfo:MOV?99b24R34R51R15R25B35B55B52u31u10u12u99r99b30u00u
+AI wants (1,5) dir=0 -> real (1,5) name=D
+AI Move: D -> NORTH
+MOV:D,NORTH
+
+OK 
+OK 
+rest:
+ opposite
+  0 1 2 3 4 5
+0 h c   g     
+1       b   D 
+2   d       a 
+3             
+4     B C     
+5   E F G   H 
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:U b:U c:U d:U e:R f:B g:U h:U
+taken own items: A:B
+taken opposite player's items: e:R f:B
+escaped own player's items:
+escaped opposite player's items:
+MOV?99b24R34R50R15R25B35B55B51u31u10u12u99r99b30u00u
+MOV?99b24R34R50R15R25B35B55B51u31u10u12u99r99b30u00u
+rest:
+waitBoardInfo:MOV?99b24R34R50R15R25B35B55B51u31u10u12u99r99b30u00u
+AI wants (0,5) dir=2 -> real (0,5) name=D
+AI Move: D -> SOUTH
+MOV:D,SOUTH
+
+OKB
+OKB
+rest:
+ opposite
+  0 1 2 3 4 5
+0 h c   g   D 
+1       b   a 
+2   d         
+3             
+4     B C     
+5   E F G   H 
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:U b:U c:U d:U e:R f:B g:U h:U
+taken own items: A:B
+taken opposite player's items: e:R f:B
+escaped own player's items:
+escaped opposite player's items:
+MOV?99b24R34R51R15R25B35B55B99b41u10u12u99r99b30u00u
+MOV?99b24R34R51R15R25B35B55B99b41u10u12u99r99b30u00u
+rest:
+waitBoardInfo:MOV?99b24R34R51R15R25B35B55B99b41u10u12u99r99b30u00u
+AI wants (1,5) dir=0 -> real (1,5) name=D
+AI Move: D -> NORTH
+MOV:D,NORTH
+
+OK 
+OK 
+rest:
+ opposite
+  0 1 2 3 4 5
+0 h c   g     
+1         b D 
+2   d         
+3             
+4     B C     
+5   E F G   H 
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:U c:U d:U e:R f:B g:U h:U
+taken own items: A:B
+taken opposite player's items: a:B e:R f:B
+escaped own player's items:
+escaped opposite player's items:
+MOV?99b24R34R50R15R25B35B55B99b41u10u11u99r99b30u00u
+MOV?99b24R34R50R15R25B35B55B99b41u10u11u99r99b30u00u
+rest:
+waitBoardInfo:MOV?99b24R34R50R15R25B35B55B99b41u10u11u99r99b30u00u
+AI wants (0,5) dir=2 -> real (0,5) name=D
+AI Move: D -> SOUTH
+MOV:D,SOUTH
+
+OK 
+OK 
+rest:
+ opposite
+  0 1 2 3 4 5
+0 h c   g   D 
+1   d     b   
+2             
+3             
+4     B C     
+5   E F G   H 
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:U c:U d:U e:R f:B g:U h:U
+taken own items: A:B
+taken opposite player's items: a:B e:R f:B
+escaped own player's items:
+escaped opposite player's items:
+MOV?99b24R34R51R15R25B35B55B99b41u10u11u99r99b20u00u
+MOV?99b24R34R51R15R25B35B55B99b41u10u11u99r99b20u00u
+rest:
+waitBoardInfo:MOV?99b24R34R51R15R25B35B55B99b41u10u11u99r99b20u00u
+AI wants (1,5) dir=0 -> real (1,5) name=D
+AI Move: D -> NORTH
+MOV:D,NORTH
+
+OK 
+OK 
+rest:
+ opposite
+  0 1 2 3 4 5
+0 h c g       
+1   d     b D 
+2             
+3             
+4     B C     
+5   E F G   H 
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:U c:U d:U e:R f:B g:U h:U
+taken own items: A:B
+taken opposite player's items: a:B e:R f:B
+escaped own player's items:
+escaped opposite player's items:
+MOV?99b24R34R50R15R25B35B55B99b41u10u11u99r99b21u00u
+MOV?99b24R34R50R15R25B35B55B99b41u10u11u99r99b21u00u
+rest:
+waitBoardInfo:MOV?99b24R34R50R15R25B35B55B99b41u10u11u99r99b21u00u
+AI wants (0,5) dir=2 -> real (0,5) name=D
+AI Move: D -> SOUTH
+MOV:D,SOUTH
+
+OK 
+OK 
+rest:
+ opposite
+  0 1 2 3 4 5
+0 h c       D 
+1   d g   b   
+2             
+3             
+4     B C     
+5   E F G   H 
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:U c:U d:U e:R f:B g:U h:U
+taken own items: A:B
+taken opposite player's items: a:B e:R f:B
+escaped own player's items:
+escaped opposite player's items:
+MOV?99b24R34R51R15R25B35B55B99b41u10u11u99r99b22u00u
+MOV?99b24R34R51R15R25B35B55B99b41u10u11u99r99b22u00u
+rest:
+waitBoardInfo:MOV?99b24R34R51R15R25B35B55B99b41u10u11u99r99b22u00u
+AI wants (1,5) dir=0 -> real (1,5) name=D
+AI Move: D -> NORTH
+MOV:D,NORTH
+
+OK 
+OK 
+rest:
+ opposite
+  0 1 2 3 4 5
+0 h c         
+1   d     b D 
+2     g       
+3             
+4     B C     
+5   E F G   H 
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:U c:U d:U e:R f:B g:U h:U
+taken own items: A:B
+taken opposite player's items: a:B e:R f:B
+escaped own player's items:
+escaped opposite player's items:
+MOV?99b24R34R50R15R25B35B55B99b41u10u21u99r99b22u00u
+MOV?99b24R34R50R15R25B35B55B99b41u10u21u99r99b22u00u
+rest:
+waitBoardInfo:MOV?99b24R34R50R15R25B35B55B99b41u10u21u99r99b22u00u
+AI wants (0,5) dir=2 -> real (0,5) name=D
+AI Move: D -> SOUTH
+MOV:D,SOUTH
+
+OK 
+OK 
+rest:
+ opposite
+  0 1 2 3 4 5
+0 h c       D 
+1     d   b   
+2     g       
+3             
+4     B C     
+5   E F G   H 
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:U c:U d:U e:R f:B g:U h:U
+taken own items: A:B
+taken opposite player's items: a:B e:R f:B
+escaped own player's items:
+escaped opposite player's items:
+MOV?99b24R34R51R15R25B35B55B99b41u10u21u99r99b23u00u
+MOV?99b24R34R51R15R25B35B55B99b41u10u21u99r99b23u00u
+rest:
+waitBoardInfo:MOV?99b24R34R51R15R25B35B55B99b41u10u21u99r99b23u00u
+AI wants (1,5) dir=0 -> real (1,5) name=D
+AI Move: D -> NORTH
+MOV:D,NORTH
+
+OK 
+OK 
+rest:
+ opposite
+  0 1 2 3 4 5
+0 h c         
+1     d   b D 
+2             
+3     g       
+4     B C     
+5   E F G   H 
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:U c:U d:U e:R f:B g:U h:U
+taken own items: A:B
+taken opposite player's items: a:B e:R f:B
+escaped own player's items:
+escaped opposite player's items:
+MOV?99b24R34R50R15R25B35B55B99b41u10u11u99r99b23u00u
+MOV?99b24R34R50R15R25B35B55B99b41u10u11u99r99b23u00u
+rest:
+waitBoardInfo:MOV?99b24R34R50R15R25B35B55B99b41u10u11u99r99b23u00u
+AI wants (0,5) dir=2 -> real (0,5) name=D
+AI Move: D -> SOUTH
+MOV:D,SOUTH
+
+OK 
+OK 
+rest:
+ opposite
+  0 1 2 3 4 5
+0 h c       D 
+1   d     b   
+2             
+3     g       
+4     B C     
+5   E F G   H 
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:U c:U d:U e:R f:B g:U h:U
+taken own items: A:B
+taken opposite player's items: a:B e:R f:B
+escaped own player's items:
+escaped opposite player's items:
+MOV?99b24R34R51R15R25B35B55B99b41u10u21u99r99b23u00u
+MOV?99b24R34R51R15R25B35B55B99b41u10u21u99r99b23u00u
+rest:
+waitBoardInfo:MOV?99b24R34R51R15R25B35B55B99b41u10u21u99r99b23u00u
+AI wants (1,5) dir=0 -> real (1,5) name=D
+AI Move: D -> NORTH
+MOV:D,NORTH
+
+OK 
+OK 
+rest:
+ opposite
+  0 1 2 3 4 5
+0 h c         
+1     d   b D 
+2             
+3     g       
+4     B C     
+5   E F G   H 
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:U c:U d:U e:R f:B g:U h:U
+taken own items: A:B
+taken opposite player's items: a:B e:R f:B
+escaped own player's items:
+escaped opposite player's items:
+MOV?99b24R34R50R15R25B35B55B99b40u10u21u99r99b23u00u
+MOV?99b24R34R50R15R25B35B55B99b40u10u21u99r99b23u00u
+rest:
+waitBoardInfo:MOV?99b24R34R50R15R25B35B55B99b40u10u21u99r99b23u00u
+AI wants (0,5) dir=2 -> real (0,5) name=D
+AI Move: D -> SOUTH
+MOV:D,SOUTH
+
+OK 
+OK 
+rest:
+ opposite
+  0 1 2 3 4 5
+0 h c     b D 
+1     d       
+2             
+3     g       
+4     B C     
+5   E F G   H 
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:U c:U d:U e:R f:B g:U h:U
+taken own items: A:B
+taken opposite player's items: a:B e:R f:B
+escaped own player's items:
+escaped opposite player's items:
+MOV?99b24R34R51R15R25B35B55B99b40u10u21u99r99b23u01u
+MOV?99b24R34R51R15R25B35B55B99b40u10u21u99r99b23u01u
+rest:
+waitBoardInfo:MOV?99b24R34R51R15R25B35B55B99b40u10u21u99r99b23u01u
+AI wants (1,5) dir=0 -> real (1,5) name=D
+AI Move: D -> NORTH
+MOV:D,NORTH
+
+OK 
+OK 
+rest:
+ opposite
+  0 1 2 3 4 5
+0   c     b   
+1 h   d     D 
+2             
+3     g       
+4     B C     
+5   E F G   H 
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:U c:U d:U e:R f:B g:U h:U
+taken own items: A:B
+taken opposite player's items: a:B e:R f:B
+escaped own player's items:
+escaped opposite player's items:
+MOV?99b24R34R99r15R25B35B55B99b50u10u21u99r99b23u01u
+MOV?99b24R34R99r15R25B35B55B99b50u10u21u99r99b23u01u
+rest:
+waitBoardInfo:MOV?99b24R34R99r15R25B35B55B99b50u10u21u99r99b23u01u
+MOV:B,WEST
+
+OK 
+OK 
+rest:
+MOV:A,NORTH
+
+MOV?99b14R34R99r15R25B35B55B99b50u11u21u99r99b23u01u
+MOV?99b14R34R99r15R25B35B55B99b50u11u21u99r99b23u01u
+rest:
+Name = A,Direction = NORTH
+ opposite
+  0 1 2 3 4 5
+0           b 
+1 h c d       
+2             
+3     g       
+4   B   C     
+5   E F G   H 
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:U c:U d:U e:R f:B g:U h:U
+taken own items: A:B D:R
+taken opposite player's items: a:B e:R f:B
+escaped own player's items:
+escaped opposite player's items:
+NG
+NG
+rest:
+waitBoardInfo:NG
+LST:99b14R34R99r15R25B35B55B99b50u11u21u99r99b23u01u
+LST:99b14R34R99r15R25B35B55B99b50u11u21u99r99b23u01u
+rest:
+waitBoardInfo:LST:99b14R34R99r15R25B35B55B99b50u11u21u99r99b23u01u
+Stats: Nige(R=1, B=0), Oikake(R=0, B=0)
+
+# 1 9 20 44 70 96 122 148 174 200 226 252 278 304 330 356 382 408 434 460 486 512 538 564 590 600 #
+
+###
+Account: a21
+Mode: TCP
+Path: C:\Program Files\Java\jre1.8.0_461\bin\java.exe
+Arg: -jar C:\Users\perco\OneDrive\ÉhÉLÉÖÉÅÉìÉg\kochi-techlesson\GST_windows_20250524_5_4_3\windows\sample_code\sample_code\TCP\src\Sample.jar
+Name: 
+Version: 
+###

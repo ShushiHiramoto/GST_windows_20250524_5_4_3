@@ -1,0 +1,170 @@
+This is TEMPORARILY file. You can use it for DEBUG.
+* 8:15pm Jan 6, 2026
+* a20 vs a21
+* 4 4 4 4
+* - X X X X -
+* - X X X X -
+* - - - - - -
+* - - - - - -
+* - B R R R -
+* - R B B B -
+* time 0
+* 1. a,SOUTH B,NORTH
+* 2. a,NORTH A,NORTH
+* 3. a,EAST B,NORTH
+* 4. b,EAST B,NORTH
+* 5. b,SOUTH B,WEST
+* 6. g,SOUTH A,NORTH
+* Comment 0 0
+0. 1767698148527
+1. 1767698148527
+2. 1767698148583
+3. 1767698195826
+4. 1767698195835
+5. 1767698259494
+6. 1767698259503
+7. 1767698366539
+8. 1767698366550
+9. 1767698385125
+10. 1767698385132
+11. 1767698412350
+12. 1767698412357
+
+# 1 9 20 44 70 96 106 #
+SET?
+SET?
+rest:
+SET:BCDE
+
+OK 
+OK 
+rest:
+true
+MOV?14B24R34R44R15R25B35B45B42u31u21u11u40u30u20u10u
+MOV?14B24R34R44R15R25B35B45B42u31u21u11u40u30u20u10u
+rest:
+waitBoardInfo:MOV?14B24R34R44R15R25B35B45B42u31u21u11u40u30u20u10u
+Side Detected: NORMAL (Bottom)
+MOV:B,NORTH
+
+OK 
+OK 
+rest:
+MOV:A,NORTH
+
+MOV?14B23R34R44R15R25B35B45B41u31u21u11u40u30u20u10u
+MOV?14B23R34R44R15R25B35B45B41u31u21u11u40u30u20u10u
+rest:
+Name = A,Direction = NORTH
+ opposite
+  0 1 2 3 4 5
+0   h g f e   
+1   d c b a   
+2             
+3     B       
+4   A   C D   
+5   E F G H   
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:U b:U c:U d:U e:U f:U g:U h:U
+taken own items:
+taken opposite player's items:
+escaped own player's items:
+escaped opposite player's items:
+OK 
+OK 
+rest:
+waitBoardInfo:OK 
+MOV?13B23R34R44R15R25B35B45B51u31u21u11u40u30u20u10u
+MOV?13B23R34R44R15R25B35B45B51u31u21u11u40u30u20u10u
+rest:
+waitBoardInfo:MOV?13B23R34R44R15R25B35B45B51u31u21u11u40u30u20u10u
+AI wants (3,2) dir=0 -> real (3,2) name=B
+AI Move: B -> NORTH
+MOV:B,NORTH
+
+OK 
+OK 
+rest:
+ opposite
+  0 1 2 3 4 5
+0   h g f e   
+1   d c b   a 
+2             
+3   A B       
+4       C D   
+5   E F G H   
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:U b:U c:U d:U e:U f:U g:U h:U
+taken own items:
+taken opposite player's items:
+escaped own player's items:
+escaped opposite player's items:
+MOV?13B22R34R44R15R25B35B45B51u41u21u11u40u30u20u10u
+MOV?13B22R34R44R15R25B35B45B51u41u21u11u40u30u20u10u
+rest:
+waitBoardInfo:MOV?13B22R34R44R15R25B35B45B51u41u21u11u40u30u20u10u
+AI wants (2,2) dir=0 -> real (2,2) name=B
+AI Move: B -> NORTH
+MOV:B,NORTH
+
+OKR
+OKR
+rest:
+ opposite
+  0 1 2 3 4 5
+0   h g f e   
+1   d c   b a 
+2     B       
+3   A         
+4       C D   
+5   E F G H   
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:U b:U c:U d:U e:U f:U g:U h:U
+taken own items:
+taken opposite player's items:
+escaped own player's items:
+escaped opposite player's items:
+MOV?13B21R34R44R15R25B35B45B51u42u99r11u40u30u20u10u
+MOV?13B21R34R44R15R25B35B45B51u42u99r11u40u30u20u10u
+rest:
+waitBoardInfo:MOV?13B21R34R44R15R25B35B45B51u42u99r11u40u30u20u10u
+MOV:B,WEST
+
+OKR
+OKR
+rest:
+MOV:A,NORTH
+
+MOV?13B11R34R44R15R25B35B45B51u42u99r99r40u30u21u10u
+MOV?13B11R34R44R15R25B35B45B51u42u99r99r40u30u21u10u
+rest:
+Name = A,Direction = NORTH
+ opposite
+  0 1 2 3 4 5
+0   h   f e   
+1   B g     a 
+2         b   
+3   A         
+4       C D   
+5   E F G H   
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:U b:U c:R d:R e:U f:U g:U h:U
+taken own items:
+taken opposite player's items: c:R d:R
+escaped own player's items:
+escaped opposite player's items:
+
+# 1 9 20 44 70 96 106 #
+
+###
+Account: a21
+Mode: TCP
+Path: C:\Program Files\Java\jre1.8.0_461\bin\java.exe
+Arg: -jar C:\Users\perco\OneDrive\ÉhÉLÉÖÉÅÉìÉg\kochi-techlesson\GST_windows_20250524_5_4_3\windows\sample_code\sample_code\TCP\src\Sample.jar
+Name: 
+Version: 
+###

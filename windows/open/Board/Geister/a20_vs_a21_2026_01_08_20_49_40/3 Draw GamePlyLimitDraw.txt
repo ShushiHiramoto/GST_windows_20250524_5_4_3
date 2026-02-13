@@ -1,0 +1,6043 @@
+INITIAL
+* 8:49pm Jan 8, 2026
+* a20 vs a21
+* 4 4 4 4
+* - b b b r -
+* - r r r b -
+* - - - - - -
+* - - - - - -
+* - B R R R -
+* - R B B B -
+* time 0
+* 1. D,NORTH D,EAST
+* 2. D,SOUTH D,NORTH
+* 3. A,WEST D,NORTH
+* 4. D,NORTH D,NORTH
+* 5. C,EAST D,NORTH
+* 6. B,EAST D,SOUTH
+* 7. F,NORTH D,NORTH
+* 8. B,NORTH D,SOUTH
+* 9. D,EAST D,NORTH
+* 10. D,SOUTH D,SOUTH
+* 11. C,WEST D,NORTH
+* 12. D,SOUTH D,SOUTH
+* 13. H,NORTH D,NORTH
+* 14. B,NORTH D,SOUTH
+* 15. B,NORTH D,NORTH
+* 16. B,NORTH D,SOUTH
+* 17. B,EAST D,NORTH
+* 18. B,SOUTH D,SOUTH
+* 19. G,WEST D,NORTH
+* 20. B,NORTH D,SOUTH
+* 21. E,WEST D,NORTH
+* 22. B,EAST D,WEST
+* 23. G,EAST D,SOUTH
+* 24. H,EAST D,SOUTH
+* 25. B,WEST D,WEST
+* 26. C,NORTH D,WEST
+* 27. F,WEST D,EAST
+* 28. B,WEST C,NORTH
+* 29. H,WEST D,EAST
+* 30. H,WEST D,WEST
+* 31. B,WEST D,NORTH
+* 32. F,WEST D,SOUTH
+* 33. D,WEST C,EAST
+* 34. H,EAST D,SOUTH
+* 35. H,NORTH C,EAST
+* 36. B,EAST H,NORTH
+* 37. D,EAST H,EAST
+* 38. G,EAST H,WEST
+* 39. F,EAST H,SOUTH
+* 40. F,EAST D,WEST
+* 41. B,SOUTH H,WEST
+* 42. F,EAST H,EAST
+* 43. D,NORTH D,WEST
+* 44. F,EAST C,NORTH
+* 45. B,WEST D,SOUTH
+* 46. H,NORTH D,EAST
+* 47. D,NORTH D,SOUTH
+* 48. F,EAST D,EAST
+* 49. B,EAST H,NORTH
+* 50. G,EAST C,SOUTH
+* 51. G,WEST D,NORTH
+* 52. H,NORTH H,EAST
+* 53. H,SOUTH D,SOUTH
+* 54. G,EAST D,NORTH
+* 55. D,NORTH D,SOUTH
+* 56. B,EAST H,WEST
+* 57. F,NORTH H,EAST
+* 58. B,WEST D,EAST
+* 59. D,NORTH C,NORTH
+* 60. D,SOUTH D,WEST
+* 61. F,WEST D,NORTH
+* 62. G,WEST C,WEST
+* 63. H,WEST C,WEST
+* 64. D,SOUTH C,SOUTH
+* 65. F,SOUTH C,EAST
+* 66. D,SOUTH C,EAST
+* 67. H,SOUTH C,NORTH
+* 68. H,EAST H,NORTH
+* 69. H,WEST D,SOUTH
+* 70. B,EAST C,NORTH
+* 71. G,EAST H,SOUTH
+* 72. G,WEST C,WEST
+* 73. F,WEST D,EAST
+* 74. B,NORTH H,SOUTH
+* 75. B,EAST C,SOUTH
+* 76. H,NORTH D,NORTH
+* 77. B,WEST C,SOUTH
+* 78. G,EAST C,WEST
+* 79. B,SOUTH D,WEST
+* 80. B,NORTH C,EAST
+* 81. H,EAST D,EAST
+* 82. B,SOUTH H,WEST
+* 83. D,NORTH D,WEST
+* 84. B,WEST D,NORTH
+* 85. H,NORTH C,EAST
+* 86. F,SOUTH D,SOUTH
+* 87. G,WEST H,NORTH
+* 88. B,NORTH D,NORTH
+* 89. H,WEST H,SOUTH
+* 90. F,NORTH H,NORTH
+* 91. D,SOUTH D,WEST
+* 92. H,WEST H,NORTH
+* 93. D,WEST C,SOUTH
+* 94. B,EAST H,SOUTH
+* 95. B,EAST D,EAST
+* 96. G,WEST D,WEST
+* 97. F,NORTH D,SOUTH
+* 98. G,WEST C,SOUTH
+* 99. D,WEST D,NORTH
+* 100. D,WEST D,WEST
+* GamePlyLimitDraw a20 Draw 0.500000,0.500000
+* Comment 0 0
+0. 1767872993164
+1. 1767872993164
+2. 1767872993225
+3. 1767872993231
+4. 1767872993239
+5. 1767872993246
+6. 1767872993252
+7. 1767872993260
+8. 1767872993266
+9. 1767872993274
+10. 1767872993281
+11. 1767872993288
+12. 1767872993295
+13. 1767872993302
+14. 1767872993308
+15. 1767872993314
+16. 1767872993321
+17. 1767872993327
+18. 1767872993332
+19. 1767872993339
+20. 1767872993344
+21. 1767872993350
+22. 1767872993358
+23. 1767872993364
+24. 1767872993371
+25. 1767872993378
+26. 1767872993384
+27. 1767872993391
+28. 1767872993397
+29. 1767872993404
+30. 1767872993410
+31. 1767872993416
+32. 1767872993423
+33. 1767872993430
+34. 1767872993436
+35. 1767872993443
+36. 1767872993450
+37. 1767872993458
+38. 1767872993463
+39. 1767872993472
+40. 1767872993477
+41. 1767872993485
+42. 1767872993492
+43. 1767872993501
+44. 1767872993507
+45. 1767872993515
+46. 1767872993521
+47. 1767872993530
+48. 1767872993537
+49. 1767872993545
+50. 1767872993551
+51. 1767872993559
+52. 1767872993564
+53. 1767872993573
+54. 1767872993579
+55. 1767872993587
+56. 1767872993593
+57. 1767872993602
+58. 1767872993607
+59. 1767872993614
+60. 1767872993620
+61. 1767872993630
+62. 1767872993635
+63. 1767872993644
+64. 1767872993651
+65. 1767872993660
+66. 1767872993668
+67. 1767872993677
+68. 1767872993683
+69. 1767872993693
+70. 1767872993699
+71. 1767872993709
+72. 1767872993714
+73. 1767872993722
+74. 1767872993728
+75. 1767872993737
+76. 1767872993743
+77. 1767872993754
+78. 1767872993759
+79. 1767872993767
+80. 1767872993775
+81. 1767872993783
+82. 1767872993789
+83. 1767872993798
+84. 1767872993805
+85. 1767872993813
+86. 1767872993820
+87. 1767872993827
+88. 1767872993835
+89. 1767872993844
+90. 1767872993849
+91. 1767872993860
+92. 1767872993865
+93. 1767872993876
+94. 1767872993882
+95. 1767872993892
+96. 1767872993897
+97. 1767872993908
+98. 1767872993915
+99. 1767872993924
+100. 1767872993930
+101. 1767872993942
+102. 1767872993949
+103. 1767872993960
+104. 1767872993966
+105. 1767872993977
+106. 1767872993985
+107. 1767872993994
+108. 1767872994000
+109. 1767872994012
+110. 1767872994018
+111. 1767872994027
+112. 1767872994035
+113. 1767872994043
+114. 1767872994051
+115. 1767872994063
+116. 1767872994070
+117. 1767872994082
+118. 1767872994090
+119. 1767872994098
+120. 1767872994105
+121. 1767872994117
+122. 1767872994124
+123. 1767872994134
+124. 1767872994141
+125. 1767872994153
+126. 1767872994160
+127. 1767872994171
+128. 1767872994177
+129. 1767872994188
+130. 1767872994194
+131. 1767872994207
+132. 1767872994214
+133. 1767872994226
+134. 1767872994232
+135. 1767872994244
+136. 1767872994253
+137. 1767872994264
+138. 1767872994270
+139. 1767872994279
+140. 1767872994287
+141. 1767872994296
+142. 1767872994303
+143. 1767872994312
+144. 1767872994318
+145. 1767872994329
+146. 1767872994338
+147. 1767872994351
+148. 1767872994360
+149. 1767872994374
+150. 1767872994385
+151. 1767872994400
+152. 1767872994409
+153. 1767872994428
+154. 1767872994438
+155. 1767872994453
+156. 1767872994460
+157. 1767872994476
+158. 1767872994482
+159. 1767872994497
+160. 1767872994504
+161. 1767872994518
+162. 1767872994526
+163. 1767872994542
+164. 1767872994551
+165. 1767872994565
+166. 1767872994574
+167. 1767872994588
+168. 1767872994594
+169. 1767872994612
+170. 1767872994621
+171. 1767872994633
+172. 1767872994642
+173. 1767872994658
+174. 1767872994665
+175. 1767872994679
+176. 1767872994687
+177. 1767872994700
+178. 1767872994708
+179. 1767872994723
+180. 1767872994729
+181. 1767872994745
+182. 1767872994753
+183. 1767872994771
+184. 1767872994779
+185. 1767872994795
+186. 1767872994804
+187. 1767872994821
+188. 1767872994829
+189. 1767872994847
+190. 1767872994858
+191. 1767872994879
+192. 1767872994890
+193. 1767872994907
+194. 1767872994916
+195. 1767872994937
+196. 1767872994945
+197. 1767872994964
+198. 1767872994974
+199. 1767872994994
+200. 1767872995003
+0. 0
+1. 0
+2. 0
+3. 0
+4. 0
+5. 0
+6. 0
+7. 2
+8. 0
+9. 0
+10. 0
+11. 0
+12. 0
+13. 0
+14. 0
+15. 0
+16. 0
+17. 0
+18. 0
+19. 0
+20. 0
+21. 0
+22. 0
+23. 0
+24. 0
+25. 0
+26. 0
+27. 0
+28. 1
+29. 0
+30. 2
+31. 0
+32. 1
+33. 0
+34. 2
+35. 0
+36. 0
+37. 0
+38. 0
+39. 0
+40. 0
+41. 1
+42. 0
+43. 0
+44. 0
+45. 0
+46. 0
+47. 0
+48. 0
+49. 0
+50. 0
+51. 1
+52. 0
+53. 0
+54. 0
+55. 0
+56. 0
+57. 0
+58. 0
+59. 0
+60. 2
+61. 0
+62. 0
+63. 0
+64. 0
+65. 0
+66. 0
+67. 0
+68. 0
+69. 0
+70. 0
+71. 0
+72. 0
+73. 0
+74. 0
+75. 0
+76. 0
+77. 0
+78. 0
+79. 0
+80. 0
+81. 0
+82. 0
+83. 0
+84. 0
+85. 0
+86. 0
+87. 0
+88. 0
+89. 0
+90. 0
+91. 0
+92. 0
+93. 0
+94. 0
+95. 0
+96. 0
+97. 0
+98. 0
+99. 0
+100. 0
+101. 0
+102. 0
+103. 0
+104. 0
+105. 0
+106. 0
+107. 0
+108. 0
+109. 0
+110. 0
+111. 0
+112. 0
+113. 0
+114. 0
+115. 0
+116. 0
+117. 0
+118. 0
+119. 0
+120. 0
+121. 0
+122. 0
+123. 0
+124. 0
+125. 0
+126. 0
+127. 0
+128. 0
+129. 0
+130. 0
+131. 0
+132. 0
+133. 0
+134. 0
+135. 0
+136. 0
+137. 0
+138. 0
+139. 0
+140. 0
+141. 0
+142. 0
+143. 0
+144. 0
+145. 0
+146. 0
+147. 0
+148. 0
+149. 0
+150. 0
+151. 0
+152. 0
+153. 0
+154. 0
+155. 0
+156. 0
+157. 0
+158. 0
+159. 0
+160. 0
+161. 0
+162. 0
+163. 0
+164. 0
+165. 0
+166. 0
+167. 0
+168. 0
+169. 0
+170. 0
+171. 0
+172. 0
+173. 0
+174. 0
+175. 0
+176. 0
+177. 0
+178. 0
+179. 0
+180. 0
+181. 0
+182. 0
+183. 0
+184. 0
+185. 0
+186. 0
+187. 0
+188. 0
+189. 0
+190. 0
+191. 0
+192. 0
+193. 0
+194. 0
+195. 0
+196. 0
+197. 0
+198. 0
+199. 0
+
+# 1 9 65 120 175 231 286 341 396 451 506 561 616 671 726 782 838 894 950 1006 1061 1116 1171 1226 1281 1336 1391 1446 1501 1556 1611 1666 1721 1776 1831 1886 1941 1996 2051 2106 2161 2216 2271 2326 2381 2436 2491 2546 2601 2656 2711 2766 2821 2876 2931 2986 3041 3096 3151 3206 3261 3316 3371 3426 3481 3536 3591 3646 3701 3756 3811 3866 3921 3976 4031 4086 4141 4196 4251 4306 4361 4416 4471 4526 4581 4636 4691 4746 4801 4856 4911 4966 5021 5076 5131 5186 5241 5296 5351 5406 5461 #
+SET?
+SET?
+rest:
+SET:BCDE
+
+OK 
+OK 
+rest:
+true
+MOV?14B24R34R44R15R25B35B45B41u31u21u11u40u30u20u10u
+MOV?14B24R34R44R15R25B35B45B41u31u21u11u40u30u20u10u
+rest:
+waitBoardInfo:MOV?14B24R34R44R15R25B35B45B41u31u21u11u40u30u20u10u
+ opposite
+  0 1 2 3 4 5
+0   h g f e   
+1   d c b a   
+2             
+3             
+4   A B C D   
+5   E F G H   
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:U b:U c:U d:U e:U f:U g:U h:U
+taken own items:
+taken opposite player's items:
+escaped own player's items:
+escaped opposite player's items:
+Side Detected: NORMAL (Bottom)
+MOV:D,NORTH
+
+OK 
+OK 
+rest:
+AIが手を解析できなかったのでランダム D
+ opposite
+  0 1 2 3 4 5
+0   h g f e   
+1   d c b a   
+2             
+3             
+4   A B C D   
+5   E F G H   
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:U b:U c:U d:U e:U f:U g:U h:U
+taken own items:
+taken opposite player's items:
+escaped own player's items:
+escaped opposite player's items:
+ opposite
+  0 1 2 3 4 5
+0   h g f e   
+1   d c b a   
+2             
+3             
+4   A B C D   
+5   E F G H   
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:U b:U c:U d:U e:U f:U g:U h:U
+taken own items:
+taken opposite player's items:
+escaped own player's items:
+escaped opposite player's items:
+MOV?14B24R34R43R15R25B35B45B41u31u21u01u40u30u20u10u
+MOV?14B24R34R43R15R25B35B45B41u31u21u01u40u30u20u10u
+rest:
+waitBoardInfo:MOV?14B24R34R43R15R25B35B45B41u31u21u01u40u30u20u10u
+ opposite
+  0 1 2 3 4 5
+0   h g f e   
+1 d   c b a   
+2             
+3         D   
+4   A B C     
+5   E F G H   
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:U b:U c:U d:U e:U f:U g:U h:U
+taken own items:
+taken opposite player's items:
+escaped own player's items:
+escaped opposite player's items:
+MOV:D,SOUTH
+
+OK 
+OK 
+rest:
+AIが手を解析できなかったのでランダム D
+ opposite
+  0 1 2 3 4 5
+0   h g f e   
+1 d   c b a   
+2             
+3         D   
+4   A B C     
+5   E F G H   
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:U b:U c:U d:U e:U f:U g:U h:U
+taken own items:
+taken opposite player's items:
+escaped own player's items:
+escaped opposite player's items:
+ opposite
+  0 1 2 3 4 5
+0   h g f e   
+1 d   c b a   
+2             
+3         D   
+4   A B C     
+5   E F G H   
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:U b:U c:U d:U e:U f:U g:U h:U
+taken own items:
+taken opposite player's items:
+escaped own player's items:
+escaped opposite player's items:
+MOV?14B24R34R44R15R25B35B45B41u31u21u02u40u30u20u10u
+MOV?14B24R34R44R15R25B35B45B41u31u21u02u40u30u20u10u
+rest:
+waitBoardInfo:MOV?14B24R34R44R15R25B35B45B41u31u21u02u40u30u20u10u
+ opposite
+  0 1 2 3 4 5
+0   h g f e   
+1     c b a   
+2 d           
+3             
+4   A B C D   
+5   E F G H   
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:U b:U c:U d:U e:U f:U g:U h:U
+taken own items:
+taken opposite player's items:
+escaped own player's items:
+escaped opposite player's items:
+MOV:A,WEST
+
+OK 
+OK 
+rest:
+AIが手を解析できなかったのでランダム A
+ opposite
+  0 1 2 3 4 5
+0   h g f e   
+1     c b a   
+2 d           
+3             
+4   A B C D   
+5   E F G H   
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:U b:U c:U d:U e:U f:U g:U h:U
+taken own items:
+taken opposite player's items:
+escaped own player's items:
+escaped opposite player's items:
+ opposite
+  0 1 2 3 4 5
+0   h g f e   
+1     c b a   
+2 d           
+3             
+4   A B C D   
+5   E F G H   
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:U b:U c:U d:U e:U f:U g:U h:U
+taken own items:
+taken opposite player's items:
+escaped own player's items:
+escaped opposite player's items:
+MOV?04B24R34R44R15R25B35B45B41u31u21u03u40u30u20u10u
+MOV?04B24R34R44R15R25B35B45B41u31u21u03u40u30u20u10u
+rest:
+waitBoardInfo:MOV?04B24R34R44R15R25B35B45B41u31u21u03u40u30u20u10u
+ opposite
+  0 1 2 3 4 5
+0   h g f e   
+1     c b a   
+2             
+3 d           
+4 A   B C D   
+5   E F G H   
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:U b:U c:U d:U e:U f:U g:U h:U
+taken own items:
+taken opposite player's items:
+escaped own player's items:
+escaped opposite player's items:
+AI wants (4,4) dir=0 -> real (4,4) name=D
+AI が動かしました。色: D 方向-> NORTH
+MOV:D,NORTH
+
+OK 
+OK 
+rest:
+ opposite
+  0 1 2 3 4 5
+0   h g f e   
+1     c b a   
+2             
+3 d           
+4 A   B C D   
+5   E F G H   
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:U b:U c:U d:U e:U f:U g:U h:U
+taken own items:
+taken opposite player's items:
+escaped own player's items:
+escaped opposite player's items:
+ opposite
+  0 1 2 3 4 5
+0   h g f e   
+1     c b a   
+2             
+3 d           
+4 A   B C D   
+5   E F G H   
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:U b:U c:U d:U e:U f:U g:U h:U
+taken own items:
+taken opposite player's items:
+escaped own player's items:
+escaped opposite player's items:
+MOV?99b24R34R43R15R25B35B45B41u31u21u04u40u30u20u10u
+MOV?99b24R34R43R15R25B35B45B41u31u21u04u40u30u20u10u
+rest:
+waitBoardInfo:MOV?99b24R34R43R15R25B35B45B41u31u21u04u40u30u20u10u
+ opposite
+  0 1 2 3 4 5
+0   h g f e   
+1     c b a   
+2             
+3         D   
+4 d   B C     
+5   E F G H   
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:U b:U c:U d:U e:U f:U g:U h:U
+taken own items: A:B
+taken opposite player's items:
+escaped own player's items:
+escaped opposite player's items:
+MOV:C,EAST
+
+OK 
+OK 
+rest:
+AIが手を解析できなかったのでランダム C
+ opposite
+  0 1 2 3 4 5
+0   h g f e   
+1     c b a   
+2             
+3         D   
+4 d   B C     
+5   E F G H   
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:U b:U c:U d:U e:U f:U g:U h:U
+taken own items: A:B
+taken opposite player's items:
+escaped own player's items:
+escaped opposite player's items:
+ opposite
+  0 1 2 3 4 5
+0   h g f e   
+1     c b a   
+2             
+3         D   
+4 d   B C     
+5   E F G H   
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:U b:U c:U d:U e:U f:U g:U h:U
+taken own items: A:B
+taken opposite player's items:
+escaped own player's items:
+escaped opposite player's items:
+MOV?99b24R44R43R15R25B35B45B41u31u21u05u40u30u20u10u
+MOV?99b24R44R43R15R25B35B45B41u31u21u05u40u30u20u10u
+rest:
+waitBoardInfo:MOV?99b24R44R43R15R25B35B45B41u31u21u05u40u30u20u10u
+ opposite
+  0 1 2 3 4 5
+0   h g f e   
+1     c b a   
+2             
+3         D   
+4     B   C   
+5 d E F G H   
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:U b:U c:U d:U e:U f:U g:U h:U
+taken own items: A:B
+taken opposite player's items:
+escaped own player's items:
+escaped opposite player's items:
+MOV:B,EAST
+
+OK 
+OK 
+rest:
+AIが手を解析できなかったのでランダム B
+ opposite
+  0 1 2 3 4 5
+0   h g f e   
+1     c b a   
+2             
+3         D   
+4     B   C   
+5 d E F G H   
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:U b:U c:U d:U e:U f:U g:U h:U
+taken own items: A:B
+taken opposite player's items:
+escaped own player's items:
+escaped opposite player's items:
+ opposite
+  0 1 2 3 4 5
+0   h g f e   
+1     c b a   
+2             
+3         D   
+4     B   C   
+5 d E F G H   
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:U b:U c:U d:U e:U f:U g:U h:U
+taken own items: A:B
+taken opposite player's items:
+escaped own player's items:
+escaped opposite player's items:
+MOV?99b34R44R43R15R25B35B45B41u31u21u04u40u30u20u10u
+MOV?99b34R44R43R15R25B35B45B41u31u21u04u40u30u20u10u
+rest:
+waitBoardInfo:MOV?99b34R44R43R15R25B35B45B41u31u21u04u40u30u20u10u
+ opposite
+  0 1 2 3 4 5
+0   h g f e   
+1     c b a   
+2             
+3         D   
+4 d     B C   
+5   E F G H   
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:U b:U c:U d:U e:U f:U g:U h:U
+taken own items: A:B
+taken opposite player's items:
+escaped own player's items:
+escaped opposite player's items:
+MOV:F,NORTH
+
+OK 
+OK 
+rest:
+AIが手を解析できなかったのでランダム F
+ opposite
+  0 1 2 3 4 5
+0   h g f e   
+1     c b a   
+2             
+3         D   
+4 d     B C   
+5   E F G H   
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:U b:U c:U d:U e:U f:U g:U h:U
+taken own items: A:B
+taken opposite player's items:
+escaped own player's items:
+escaped opposite player's items:
+ opposite
+  0 1 2 3 4 5
+0   h g f e   
+1     c b a   
+2             
+3         D   
+4 d     B C   
+5   E F G H   
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:U b:U c:U d:U e:U f:U g:U h:U
+taken own items: A:B
+taken opposite player's items:
+escaped own player's items:
+escaped opposite player's items:
+MOV?99b34R44R43R15R24B35B45B41u31u21u05u40u30u20u10u
+MOV?99b34R44R43R15R24B35B45B41u31u21u05u40u30u20u10u
+rest:
+waitBoardInfo:MOV?99b34R44R43R15R24B35B45B41u31u21u05u40u30u20u10u
+ opposite
+  0 1 2 3 4 5
+0   h g f e   
+1     c b a   
+2             
+3         D   
+4     F B C   
+5 d E   G H   
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:U b:U c:U d:U e:U f:U g:U h:U
+taken own items: A:B
+taken opposite player's items:
+escaped own player's items:
+escaped opposite player's items:
+MOV:B,NORTH
+
+OK 
+OK 
+rest:
+AIが手を解析できなかったのでランダム B
+ opposite
+  0 1 2 3 4 5
+0   h g f e   
+1     c b a   
+2             
+3         D   
+4     F B C   
+5 d E   G H   
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:U b:U c:U d:U e:U f:U g:U h:U
+taken own items: A:B
+taken opposite player's items:
+escaped own player's items:
+escaped opposite player's items:
+ opposite
+  0 1 2 3 4 5
+0   h g f e   
+1     c b a   
+2             
+3         D   
+4     F B C   
+5 d E   G H   
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:U b:U c:U d:U e:U f:U g:U h:U
+taken own items: A:B
+taken opposite player's items:
+escaped own player's items:
+escaped opposite player's items:
+MOV?99b33R44R43R15R24B35B45B41u31u21u04u40u30u20u10u
+MOV?99b33R44R43R15R24B35B45B41u31u21u04u40u30u20u10u
+rest:
+waitBoardInfo:MOV?99b33R44R43R15R24B35B45B41u31u21u04u40u30u20u10u
+ opposite
+  0 1 2 3 4 5
+0   h g f e   
+1     c b a   
+2             
+3       B D   
+4 d   F   C   
+5   E   G H   
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:U b:U c:U d:U e:U f:U g:U h:U
+taken own items: A:B
+taken opposite player's items:
+escaped own player's items:
+escaped opposite player's items:
+MOV:D,EAST
+
+OK 
+OK 
+rest:
+AIが手を解析できなかったのでランダム D
+ opposite
+  0 1 2 3 4 5
+0   h g f e   
+1     c b a   
+2             
+3       B D   
+4 d   F   C   
+5   E   G H   
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:U b:U c:U d:U e:U f:U g:U h:U
+taken own items: A:B
+taken opposite player's items:
+escaped own player's items:
+escaped opposite player's items:
+ opposite
+  0 1 2 3 4 5
+0   h g f e   
+1     c b a   
+2             
+3       B D   
+4 d   F   C   
+5   E   G H   
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:U b:U c:U d:U e:U f:U g:U h:U
+taken own items: A:B
+taken opposite player's items:
+escaped own player's items:
+escaped opposite player's items:
+MOV?99b33R44R53R15R24B35B45B41u31u21u05u40u30u20u10u
+MOV?99b33R44R53R15R24B35B45B41u31u21u05u40u30u20u10u
+rest:
+waitBoardInfo:MOV?99b33R44R53R15R24B35B45B41u31u21u05u40u30u20u10u
+ opposite
+  0 1 2 3 4 5
+0   h g f e   
+1     c b a   
+2             
+3       B   D 
+4     F   C   
+5 d E   G H   
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:U b:U c:U d:U e:U f:U g:U h:U
+taken own items: A:B
+taken opposite player's items:
+escaped own player's items:
+escaped opposite player's items:
+MOV:D,SOUTH
+
+OK 
+OK 
+rest:
+AIが手を解析できなかったのでランダム D
+ opposite
+  0 1 2 3 4 5
+0   h g f e   
+1     c b a   
+2             
+3       B   D 
+4     F   C   
+5 d E   G H   
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:U b:U c:U d:U e:U f:U g:U h:U
+taken own items: A:B
+taken opposite player's items:
+escaped own player's items:
+escaped opposite player's items:
+ opposite
+  0 1 2 3 4 5
+0   h g f e   
+1     c b a   
+2             
+3       B   D 
+4     F   C   
+5 d E   G H   
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:U b:U c:U d:U e:U f:U g:U h:U
+taken own items: A:B
+taken opposite player's items:
+escaped own player's items:
+escaped opposite player's items:
+MOV?99b33R44R54R15R24B35B45B41u31u21u04u40u30u20u10u
+MOV?99b33R44R54R15R24B35B45B41u31u21u04u40u30u20u10u
+rest:
+waitBoardInfo:MOV?99b33R44R54R15R24B35B45B41u31u21u04u40u30u20u10u
+ opposite
+  0 1 2 3 4 5
+0   h g f e   
+1     c b a   
+2             
+3       B     
+4 d   F   C D 
+5   E   G H   
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:U b:U c:U d:U e:U f:U g:U h:U
+taken own items: A:B
+taken opposite player's items:
+escaped own player's items:
+escaped opposite player's items:
+MOV:C,WEST
+
+OK 
+OK 
+rest:
+AIが手を解析できなかったのでランダム C
+ opposite
+  0 1 2 3 4 5
+0   h g f e   
+1     c b a   
+2             
+3       B     
+4 d   F   C D 
+5   E   G H   
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:U b:U c:U d:U e:U f:U g:U h:U
+taken own items: A:B
+taken opposite player's items:
+escaped own player's items:
+escaped opposite player's items:
+ opposite
+  0 1 2 3 4 5
+0   h g f e   
+1     c b a   
+2             
+3       B     
+4 d   F   C D 
+5   E   G H   
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:U b:U c:U d:U e:U f:U g:U h:U
+taken own items: A:B
+taken opposite player's items:
+escaped own player's items:
+escaped opposite player's items:
+MOV?99b33R34R54R15R24B35B45B41u31u21u05u40u30u20u10u
+MOV?99b33R34R54R15R24B35B45B41u31u21u05u40u30u20u10u
+rest:
+waitBoardInfo:MOV?99b33R34R54R15R24B35B45B41u31u21u05u40u30u20u10u
+ opposite
+  0 1 2 3 4 5
+0   h g f e   
+1     c b a   
+2             
+3       B     
+4     F C   D 
+5 d E   G H   
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:U b:U c:U d:U e:U f:U g:U h:U
+taken own items: A:B
+taken opposite player's items:
+escaped own player's items:
+escaped opposite player's items:
+MOV:D,SOUTH
+
+OK 
+OK 
+rest:
+AIが手を解析できなかったのでランダム D
+ opposite
+  0 1 2 3 4 5
+0   h g f e   
+1     c b a   
+2             
+3       B     
+4     F C   D 
+5 d E   G H   
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:U b:U c:U d:U e:U f:U g:U h:U
+taken own items: A:B
+taken opposite player's items:
+escaped own player's items:
+escaped opposite player's items:
+ opposite
+  0 1 2 3 4 5
+0   h g f e   
+1     c b a   
+2             
+3       B     
+4     F C   D 
+5 d E   G H   
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:U b:U c:U d:U e:U f:U g:U h:U
+taken own items: A:B
+taken opposite player's items:
+escaped own player's items:
+escaped opposite player's items:
+MOV?99b33R34R55R15R24B35B45B41u31u21u04u40u30u20u10u
+MOV?99b33R34R55R15R24B35B45B41u31u21u04u40u30u20u10u
+rest:
+waitBoardInfo:MOV?99b33R34R55R15R24B35B45B41u31u21u04u40u30u20u10u
+ opposite
+  0 1 2 3 4 5
+0   h g f e   
+1     c b a   
+2             
+3       B     
+4 d   F C     
+5   E   G H D 
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:U b:U c:U d:U e:U f:U g:U h:U
+taken own items: A:B
+taken opposite player's items:
+escaped own player's items:
+escaped opposite player's items:
+MOV:H,NORTH
+
+OK 
+OK 
+rest:
+AIが手を解析できなかったのでランダム H
+ opposite
+  0 1 2 3 4 5
+0   h g f e   
+1     c b a   
+2             
+3       B     
+4 d   F C     
+5   E   G H D 
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:U b:U c:U d:U e:U f:U g:U h:U
+taken own items: A:B
+taken opposite player's items:
+escaped own player's items:
+escaped opposite player's items:
+ opposite
+  0 1 2 3 4 5
+0   h g f e   
+1     c b a   
+2             
+3       B     
+4 d   F C     
+5   E   G H D 
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:U b:U c:U d:U e:U f:U g:U h:U
+taken own items: A:B
+taken opposite player's items:
+escaped own player's items:
+escaped opposite player's items:
+MOV?99b33R34R55R15R24B35B44B41u31u21u05u40u30u20u10u
+MOV?99b33R34R55R15R24B35B44B41u31u21u05u40u30u20u10u
+rest:
+waitBoardInfo:MOV?99b33R34R55R15R24B35B44B41u31u21u05u40u30u20u10u
+ opposite
+  0 1 2 3 4 5
+0   h g f e   
+1     c b a   
+2             
+3       B     
+4     F C H   
+5 d E   G   D 
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:U b:U c:U d:U e:U f:U g:U h:U
+taken own items: A:B
+taken opposite player's items:
+escaped own player's items:
+escaped opposite player's items:
+AI wants (3,3) dir=0 -> real (3,3) name=B
+AI が動かしました。色: B 方向-> NORTH
+MOV:B,NORTH
+
+OK 
+OK 
+rest:
+ opposite
+  0 1 2 3 4 5
+0   h g f e   
+1     c b a   
+2             
+3       B     
+4     F C H   
+5 d E   G   D 
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:U b:U c:U d:U e:U f:U g:U h:U
+taken own items: A:B
+taken opposite player's items:
+escaped own player's items:
+escaped opposite player's items:
+ opposite
+  0 1 2 3 4 5
+0   h g f e   
+1     c b a   
+2             
+3       B     
+4     F C H   
+5 d E   G   D 
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:U b:U c:U d:U e:U f:U g:U h:U
+taken own items: A:B
+taken opposite player's items:
+escaped own player's items:
+escaped opposite player's items:
+MOV?99b32R34R55R15R24B35B44B41u31u21u04u40u30u20u10u
+MOV?99b32R34R55R15R24B35B44B41u31u21u04u40u30u20u10u
+rest:
+waitBoardInfo:MOV?99b32R34R55R15R24B35B44B41u31u21u04u40u30u20u10u
+ opposite
+  0 1 2 3 4 5
+0   h g f e   
+1     c b a   
+2       B     
+3             
+4 d   F C H   
+5   E   G   D 
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:U b:U c:U d:U e:U f:U g:U h:U
+taken own items: A:B
+taken opposite player's items:
+escaped own player's items:
+escaped opposite player's items:
+AI wants (2,3) dir=0 -> real (2,3) name=B
+AI が動かしました。色: B 方向-> NORTH
+MOV:B,NORTH
+
+OKR
+OKR
+rest:
+ opposite
+  0 1 2 3 4 5
+0   h g f e   
+1     c b a   
+2       B     
+3             
+4 d   F C H   
+5   E   G   D 
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:U b:U c:U d:U e:U f:U g:U h:U
+taken own items: A:B
+taken opposite player's items:
+escaped own player's items:
+escaped opposite player's items:
+ opposite
+  0 1 2 3 4 5
+0   h g f e   
+1     c b a   
+2       B     
+3             
+4 d   F C H   
+5   E   G   D 
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:U b:U c:U d:U e:U f:U g:U h:U
+taken own items: A:B
+taken opposite player's items:
+escaped own player's items:
+escaped opposite player's items:
+MOV?99b31R34R55R15R24B35B44B41u99r21u05u40u30u20u10u
+MOV?99b31R34R55R15R24B35B44B41u99r21u05u40u30u20u10u
+rest:
+waitBoardInfo:MOV?99b31R34R55R15R24B35B44B41u99r21u05u40u30u20u10u
+ opposite
+  0 1 2 3 4 5
+0   h g f e   
+1     c B a   
+2             
+3             
+4     F C H   
+5 d E   G   D 
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:U b:R c:U d:U e:U f:U g:U h:U
+taken own items: A:B
+taken opposite player's items: b:R
+escaped own player's items:
+escaped opposite player's items:
+AI wants (1,3) dir=0 -> real (1,3) name=B
+AI が動かしました。色: B 方向-> NORTH
+MOV:B,NORTH
+
+OKB
+OKB
+rest:
+ opposite
+  0 1 2 3 4 5
+0   h g f e   
+1     c B a   
+2             
+3             
+4     F C H   
+5 d E   G   D 
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:U b:R c:U d:U e:U f:U g:U h:U
+taken own items: A:B
+taken opposite player's items: b:R
+escaped own player's items:
+escaped opposite player's items:
+ opposite
+  0 1 2 3 4 5
+0   h g f e   
+1     c B a   
+2             
+3             
+4     F C H   
+5 d E   G   D 
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:U b:R c:U d:U e:U f:U g:U h:U
+taken own items: A:B
+taken opposite player's items: b:R
+escaped own player's items:
+escaped opposite player's items:
+MOV?99b30R34R55R15R24B35B44B41u99r21u04u40u99b20u10u
+MOV?99b30R34R55R15R24B35B44B41u99r21u04u40u99b20u10u
+rest:
+waitBoardInfo:MOV?99b30R34R55R15R24B35B44B41u99r21u04u40u99b20u10u
+ opposite
+  0 1 2 3 4 5
+0   h g B e   
+1     c   a   
+2             
+3             
+4 d   F C H   
+5   E   G   D 
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:U b:R c:U d:U e:U f:B g:U h:U
+taken own items: A:B
+taken opposite player's items: b:R f:B
+escaped own player's items:
+escaped opposite player's items:
+AI wants (0,3) dir=1 -> real (0,3) name=B
+AI が動かしました。色: B 方向-> EAST
+MOV:B,EAST
+
+OKR
+OKR
+rest:
+ opposite
+  0 1 2 3 4 5
+0   h g B e   
+1     c   a   
+2             
+3             
+4 d   F C H   
+5   E   G   D 
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:U b:R c:U d:U e:U f:B g:U h:U
+taken own items: A:B
+taken opposite player's items: b:R f:B
+escaped own player's items:
+escaped opposite player's items:
+ opposite
+  0 1 2 3 4 5
+0   h g B e   
+1     c   a   
+2             
+3             
+4 d   F C H   
+5   E   G   D 
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:U b:R c:U d:U e:U f:B g:U h:U
+taken own items: A:B
+taken opposite player's items: b:R f:B
+escaped own player's items:
+escaped opposite player's items:
+MOV?99b40R34R55R15R24B35B44B41u99r21u05u99r99b20u10u
+MOV?99b40R34R55R15R24B35B44B41u99r21u05u99r99b20u10u
+rest:
+waitBoardInfo:MOV?99b40R34R55R15R24B35B44B41u99r21u05u99r99b20u10u
+ opposite
+  0 1 2 3 4 5
+0   h g   B   
+1     c   a   
+2             
+3             
+4     F C H   
+5 d E   G   D 
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:U b:R c:U d:U e:R f:B g:U h:U
+taken own items: A:B
+taken opposite player's items: b:R e:R f:B
+escaped own player's items:
+escaped opposite player's items:
+AI wants (0,4) dir=2 -> real (0,4) name=B
+AI が動かしました。色: B 方向-> SOUTH
+MOV:B,SOUTH
+
+OKB
+OKB
+rest:
+ opposite
+  0 1 2 3 4 5
+0   h g   B   
+1     c   a   
+2             
+3             
+4     F C H   
+5 d E   G   D 
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:U b:R c:U d:U e:R f:B g:U h:U
+taken own items: A:B
+taken opposite player's items: b:R e:R f:B
+escaped own player's items:
+escaped opposite player's items:
+ opposite
+  0 1 2 3 4 5
+0   h g   B   
+1     c   a   
+2             
+3             
+4     F C H   
+5 d E   G   D 
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:U b:R c:U d:U e:R f:B g:U h:U
+taken own items: A:B
+taken opposite player's items: b:R e:R f:B
+escaped own player's items:
+escaped opposite player's items:
+MOV?99b41R34R55R15R24B35B44B99b99r21u04u99r99b20u10u
+MOV?99b41R34R55R15R24B35B44B99b99r21u04u99r99b20u10u
+rest:
+waitBoardInfo:MOV?99b41R34R55R15R24B35B44B99b99r21u04u99r99b20u10u
+ opposite
+  0 1 2 3 4 5
+0   h g       
+1     c   B   
+2             
+3             
+4 d   F C H   
+5   E   G   D 
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:B g:U h:U
+taken own items: A:B
+taken opposite player's items: a:B b:R e:R f:B
+escaped own player's items:
+escaped opposite player's items:
+MOV:G,WEST
+
+OK 
+OK 
+rest:
+AIが手を解析できなかったのでランダム G
+ opposite
+  0 1 2 3 4 5
+0   h g       
+1     c   B   
+2             
+3             
+4 d   F C H   
+5   E   G   D 
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:B g:U h:U
+taken own items: A:B
+taken opposite player's items: a:B b:R e:R f:B
+escaped own player's items:
+escaped opposite player's items:
+ opposite
+  0 1 2 3 4 5
+0   h g       
+1     c   B   
+2             
+3             
+4 d   F C H   
+5   E   G   D 
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:B g:U h:U
+taken own items: A:B
+taken opposite player's items: a:B b:R e:R f:B
+escaped own player's items:
+escaped opposite player's items:
+MOV?99b41R34R55R15R24B25B44B99b99r21u05u99r99b20u10u
+MOV?99b41R34R55R15R24B25B44B99b99r21u05u99r99b20u10u
+rest:
+waitBoardInfo:MOV?99b41R34R55R15R24B25B44B99b99r21u05u99r99b20u10u
+ opposite
+  0 1 2 3 4 5
+0   h g       
+1     c   B   
+2             
+3             
+4     F C H   
+5 d E G     D 
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:B g:U h:U
+taken own items: A:B
+taken opposite player's items: a:B b:R e:R f:B
+escaped own player's items:
+escaped opposite player's items:
+MOV:B,NORTH
+
+OK 
+OK 
+rest:
+AIが手を解析できなかったのでランダム B
+ opposite
+  0 1 2 3 4 5
+0   h g       
+1     c   B   
+2             
+3             
+4     F C H   
+5 d E G     D 
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:B g:U h:U
+taken own items: A:B
+taken opposite player's items: a:B b:R e:R f:B
+escaped own player's items:
+escaped opposite player's items:
+ opposite
+  0 1 2 3 4 5
+0   h g       
+1     c   B   
+2             
+3             
+4     F C H   
+5 d E G     D 
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:B g:U h:U
+taken own items: A:B
+taken opposite player's items: a:B b:R e:R f:B
+escaped own player's items:
+escaped opposite player's items:
+MOV?99b40R34R55R15R24B25B44B99b99r21u04u99r99b20u10u
+MOV?99b40R34R55R15R24B25B44B99b99r21u04u99r99b20u10u
+rest:
+waitBoardInfo:MOV?99b40R34R55R15R24B25B44B99b99r21u04u99r99b20u10u
+ opposite
+  0 1 2 3 4 5
+0   h g   B   
+1     c       
+2             
+3             
+4 d   F C H   
+5   E G     D 
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:B g:U h:U
+taken own items: A:B
+taken opposite player's items: a:B b:R e:R f:B
+escaped own player's items:
+escaped opposite player's items:
+MOV:E,WEST
+
+OK 
+OK 
+rest:
+AIが手を解析できなかったのでランダム E
+ opposite
+  0 1 2 3 4 5
+0   h g   B   
+1     c       
+2             
+3             
+4 d   F C H   
+5   E G     D 
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:B g:U h:U
+taken own items: A:B
+taken opposite player's items: a:B b:R e:R f:B
+escaped own player's items:
+escaped opposite player's items:
+ opposite
+  0 1 2 3 4 5
+0   h g   B   
+1     c       
+2             
+3             
+4 d   F C H   
+5   E G     D 
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:B g:U h:U
+taken own items: A:B
+taken opposite player's items: a:B b:R e:R f:B
+escaped own player's items:
+escaped opposite player's items:
+MOV?99b40R34R55R99r24B25B44B99b99r21u05u99r99b20u10u
+MOV?99b40R34R55R99r24B25B44B99b99r21u05u99r99b20u10u
+rest:
+waitBoardInfo:MOV?99b40R34R55R99r24B25B44B99b99r21u05u99r99b20u10u
+ opposite
+  0 1 2 3 4 5
+0   h g   B   
+1     c       
+2             
+3             
+4     F C H   
+5 d   G     D 
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:B g:U h:U
+taken own items: A:B E:R
+taken opposite player's items: a:B b:R e:R f:B
+escaped own player's items:
+escaped opposite player's items:
+MOV:B,EAST
+
+OK 
+OK 
+rest:
+AIが手を解析できなかったのでランダム B
+ opposite
+  0 1 2 3 4 5
+0   h g   B   
+1     c       
+2             
+3             
+4     F C H   
+5 d   G     D 
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:B g:U h:U
+taken own items: A:B E:R
+taken opposite player's items: a:B b:R e:R f:B
+escaped own player's items:
+escaped opposite player's items:
+ opposite
+  0 1 2 3 4 5
+0   h g   B   
+1     c       
+2             
+3             
+4     F C H   
+5 d   G     D 
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:B g:U h:U
+taken own items: A:B E:R
+taken opposite player's items: a:B b:R e:R f:B
+escaped own player's items:
+escaped opposite player's items:
+MOV?99b50R34R55R99r24B25B44B99b99r21u15u99r99b20u10u
+MOV?99b50R34R55R99r24B25B44B99b99r21u15u99r99b20u10u
+rest:
+waitBoardInfo:MOV?99b50R34R55R99r24B25B44B99b99r21u15u99r99b20u10u
+ opposite
+  0 1 2 3 4 5
+0   h g     B 
+1     c       
+2             
+3             
+4     F C H   
+5   d G     D 
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:B g:U h:U
+taken own items: A:B E:R
+taken opposite player's items: a:B b:R e:R f:B
+escaped own player's items:
+escaped opposite player's items:
+MOV:G,EAST
+
+OK 
+OK 
+rest:
+AIが手を解析できなかったのでランダム G
+ opposite
+  0 1 2 3 4 5
+0   h g     B 
+1     c       
+2             
+3             
+4     F C H   
+5   d G     D 
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:B g:U h:U
+taken own items: A:B E:R
+taken opposite player's items: a:B b:R e:R f:B
+escaped own player's items:
+escaped opposite player's items:
+ opposite
+  0 1 2 3 4 5
+0   h g     B 
+1     c       
+2             
+3             
+4     F C H   
+5   d G     D 
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:B g:U h:U
+taken own items: A:B E:R
+taken opposite player's items: a:B b:R e:R f:B
+escaped own player's items:
+escaped opposite player's items:
+MOV?99b50R34R55R99r24B35B44B99b99r21u14u99r99b20u10u
+MOV?99b50R34R55R99r24B35B44B99b99r21u14u99r99b20u10u
+rest:
+waitBoardInfo:MOV?99b50R34R55R99r24B35B44B99b99r21u14u99r99b20u10u
+ opposite
+  0 1 2 3 4 5
+0   h g     B 
+1     c       
+2             
+3             
+4   d F C H   
+5       G   D 
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:B g:U h:U
+taken own items: A:B E:R
+taken opposite player's items: a:B b:R e:R f:B
+escaped own player's items:
+escaped opposite player's items:
+MOV:H,EAST
+
+OK 
+OK 
+rest:
+AIが手を解析できなかったのでランダム H
+ opposite
+  0 1 2 3 4 5
+0   h g     B 
+1     c       
+2             
+3             
+4   d F C H   
+5       G   D 
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:B g:U h:U
+taken own items: A:B E:R
+taken opposite player's items: a:B b:R e:R f:B
+escaped own player's items:
+escaped opposite player's items:
+ opposite
+  0 1 2 3 4 5
+0   h g     B 
+1     c       
+2             
+3             
+4   d F C H   
+5       G   D 
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:B g:U h:U
+taken own items: A:B E:R
+taken opposite player's items: a:B b:R e:R f:B
+escaped own player's items:
+escaped opposite player's items:
+MOV?99b50R34R55R99r24B35B54B99b99r21u13u99r99b20u10u
+MOV?99b50R34R55R99r24B35B54B99b99r21u13u99r99b20u10u
+rest:
+waitBoardInfo:MOV?99b50R34R55R99r24B35B54B99b99r21u13u99r99b20u10u
+ opposite
+  0 1 2 3 4 5
+0   h g     B 
+1     c       
+2             
+3   d         
+4     F C   H 
+5       G   D 
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:B g:U h:U
+taken own items: A:B E:R
+taken opposite player's items: a:B b:R e:R f:B
+escaped own player's items:
+escaped opposite player's items:
+MOV:B,WEST
+
+OK 
+OK 
+rest:
+AIが手を解析できなかったのでランダム B
+ opposite
+  0 1 2 3 4 5
+0   h g     B 
+1     c       
+2             
+3   d         
+4     F C   H 
+5       G   D 
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:B g:U h:U
+taken own items: A:B E:R
+taken opposite player's items: a:B b:R e:R f:B
+escaped own player's items:
+escaped opposite player's items:
+ opposite
+  0 1 2 3 4 5
+0   h g     B 
+1     c       
+2             
+3   d         
+4     F C   H 
+5       G   D 
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:B g:U h:U
+taken own items: A:B E:R
+taken opposite player's items: a:B b:R e:R f:B
+escaped own player's items:
+escaped opposite player's items:
+MOV?99b40R34R55R99r24B35B54B99b99r21u23u99r99b20u10u
+MOV?99b40R34R55R99r24B35B54B99b99r21u23u99r99b20u10u
+rest:
+waitBoardInfo:MOV?99b40R34R55R99r24B35B54B99b99r21u23u99r99b20u10u
+ opposite
+  0 1 2 3 4 5
+0   h g   B   
+1     c       
+2             
+3     d       
+4     F C   H 
+5       G   D 
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:B g:U h:U
+taken own items: A:B E:R
+taken opposite player's items: a:B b:R e:R f:B
+escaped own player's items:
+escaped opposite player's items:
+MOV:C,NORTH
+
+OK 
+OK 
+rest:
+AIが手を解析できなかったのでランダム C
+ opposite
+  0 1 2 3 4 5
+0   h g   B   
+1     c       
+2             
+3     d       
+4     F C   H 
+5       G   D 
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:B g:U h:U
+taken own items: A:B E:R
+taken opposite player's items: a:B b:R e:R f:B
+escaped own player's items:
+escaped opposite player's items:
+ opposite
+  0 1 2 3 4 5
+0   h g   B   
+1     c       
+2             
+3     d       
+4     F C   H 
+5       G   D 
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:B g:U h:U
+taken own items: A:B E:R
+taken opposite player's items: a:B b:R e:R f:B
+escaped own player's items:
+escaped opposite player's items:
+MOV?99b40R99r55R99r24B35B54B99b99r21u33u99r99b20u10u
+MOV?99b40R99r55R99r24B35B54B99b99r21u33u99r99b20u10u
+rest:
+waitBoardInfo:MOV?99b40R99r55R99r24B35B54B99b99r21u33u99r99b20u10u
+ opposite
+  0 1 2 3 4 5
+0   h g   B   
+1     c       
+2             
+3       d     
+4     F     H 
+5       G   D 
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:B g:U h:U
+taken own items: A:B C:R E:R
+taken opposite player's items: a:B b:R e:R f:B
+escaped own player's items:
+escaped opposite player's items:
+MOV:F,WEST
+
+OK 
+OK 
+rest:
+AIが手を解析できなかったのでランダム F
+ opposite
+  0 1 2 3 4 5
+0   h g   B   
+1     c       
+2             
+3       d     
+4     F     H 
+5       G   D 
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:B g:U h:U
+taken own items: A:B C:R E:R
+taken opposite player's items: a:B b:R e:R f:B
+escaped own player's items:
+escaped opposite player's items:
+ opposite
+  0 1 2 3 4 5
+0   h g   B   
+1     c       
+2             
+3       d     
+4     F     H 
+5       G   D 
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:B g:U h:U
+taken own items: A:B C:R E:R
+taken opposite player's items: a:B b:R e:R f:B
+escaped own player's items:
+escaped opposite player's items:
+MOV?99b40R99r55R99r14B35B54B99b99r21u23u99r99b20u10u
+MOV?99b40R99r55R99r14B35B54B99b99r21u23u99r99b20u10u
+rest:
+waitBoardInfo:MOV?99b40R99r55R99r14B35B54B99b99r21u23u99r99b20u10u
+ opposite
+  0 1 2 3 4 5
+0   h g   B   
+1     c       
+2             
+3     d       
+4   F       H 
+5       G   D 
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:B g:U h:U
+taken own items: A:B C:R E:R
+taken opposite player's items: a:B b:R e:R f:B
+escaped own player's items:
+escaped opposite player's items:
+MOV:B,WEST
+
+OK 
+OK 
+rest:
+AIが手を解析できなかったのでランダム B
+ opposite
+  0 1 2 3 4 5
+0   h g   B   
+1     c       
+2             
+3     d       
+4   F       H 
+5       G   D 
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:B g:U h:U
+taken own items: A:B C:R E:R
+taken opposite player's items: a:B b:R e:R f:B
+escaped own player's items:
+escaped opposite player's items:
+ opposite
+  0 1 2 3 4 5
+0   h g   B   
+1     c       
+2             
+3     d       
+4   F       H 
+5       G   D 
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:B g:U h:U
+taken own items: A:B C:R E:R
+taken opposite player's items: a:B b:R e:R f:B
+escaped own player's items:
+escaped opposite player's items:
+MOV?99b30R99r55R99r14B35B54B99b99r22u23u99r99b20u10u
+MOV?99b30R99r55R99r14B35B54B99b99r22u23u99r99b20u10u
+rest:
+waitBoardInfo:MOV?99b30R99r55R99r14B35B54B99b99r22u23u99r99b20u10u
+ opposite
+  0 1 2 3 4 5
+0   h g B     
+1             
+2     c       
+3     d       
+4   F       H 
+5       G   D 
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:B g:U h:U
+taken own items: A:B C:R E:R
+taken opposite player's items: a:B b:R e:R f:B
+escaped own player's items:
+escaped opposite player's items:
+MOV:H,WEST
+
+OK 
+OK 
+rest:
+AIが手を解析できなかったのでランダム H
+ opposite
+  0 1 2 3 4 5
+0   h g B     
+1             
+2     c       
+3     d       
+4   F       H 
+5       G   D 
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:B g:U h:U
+taken own items: A:B C:R E:R
+taken opposite player's items: a:B b:R e:R f:B
+escaped own player's items:
+escaped opposite player's items:
+ opposite
+  0 1 2 3 4 5
+0   h g B     
+1             
+2     c       
+3     d       
+4   F       H 
+5       G   D 
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:B g:U h:U
+taken own items: A:B C:R E:R
+taken opposite player's items: a:B b:R e:R f:B
+escaped own player's items:
+escaped opposite player's items:
+MOV?99b30R99r55R99r14B35B44B99b99r22u13u99r99b20u10u
+MOV?99b30R99r55R99r14B35B44B99b99r22u13u99r99b20u10u
+rest:
+waitBoardInfo:MOV?99b30R99r55R99r14B35B44B99b99r22u13u99r99b20u10u
+ opposite
+  0 1 2 3 4 5
+0   h g B     
+1             
+2     c       
+3   d         
+4   F     H   
+5       G   D 
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:B g:U h:U
+taken own items: A:B C:R E:R
+taken opposite player's items: a:B b:R e:R f:B
+escaped own player's items:
+escaped opposite player's items:
+MOV:H,WEST
+
+OK 
+OK 
+rest:
+AIが手を解析できなかったのでランダム H
+ opposite
+  0 1 2 3 4 5
+0   h g B     
+1             
+2     c       
+3   d         
+4   F     H   
+5       G   D 
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:B g:U h:U
+taken own items: A:B C:R E:R
+taken opposite player's items: a:B b:R e:R f:B
+escaped own player's items:
+escaped opposite player's items:
+ opposite
+  0 1 2 3 4 5
+0   h g B     
+1             
+2     c       
+3   d         
+4   F     H   
+5       G   D 
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:B g:U h:U
+taken own items: A:B C:R E:R
+taken opposite player's items: a:B b:R e:R f:B
+escaped own player's items:
+escaped opposite player's items:
+MOV?99b30R99r55R99r14B35B34B99b99r22u23u99r99b20u10u
+MOV?99b30R99r55R99r14B35B34B99b99r22u23u99r99b20u10u
+rest:
+waitBoardInfo:MOV?99b30R99r55R99r14B35B34B99b99r22u23u99r99b20u10u
+ opposite
+  0 1 2 3 4 5
+0   h g B     
+1             
+2     c       
+3     d       
+4   F   H     
+5       G   D 
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:B g:U h:U
+taken own items: A:B C:R E:R
+taken opposite player's items: a:B b:R e:R f:B
+escaped own player's items:
+escaped opposite player's items:
+MOV:B,WEST
+
+OKB
+OKB
+rest:
+AIが手を解析できなかったのでランダム B
+ opposite
+  0 1 2 3 4 5
+0   h g B     
+1             
+2     c       
+3     d       
+4   F   H     
+5       G   D 
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:B g:U h:U
+taken own items: A:B C:R E:R
+taken opposite player's items: a:B b:R e:R f:B
+escaped own player's items:
+escaped opposite player's items:
+ opposite
+  0 1 2 3 4 5
+0   h g B     
+1             
+2     c       
+3     d       
+4   F   H     
+5       G   D 
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:B g:U h:U
+taken own items: A:B C:R E:R
+taken opposite player's items: a:B b:R e:R f:B
+escaped own player's items:
+escaped opposite player's items:
+MOV?99b20R99r55R99r14B35B34B99b99r22u24u99r99b99b10u
+MOV?99b20R99r55R99r14B35B34B99b99r22u24u99r99b99b10u
+rest:
+waitBoardInfo:MOV?99b20R99r55R99r14B35B34B99b99r22u24u99r99b99b10u
+ opposite
+  0 1 2 3 4 5
+0   h B       
+1             
+2     c       
+3             
+4   F d H     
+5       G   D 
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:B g:B h:U
+taken own items: A:B C:R E:R
+taken opposite player's items: a:B b:R e:R f:B g:B
+escaped own player's items:
+escaped opposite player's items:
+MOV:F,WEST
+
+OK 
+OK 
+rest:
+AIが手を解析できなかったのでランダム F
+ opposite
+  0 1 2 3 4 5
+0   h B       
+1             
+2     c       
+3             
+4   F d H     
+5       G   D 
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:B g:B h:U
+taken own items: A:B C:R E:R
+taken opposite player's items: a:B b:R e:R f:B g:B
+escaped own player's items:
+escaped opposite player's items:
+ opposite
+  0 1 2 3 4 5
+0   h B       
+1             
+2     c       
+3             
+4   F d H     
+5       G   D 
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:B g:B h:U
+taken own items: A:B C:R E:R
+taken opposite player's items: a:B b:R e:R f:B g:B
+escaped own player's items:
+escaped opposite player's items:
+MOV?99b20R99r55R99r04B35B34B99b99r22u23u99r99b99b10u
+MOV?99b20R99r55R99r04B35B34B99b99r22u23u99r99b99b10u
+rest:
+waitBoardInfo:MOV?99b20R99r55R99r04B35B34B99b99r22u23u99r99b99b10u
+ opposite
+  0 1 2 3 4 5
+0   h B       
+1             
+2     c       
+3     d       
+4 F     H     
+5       G   D 
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:B g:B h:U
+taken own items: A:B C:R E:R
+taken opposite player's items: a:B b:R e:R f:B g:B
+escaped own player's items:
+escaped opposite player's items:
+MOV:D,WEST
+
+OK 
+OK 
+rest:
+AIが手を解析できなかったのでランダム D
+ opposite
+  0 1 2 3 4 5
+0   h B       
+1             
+2     c       
+3     d       
+4 F     H     
+5       G   D 
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:B g:B h:U
+taken own items: A:B C:R E:R
+taken opposite player's items: a:B b:R e:R f:B g:B
+escaped own player's items:
+escaped opposite player's items:
+ opposite
+  0 1 2 3 4 5
+0   h B       
+1             
+2     c       
+3     d       
+4 F     H     
+5       G   D 
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:B g:B h:U
+taken own items: A:B C:R E:R
+taken opposite player's items: a:B b:R e:R f:B g:B
+escaped own player's items:
+escaped opposite player's items:
+MOV?99b20R99r45R99r04B35B34B99b99r12u23u99r99b99b10u
+MOV?99b20R99r45R99r04B35B34B99b99r12u23u99r99b99b10u
+rest:
+waitBoardInfo:MOV?99b20R99r45R99r04B35B34B99b99r12u23u99r99b99b10u
+ opposite
+  0 1 2 3 4 5
+0   h B       
+1             
+2   c         
+3     d       
+4 F     H     
+5       G D   
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:B g:B h:U
+taken own items: A:B C:R E:R
+taken opposite player's items: a:B b:R e:R f:B g:B
+escaped own player's items:
+escaped opposite player's items:
+MOV:H,EAST
+
+OK 
+OK 
+rest:
+AIが手を解析できなかったのでランダム H
+ opposite
+  0 1 2 3 4 5
+0   h B       
+1             
+2   c         
+3     d       
+4 F     H     
+5       G D   
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:B g:B h:U
+taken own items: A:B C:R E:R
+taken opposite player's items: a:B b:R e:R f:B g:B
+escaped own player's items:
+escaped opposite player's items:
+ opposite
+  0 1 2 3 4 5
+0   h B       
+1             
+2   c         
+3     d       
+4 F     H     
+5       G D   
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:B g:B h:U
+taken own items: A:B C:R E:R
+taken opposite player's items: a:B b:R e:R f:B g:B
+escaped own player's items:
+escaped opposite player's items:
+MOV?99b20R99r45R99r04B35B44B99b99r12u22u99r99b99b10u
+MOV?99b20R99r45R99r04B35B44B99b99r12u22u99r99b99b10u
+rest:
+waitBoardInfo:MOV?99b20R99r45R99r04B35B44B99b99r12u22u99r99b99b10u
+ opposite
+  0 1 2 3 4 5
+0   h B       
+1             
+2   c d       
+3             
+4 F       H   
+5       G D   
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:B g:B h:U
+taken own items: A:B C:R E:R
+taken opposite player's items: a:B b:R e:R f:B g:B
+escaped own player's items:
+escaped opposite player's items:
+MOV:H,NORTH
+
+OK 
+OK 
+rest:
+AIが手を解析できなかったのでランダム H
+ opposite
+  0 1 2 3 4 5
+0   h B       
+1             
+2   c d       
+3             
+4 F       H   
+5       G D   
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:B g:B h:U
+taken own items: A:B C:R E:R
+taken opposite player's items: a:B b:R e:R f:B g:B
+escaped own player's items:
+escaped opposite player's items:
+ opposite
+  0 1 2 3 4 5
+0   h B       
+1             
+2   c d       
+3             
+4 F       H   
+5       G D   
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:B g:B h:U
+taken own items: A:B C:R E:R
+taken opposite player's items: a:B b:R e:R f:B g:B
+escaped own player's items:
+escaped opposite player's items:
+MOV?99b20R99r45R99r04B35B43B99b99r02u22u99r99b99b10u
+MOV?99b20R99r45R99r04B35B43B99b99r02u22u99r99b99b10u
+rest:
+waitBoardInfo:MOV?99b20R99r45R99r04B35B43B99b99r02u22u99r99b99b10u
+ opposite
+  0 1 2 3 4 5
+0   h B       
+1             
+2 c   d       
+3         H   
+4 F           
+5       G D   
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:B g:B h:U
+taken own items: A:B C:R E:R
+taken opposite player's items: a:B b:R e:R f:B g:B
+escaped own player's items:
+escaped opposite player's items:
+MOV:B,EAST
+
+OK 
+OK 
+rest:
+AIが手を解析できなかったのでランダム B
+ opposite
+  0 1 2 3 4 5
+0   h B       
+1             
+2 c   d       
+3         H   
+4 F           
+5       G D   
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:B g:B h:U
+taken own items: A:B C:R E:R
+taken opposite player's items: a:B b:R e:R f:B g:B
+escaped own player's items:
+escaped opposite player's items:
+ opposite
+  0 1 2 3 4 5
+0   h B       
+1             
+2 c   d       
+3         H   
+4 F           
+5       G D   
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:B g:B h:U
+taken own items: A:B C:R E:R
+taken opposite player's items: a:B b:R e:R f:B g:B
+escaped own player's items:
+escaped opposite player's items:
+MOV?99b30R99r45R99r04B35B43B99b99r02u22u99r99b99b11u
+MOV?99b30R99r45R99r04B35B43B99b99r02u22u99r99b99b11u
+rest:
+waitBoardInfo:MOV?99b30R99r45R99r04B35B43B99b99r02u22u99r99b99b11u
+ opposite
+  0 1 2 3 4 5
+0       B     
+1   h         
+2 c   d       
+3         H   
+4 F           
+5       G D   
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:B g:B h:U
+taken own items: A:B C:R E:R
+taken opposite player's items: a:B b:R e:R f:B g:B
+escaped own player's items:
+escaped opposite player's items:
+MOV:D,EAST
+
+OK 
+OK 
+rest:
+AIが手を解析できなかったのでランダム D
+ opposite
+  0 1 2 3 4 5
+0       B     
+1   h         
+2 c   d       
+3         H   
+4 F           
+5       G D   
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:B g:B h:U
+taken own items: A:B C:R E:R
+taken opposite player's items: a:B b:R e:R f:B g:B
+escaped own player's items:
+escaped opposite player's items:
+ opposite
+  0 1 2 3 4 5
+0       B     
+1   h         
+2 c   d       
+3         H   
+4 F           
+5       G D   
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:B g:B h:U
+taken own items: A:B C:R E:R
+taken opposite player's items: a:B b:R e:R f:B g:B
+escaped own player's items:
+escaped opposite player's items:
+MOV?99b30R99r55R99r04B35B43B99b99r02u22u99r99b99b01u
+MOV?99b30R99r55R99r04B35B43B99b99r02u22u99r99b99b01u
+rest:
+waitBoardInfo:MOV?99b30R99r55R99r04B35B43B99b99r02u22u99r99b99b01u
+ opposite
+  0 1 2 3 4 5
+0       B     
+1 h           
+2 c   d       
+3         H   
+4 F           
+5       G   D 
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:B g:B h:U
+taken own items: A:B C:R E:R
+taken opposite player's items: a:B b:R e:R f:B g:B
+escaped own player's items:
+escaped opposite player's items:
+MOV:G,EAST
+
+OK 
+OK 
+rest:
+AIが手を解析できなかったのでランダム G
+ opposite
+  0 1 2 3 4 5
+0       B     
+1 h           
+2 c   d       
+3         H   
+4 F           
+5       G   D 
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:B g:B h:U
+taken own items: A:B C:R E:R
+taken opposite player's items: a:B b:R e:R f:B g:B
+escaped own player's items:
+escaped opposite player's items:
+ opposite
+  0 1 2 3 4 5
+0       B     
+1 h           
+2 c   d       
+3         H   
+4 F           
+5       G   D 
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:B g:B h:U
+taken own items: A:B C:R E:R
+taken opposite player's items: a:B b:R e:R f:B g:B
+escaped own player's items:
+escaped opposite player's items:
+MOV?99b30R99r55R99r04B45B43B99b99r02u22u99r99b99b11u
+MOV?99b30R99r55R99r04B45B43B99b99r02u22u99r99b99b11u
+rest:
+waitBoardInfo:MOV?99b30R99r55R99r04B45B43B99b99r02u22u99r99b99b11u
+ opposite
+  0 1 2 3 4 5
+0       B     
+1   h         
+2 c   d       
+3         H   
+4 F           
+5         G D 
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:B g:B h:U
+taken own items: A:B C:R E:R
+taken opposite player's items: a:B b:R e:R f:B g:B
+escaped own player's items:
+escaped opposite player's items:
+MOV:F,EAST
+
+OK 
+OK 
+rest:
+AIが手を解析できなかったのでランダム F
+ opposite
+  0 1 2 3 4 5
+0       B     
+1   h         
+2 c   d       
+3         H   
+4 F           
+5         G D 
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:B g:B h:U
+taken own items: A:B C:R E:R
+taken opposite player's items: a:B b:R e:R f:B g:B
+escaped own player's items:
+escaped opposite player's items:
+ opposite
+  0 1 2 3 4 5
+0       B     
+1   h         
+2 c   d       
+3         H   
+4 F           
+5         G D 
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:B g:B h:U
+taken own items: A:B C:R E:R
+taken opposite player's items: a:B b:R e:R f:B g:B
+escaped own player's items:
+escaped opposite player's items:
+MOV?99b30R99r55R99r14B45B43B99b99r02u22u99r99b99b10u
+MOV?99b30R99r55R99r14B45B43B99b99r02u22u99r99b99b10u
+rest:
+waitBoardInfo:MOV?99b30R99r55R99r14B45B43B99b99r02u22u99r99b99b10u
+ opposite
+  0 1 2 3 4 5
+0   h   B     
+1             
+2 c   d       
+3         H   
+4   F         
+5         G D 
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:B g:B h:U
+taken own items: A:B C:R E:R
+taken opposite player's items: a:B b:R e:R f:B g:B
+escaped own player's items:
+escaped opposite player's items:
+MOV:F,EAST
+
+OK 
+OK 
+rest:
+AIが手を解析できなかったのでランダム F
+ opposite
+  0 1 2 3 4 5
+0   h   B     
+1             
+2 c   d       
+3         H   
+4   F         
+5         G D 
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:B g:B h:U
+taken own items: A:B C:R E:R
+taken opposite player's items: a:B b:R e:R f:B g:B
+escaped own player's items:
+escaped opposite player's items:
+ opposite
+  0 1 2 3 4 5
+0   h   B     
+1             
+2 c   d       
+3         H   
+4   F         
+5         G D 
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:B g:B h:U
+taken own items: A:B C:R E:R
+taken opposite player's items: a:B b:R e:R f:B g:B
+escaped own player's items:
+escaped opposite player's items:
+MOV?99b30R99r55R99r24B45B43B99b99r02u32u99r99b99b10u
+MOV?99b30R99r55R99r24B45B43B99b99r02u32u99r99b99b10u
+rest:
+waitBoardInfo:MOV?99b30R99r55R99r24B45B43B99b99r02u32u99r99b99b10u
+ opposite
+  0 1 2 3 4 5
+0   h   B     
+1             
+2 c     d     
+3         H   
+4     F       
+5         G D 
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:B g:B h:U
+taken own items: A:B C:R E:R
+taken opposite player's items: a:B b:R e:R f:B g:B
+escaped own player's items:
+escaped opposite player's items:
+MOV:B,SOUTH
+
+OK 
+OK 
+rest:
+AIが手を解析できなかったのでランダム B
+ opposite
+  0 1 2 3 4 5
+0   h   B     
+1             
+2 c     d     
+3         H   
+4     F       
+5         G D 
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:B g:B h:U
+taken own items: A:B C:R E:R
+taken opposite player's items: a:B b:R e:R f:B g:B
+escaped own player's items:
+escaped opposite player's items:
+ opposite
+  0 1 2 3 4 5
+0   h   B     
+1             
+2 c     d     
+3         H   
+4     F       
+5         G D 
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:B g:B h:U
+taken own items: A:B C:R E:R
+taken opposite player's items: a:B b:R e:R f:B g:B
+escaped own player's items:
+escaped opposite player's items:
+MOV?99b31R99r55R99r24B45B43B99b99r02u32u99r99b99b20u
+MOV?99b31R99r55R99r24B45B43B99b99r02u32u99r99b99b20u
+rest:
+waitBoardInfo:MOV?99b31R99r55R99r24B45B43B99b99r02u32u99r99b99b20u
+ opposite
+  0 1 2 3 4 5
+0     h       
+1       B     
+2 c     d     
+3         H   
+4     F       
+5         G D 
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:B g:B h:U
+taken own items: A:B C:R E:R
+taken opposite player's items: a:B b:R e:R f:B g:B
+escaped own player's items:
+escaped opposite player's items:
+MOV:F,EAST
+
+OK 
+OK 
+rest:
+AIが手を解析できなかったのでランダム F
+ opposite
+  0 1 2 3 4 5
+0     h       
+1       B     
+2 c     d     
+3         H   
+4     F       
+5         G D 
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:B g:B h:U
+taken own items: A:B C:R E:R
+taken opposite player's items: a:B b:R e:R f:B g:B
+escaped own player's items:
+escaped opposite player's items:
+ opposite
+  0 1 2 3 4 5
+0     h       
+1       B     
+2 c     d     
+3         H   
+4     F       
+5         G D 
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:B g:B h:U
+taken own items: A:B C:R E:R
+taken opposite player's items: a:B b:R e:R f:B g:B
+escaped own player's items:
+escaped opposite player's items:
+MOV?99b31R99r55R99r34B45B43B99b99r02u32u99r99b99b10u
+MOV?99b31R99r55R99r34B45B43B99b99r02u32u99r99b99b10u
+rest:
+waitBoardInfo:MOV?99b31R99r55R99r34B45B43B99b99r02u32u99r99b99b10u
+ opposite
+  0 1 2 3 4 5
+0   h         
+1       B     
+2 c     d     
+3         H   
+4       F     
+5         G D 
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:B g:B h:U
+taken own items: A:B C:R E:R
+taken opposite player's items: a:B b:R e:R f:B g:B
+escaped own player's items:
+escaped opposite player's items:
+MOV:D,NORTH
+
+OK 
+OK 
+rest:
+AIが手を解析できなかったのでランダム D
+ opposite
+  0 1 2 3 4 5
+0   h         
+1       B     
+2 c     d     
+3         H   
+4       F     
+5         G D 
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:B g:B h:U
+taken own items: A:B C:R E:R
+taken opposite player's items: a:B b:R e:R f:B g:B
+escaped own player's items:
+escaped opposite player's items:
+ opposite
+  0 1 2 3 4 5
+0   h         
+1       B     
+2 c     d     
+3         H   
+4       F     
+5         G D 
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:B g:B h:U
+taken own items: A:B C:R E:R
+taken opposite player's items: a:B b:R e:R f:B g:B
+escaped own player's items:
+escaped opposite player's items:
+MOV?99b31R99r54R99r34B45B43B99b99r02u42u99r99b99b10u
+MOV?99b31R99r54R99r34B45B43B99b99r02u42u99r99b99b10u
+rest:
+waitBoardInfo:MOV?99b31R99r54R99r34B45B43B99b99r02u42u99r99b99b10u
+ opposite
+  0 1 2 3 4 5
+0   h         
+1       B     
+2 c       d   
+3         H   
+4       F   D 
+5         G   
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:B g:B h:U
+taken own items: A:B C:R E:R
+taken opposite player's items: a:B b:R e:R f:B g:B
+escaped own player's items:
+escaped opposite player's items:
+MOV:F,EAST
+
+OK 
+OK 
+rest:
+AIが手を解析できなかったのでランダム F
+ opposite
+  0 1 2 3 4 5
+0   h         
+1       B     
+2 c       d   
+3         H   
+4       F   D 
+5         G   
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:B g:B h:U
+taken own items: A:B C:R E:R
+taken opposite player's items: a:B b:R e:R f:B g:B
+escaped own player's items:
+escaped opposite player's items:
+ opposite
+  0 1 2 3 4 5
+0   h         
+1       B     
+2 c       d   
+3         H   
+4       F   D 
+5         G   
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:B g:B h:U
+taken own items: A:B C:R E:R
+taken opposite player's items: a:B b:R e:R f:B g:B
+escaped own player's items:
+escaped opposite player's items:
+MOV?99b31R99r54R99r44B45B43B99b99r03u42u99r99b99b10u
+MOV?99b31R99r54R99r44B45B43B99b99r03u42u99r99b99b10u
+rest:
+waitBoardInfo:MOV?99b31R99r54R99r44B45B43B99b99r03u42u99r99b99b10u
+ opposite
+  0 1 2 3 4 5
+0   h         
+1       B     
+2         d   
+3 c       H   
+4         F D 
+5         G   
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:B g:B h:U
+taken own items: A:B C:R E:R
+taken opposite player's items: a:B b:R e:R f:B g:B
+escaped own player's items:
+escaped opposite player's items:
+MOV:B,WEST
+
+OK 
+OK 
+rest:
+AIが手を解析できなかったのでランダム B
+ opposite
+  0 1 2 3 4 5
+0   h         
+1       B     
+2         d   
+3 c       H   
+4         F D 
+5         G   
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:B g:B h:U
+taken own items: A:B C:R E:R
+taken opposite player's items: a:B b:R e:R f:B g:B
+escaped own player's items:
+escaped opposite player's items:
+ opposite
+  0 1 2 3 4 5
+0   h         
+1       B     
+2         d   
+3 c       H   
+4         F D 
+5         G   
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:B g:B h:U
+taken own items: A:B C:R E:R
+taken opposite player's items: a:B b:R e:R f:B g:B
+escaped own player's items:
+escaped opposite player's items:
+MOV?99b21R99r54R99r44B45B43B99b99r03u41u99r99b99b10u
+MOV?99b21R99r54R99r44B45B43B99b99r03u41u99r99b99b10u
+rest:
+waitBoardInfo:MOV?99b21R99r54R99r44B45B43B99b99r03u41u99r99b99b10u
+ opposite
+  0 1 2 3 4 5
+0   h         
+1     B   d   
+2             
+3 c       H   
+4         F D 
+5         G   
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:B g:B h:U
+taken own items: A:B C:R E:R
+taken opposite player's items: a:B b:R e:R f:B g:B
+escaped own player's items:
+escaped opposite player's items:
+MOV:H,NORTH
+
+OK 
+OK 
+rest:
+AIが手を解析できなかったのでランダム H
+ opposite
+  0 1 2 3 4 5
+0   h         
+1     B   d   
+2             
+3 c       H   
+4         F D 
+5         G   
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:B g:B h:U
+taken own items: A:B C:R E:R
+taken opposite player's items: a:B b:R e:R f:B g:B
+escaped own player's items:
+escaped opposite player's items:
+ opposite
+  0 1 2 3 4 5
+0   h         
+1     B   d   
+2             
+3 c       H   
+4         F D 
+5         G   
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:B g:B h:U
+taken own items: A:B C:R E:R
+taken opposite player's items: a:B b:R e:R f:B g:B
+escaped own player's items:
+escaped opposite player's items:
+MOV?99b21R99r54R99r44B45B42B99b99r03u31u99r99b99b10u
+MOV?99b21R99r54R99r44B45B42B99b99r03u31u99r99b99b10u
+rest:
+waitBoardInfo:MOV?99b21R99r54R99r44B45B42B99b99r03u31u99r99b99b10u
+ opposite
+  0 1 2 3 4 5
+0   h         
+1     B d     
+2         H   
+3 c           
+4         F D 
+5         G   
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:B g:B h:U
+taken own items: A:B C:R E:R
+taken opposite player's items: a:B b:R e:R f:B g:B
+escaped own player's items:
+escaped opposite player's items:
+MOV:D,NORTH
+
+OK 
+OK 
+rest:
+AIが手を解析できなかったのでランダム D
+ opposite
+  0 1 2 3 4 5
+0   h         
+1     B d     
+2         H   
+3 c           
+4         F D 
+5         G   
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:B g:B h:U
+taken own items: A:B C:R E:R
+taken opposite player's items: a:B b:R e:R f:B g:B
+escaped own player's items:
+escaped opposite player's items:
+ opposite
+  0 1 2 3 4 5
+0   h         
+1     B d     
+2         H   
+3 c           
+4         F D 
+5         G   
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:B g:B h:U
+taken own items: A:B C:R E:R
+taken opposite player's items: a:B b:R e:R f:B g:B
+escaped own player's items:
+escaped opposite player's items:
+MOV?99b21R99r53R99r44B45B42B99b99r03u30u99r99b99b10u
+MOV?99b21R99r53R99r44B45B42B99b99r03u30u99r99b99b10u
+rest:
+waitBoardInfo:MOV?99b21R99r53R99r44B45B42B99b99r03u30u99r99b99b10u
+ opposite
+  0 1 2 3 4 5
+0   h   d     
+1     B       
+2         H   
+3 c         D 
+4         F   
+5         G   
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:B g:B h:U
+taken own items: A:B C:R E:R
+taken opposite player's items: a:B b:R e:R f:B g:B
+escaped own player's items:
+escaped opposite player's items:
+MOV:F,EAST
+
+OK 
+OK 
+rest:
+AIが手を解析できなかったのでランダム F
+ opposite
+  0 1 2 3 4 5
+0   h   d     
+1     B       
+2         H   
+3 c         D 
+4         F   
+5         G   
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:B g:B h:U
+taken own items: A:B C:R E:R
+taken opposite player's items: a:B b:R e:R f:B g:B
+escaped own player's items:
+escaped opposite player's items:
+ opposite
+  0 1 2 3 4 5
+0   h   d     
+1     B       
+2         H   
+3 c         D 
+4         F   
+5         G   
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:B g:B h:U
+taken own items: A:B C:R E:R
+taken opposite player's items: a:B b:R e:R f:B g:B
+escaped own player's items:
+escaped opposite player's items:
+MOV?99b21R99r53R99r54B45B42B99b99r03u20u99r99b99b10u
+MOV?99b21R99r53R99r54B45B42B99b99r03u20u99r99b99b10u
+rest:
+waitBoardInfo:MOV?99b21R99r53R99r54B45B42B99b99r03u20u99r99b99b10u
+ opposite
+  0 1 2 3 4 5
+0   h d       
+1     B       
+2         H   
+3 c         D 
+4           F 
+5         G   
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:B g:B h:U
+taken own items: A:B C:R E:R
+taken opposite player's items: a:B b:R e:R f:B g:B
+escaped own player's items:
+escaped opposite player's items:
+MOV:B,EAST
+
+OK 
+OK 
+rest:
+AIが手を解析できなかったのでランダム B
+ opposite
+  0 1 2 3 4 5
+0   h d       
+1     B       
+2         H   
+3 c         D 
+4           F 
+5         G   
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:B g:B h:U
+taken own items: A:B C:R E:R
+taken opposite player's items: a:B b:R e:R f:B g:B
+escaped own player's items:
+escaped opposite player's items:
+ opposite
+  0 1 2 3 4 5
+0   h d       
+1     B       
+2         H   
+3 c         D 
+4           F 
+5         G   
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:B g:B h:U
+taken own items: A:B C:R E:R
+taken opposite player's items: a:B b:R e:R f:B g:B
+escaped own player's items:
+escaped opposite player's items:
+MOV?99b31R99r53R99r54B45B42B99b99r03u20u99r99b99b11u
+MOV?99b31R99r53R99r54B45B42B99b99r03u20u99r99b99b11u
+rest:
+waitBoardInfo:MOV?99b31R99r53R99r54B45B42B99b99r03u20u99r99b99b11u
+ opposite
+  0 1 2 3 4 5
+0     d       
+1   h   B     
+2         H   
+3 c         D 
+4           F 
+5         G   
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:B g:B h:U
+taken own items: A:B C:R E:R
+taken opposite player's items: a:B b:R e:R f:B g:B
+escaped own player's items:
+escaped opposite player's items:
+MOV:G,EAST
+
+OK 
+OK 
+rest:
+AIが手を解析できなかったのでランダム G
+ opposite
+  0 1 2 3 4 5
+0     d       
+1   h   B     
+2         H   
+3 c         D 
+4           F 
+5         G   
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:B g:B h:U
+taken own items: A:B C:R E:R
+taken opposite player's items: a:B b:R e:R f:B g:B
+escaped own player's items:
+escaped opposite player's items:
+ opposite
+  0 1 2 3 4 5
+0     d       
+1   h   B     
+2         H   
+3 c         D 
+4           F 
+5         G   
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:B g:B h:U
+taken own items: A:B C:R E:R
+taken opposite player's items: a:B b:R e:R f:B g:B
+escaped own player's items:
+escaped opposite player's items:
+MOV?99b31R99r53R99r54B55B42B99b99r02u20u99r99b99b11u
+MOV?99b31R99r53R99r54B55B42B99b99r02u20u99r99b99b11u
+rest:
+waitBoardInfo:MOV?99b31R99r53R99r54B55B42B99b99r02u20u99r99b99b11u
+ opposite
+  0 1 2 3 4 5
+0     d       
+1   h   B     
+2 c       H   
+3           D 
+4           F 
+5           G 
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:B g:B h:U
+taken own items: A:B C:R E:R
+taken opposite player's items: a:B b:R e:R f:B g:B
+escaped own player's items:
+escaped opposite player's items:
+MOV:G,WEST
+
+OK 
+OK 
+rest:
+AIが手を解析できなかったのでランダム G
+ opposite
+  0 1 2 3 4 5
+0     d       
+1   h   B     
+2 c       H   
+3           D 
+4           F 
+5           G 
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:B g:B h:U
+taken own items: A:B C:R E:R
+taken opposite player's items: a:B b:R e:R f:B g:B
+escaped own player's items:
+escaped opposite player's items:
+ opposite
+  0 1 2 3 4 5
+0     d       
+1   h   B     
+2 c       H   
+3           D 
+4           F 
+5           G 
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:B g:B h:U
+taken own items: A:B C:R E:R
+taken opposite player's items: a:B b:R e:R f:B g:B
+escaped own player's items:
+escaped opposite player's items:
+MOV?99b31R99r53R99r54B45B42B99b99r02u21u99r99b99b11u
+MOV?99b31R99r53R99r54B45B42B99b99r02u21u99r99b99b11u
+rest:
+waitBoardInfo:MOV?99b31R99r53R99r54B45B42B99b99r02u21u99r99b99b11u
+ opposite
+  0 1 2 3 4 5
+0             
+1   h d B     
+2 c       H   
+3           D 
+4           F 
+5         G   
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:B g:B h:U
+taken own items: A:B C:R E:R
+taken opposite player's items: a:B b:R e:R f:B g:B
+escaped own player's items:
+escaped opposite player's items:
+MOV:H,NORTH
+
+OK 
+OK 
+rest:
+AIが手を解析できなかったのでランダム H
+ opposite
+  0 1 2 3 4 5
+0             
+1   h d B     
+2 c       H   
+3           D 
+4           F 
+5         G   
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:B g:B h:U
+taken own items: A:B C:R E:R
+taken opposite player's items: a:B b:R e:R f:B g:B
+escaped own player's items:
+escaped opposite player's items:
+ opposite
+  0 1 2 3 4 5
+0             
+1   h d B     
+2 c       H   
+3           D 
+4           F 
+5         G   
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:B g:B h:U
+taken own items: A:B C:R E:R
+taken opposite player's items: a:B b:R e:R f:B g:B
+escaped own player's items:
+escaped opposite player's items:
+MOV?99b31R99r53R99r54B45B41B99b99r02u21u99r99b99b01u
+MOV?99b31R99r53R99r54B45B41B99b99r02u21u99r99b99b01u
+rest:
+waitBoardInfo:MOV?99b31R99r53R99r54B45B41B99b99r02u21u99r99b99b01u
+ opposite
+  0 1 2 3 4 5
+0             
+1 h   d B H   
+2 c           
+3           D 
+4           F 
+5         G   
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:B g:B h:U
+taken own items: A:B C:R E:R
+taken opposite player's items: a:B b:R e:R f:B g:B
+escaped own player's items:
+escaped opposite player's items:
+MOV:H,SOUTH
+
+OK 
+OK 
+rest:
+AIが手を解析できなかったのでランダム H
+ opposite
+  0 1 2 3 4 5
+0             
+1 h   d B H   
+2 c           
+3           D 
+4           F 
+5         G   
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:B g:B h:U
+taken own items: A:B C:R E:R
+taken opposite player's items: a:B b:R e:R f:B g:B
+escaped own player's items:
+escaped opposite player's items:
+ opposite
+  0 1 2 3 4 5
+0             
+1 h   d B H   
+2 c           
+3           D 
+4           F 
+5         G   
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:B g:B h:U
+taken own items: A:B C:R E:R
+taken opposite player's items: a:B b:R e:R f:B g:B
+escaped own player's items:
+escaped opposite player's items:
+MOV?99b31R99r53R99r54B45B42B99b99r02u20u99r99b99b01u
+MOV?99b31R99r53R99r54B45B42B99b99r02u20u99r99b99b01u
+rest:
+waitBoardInfo:MOV?99b31R99r53R99r54B45B42B99b99r02u20u99r99b99b01u
+ opposite
+  0 1 2 3 4 5
+0     d       
+1 h     B     
+2 c       H   
+3           D 
+4           F 
+5         G   
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:B g:B h:U
+taken own items: A:B C:R E:R
+taken opposite player's items: a:B b:R e:R f:B g:B
+escaped own player's items:
+escaped opposite player's items:
+MOV:G,EAST
+
+OK 
+OK 
+rest:
+AIが手を解析できなかったのでランダム G
+ opposite
+  0 1 2 3 4 5
+0     d       
+1 h     B     
+2 c       H   
+3           D 
+4           F 
+5         G   
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:B g:B h:U
+taken own items: A:B C:R E:R
+taken opposite player's items: a:B b:R e:R f:B g:B
+escaped own player's items:
+escaped opposite player's items:
+ opposite
+  0 1 2 3 4 5
+0     d       
+1 h     B     
+2 c       H   
+3           D 
+4           F 
+5         G   
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:B g:B h:U
+taken own items: A:B C:R E:R
+taken opposite player's items: a:B b:R e:R f:B g:B
+escaped own player's items:
+escaped opposite player's items:
+MOV?99b31R99r53R99r54B55B42B99b99r02u21u99r99b99b01u
+MOV?99b31R99r53R99r54B55B42B99b99r02u21u99r99b99b01u
+rest:
+waitBoardInfo:MOV?99b31R99r53R99r54B55B42B99b99r02u21u99r99b99b01u
+ opposite
+  0 1 2 3 4 5
+0             
+1 h   d B     
+2 c       H   
+3           D 
+4           F 
+5           G 
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:B g:B h:U
+taken own items: A:B C:R E:R
+taken opposite player's items: a:B b:R e:R f:B g:B
+escaped own player's items:
+escaped opposite player's items:
+MOV:D,NORTH
+
+OK 
+OK 
+rest:
+AIが手を解析できなかったのでランダム D
+ opposite
+  0 1 2 3 4 5
+0             
+1 h   d B     
+2 c       H   
+3           D 
+4           F 
+5           G 
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:B g:B h:U
+taken own items: A:B C:R E:R
+taken opposite player's items: a:B b:R e:R f:B g:B
+escaped own player's items:
+escaped opposite player's items:
+ opposite
+  0 1 2 3 4 5
+0             
+1 h   d B     
+2 c       H   
+3           D 
+4           F 
+5           G 
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:B g:B h:U
+taken own items: A:B C:R E:R
+taken opposite player's items: a:B b:R e:R f:B g:B
+escaped own player's items:
+escaped opposite player's items:
+MOV?99b31R99r52R99r54B55B42B99b99r02u20u99r99b99b01u
+MOV?99b31R99r52R99r54B55B42B99b99r02u20u99r99b99b01u
+rest:
+waitBoardInfo:MOV?99b31R99r52R99r54B55B42B99b99r02u20u99r99b99b01u
+ opposite
+  0 1 2 3 4 5
+0     d       
+1 h     B     
+2 c       H D 
+3             
+4           F 
+5           G 
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:B g:B h:U
+taken own items: A:B C:R E:R
+taken opposite player's items: a:B b:R e:R f:B g:B
+escaped own player's items:
+escaped opposite player's items:
+MOV:B,EAST
+
+OK 
+OK 
+rest:
+AIが手を解析できなかったのでランダム B
+ opposite
+  0 1 2 3 4 5
+0     d       
+1 h     B     
+2 c       H D 
+3             
+4           F 
+5           G 
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:B g:B h:U
+taken own items: A:B C:R E:R
+taken opposite player's items: a:B b:R e:R f:B g:B
+escaped own player's items:
+escaped opposite player's items:
+ opposite
+  0 1 2 3 4 5
+0     d       
+1 h     B     
+2 c       H D 
+3             
+4           F 
+5           G 
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:B g:B h:U
+taken own items: A:B C:R E:R
+taken opposite player's items: a:B b:R e:R f:B g:B
+escaped own player's items:
+escaped opposite player's items:
+MOV?99b41R99r52R99r54B55B42B99b99r02u20u99r99b99b11u
+MOV?99b41R99r52R99r54B55B42B99b99r02u20u99r99b99b11u
+rest:
+waitBoardInfo:MOV?99b41R99r52R99r54B55B42B99b99r02u20u99r99b99b11u
+ opposite
+  0 1 2 3 4 5
+0     d       
+1   h     B   
+2 c       H D 
+3             
+4           F 
+5           G 
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:B g:B h:U
+taken own items: A:B C:R E:R
+taken opposite player's items: a:B b:R e:R f:B g:B
+escaped own player's items:
+escaped opposite player's items:
+MOV:F,NORTH
+
+OK 
+OK 
+rest:
+AIが手を解析できなかったのでランダム F
+ opposite
+  0 1 2 3 4 5
+0     d       
+1   h     B   
+2 c       H D 
+3             
+4           F 
+5           G 
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:B g:B h:U
+taken own items: A:B C:R E:R
+taken opposite player's items: a:B b:R e:R f:B g:B
+escaped own player's items:
+escaped opposite player's items:
+ opposite
+  0 1 2 3 4 5
+0     d       
+1   h     B   
+2 c       H D 
+3             
+4           F 
+5           G 
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:B g:B h:U
+taken own items: A:B C:R E:R
+taken opposite player's items: a:B b:R e:R f:B g:B
+escaped own player's items:
+escaped opposite player's items:
+MOV?99b41R99r52R99r53B55B42B99b99r02u20u99r99b99b01u
+MOV?99b41R99r52R99r53B55B42B99b99r02u20u99r99b99b01u
+rest:
+waitBoardInfo:MOV?99b41R99r52R99r53B55B42B99b99r02u20u99r99b99b01u
+ opposite
+  0 1 2 3 4 5
+0     d       
+1 h       B   
+2 c       H D 
+3           F 
+4             
+5           G 
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:B g:B h:U
+taken own items: A:B C:R E:R
+taken opposite player's items: a:B b:R e:R f:B g:B
+escaped own player's items:
+escaped opposite player's items:
+MOV:B,WEST
+
+OK 
+OK 
+rest:
+AIが手を解析できなかったのでランダム B
+ opposite
+  0 1 2 3 4 5
+0     d       
+1 h       B   
+2 c       H D 
+3           F 
+4             
+5           G 
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:B g:B h:U
+taken own items: A:B C:R E:R
+taken opposite player's items: a:B b:R e:R f:B g:B
+escaped own player's items:
+escaped opposite player's items:
+ opposite
+  0 1 2 3 4 5
+0     d       
+1 h       B   
+2 c       H D 
+3           F 
+4             
+5           G 
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:B g:B h:U
+taken own items: A:B C:R E:R
+taken opposite player's items: a:B b:R e:R f:B g:B
+escaped own player's items:
+escaped opposite player's items:
+MOV?99b31R99r52R99r53B55B42B99b99r02u10u99r99b99b01u
+MOV?99b31R99r52R99r53B55B42B99b99r02u10u99r99b99b01u
+rest:
+waitBoardInfo:MOV?99b31R99r52R99r53B55B42B99b99r02u10u99r99b99b01u
+ opposite
+  0 1 2 3 4 5
+0   d         
+1 h     B     
+2 c       H D 
+3           F 
+4             
+5           G 
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:B g:B h:U
+taken own items: A:B C:R E:R
+taken opposite player's items: a:B b:R e:R f:B g:B
+escaped own player's items:
+escaped opposite player's items:
+MOV:D,NORTH
+
+OK 
+OK 
+rest:
+AIが手を解析できなかったのでランダム D
+ opposite
+  0 1 2 3 4 5
+0   d         
+1 h     B     
+2 c       H D 
+3           F 
+4             
+5           G 
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:B g:B h:U
+taken own items: A:B C:R E:R
+taken opposite player's items: a:B b:R e:R f:B g:B
+escaped own player's items:
+escaped opposite player's items:
+ opposite
+  0 1 2 3 4 5
+0   d         
+1 h     B     
+2 c       H D 
+3           F 
+4             
+5           G 
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:B g:B h:U
+taken own items: A:B C:R E:R
+taken opposite player's items: a:B b:R e:R f:B g:B
+escaped own player's items:
+escaped opposite player's items:
+MOV?99b31R99r51R99r53B55B42B99b99r03u10u99r99b99b01u
+MOV?99b31R99r51R99r53B55B42B99b99r03u10u99r99b99b01u
+rest:
+waitBoardInfo:MOV?99b31R99r51R99r53B55B42B99b99r03u10u99r99b99b01u
+ opposite
+  0 1 2 3 4 5
+0   d         
+1 h     B   D 
+2         H   
+3 c         F 
+4             
+5           G 
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:B g:B h:U
+taken own items: A:B C:R E:R
+taken opposite player's items: a:B b:R e:R f:B g:B
+escaped own player's items:
+escaped opposite player's items:
+MOV:D,SOUTH
+
+OK 
+OK 
+rest:
+AIが手を解析できなかったのでランダム D
+ opposite
+  0 1 2 3 4 5
+0   d         
+1 h     B   D 
+2         H   
+3 c         F 
+4             
+5           G 
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:B g:B h:U
+taken own items: A:B C:R E:R
+taken opposite player's items: a:B b:R e:R f:B g:B
+escaped own player's items:
+escaped opposite player's items:
+ opposite
+  0 1 2 3 4 5
+0   d         
+1 h     B   D 
+2         H   
+3 c         F 
+4             
+5           G 
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:B g:B h:U
+taken own items: A:B C:R E:R
+taken opposite player's items: a:B b:R e:R f:B g:B
+escaped own player's items:
+escaped opposite player's items:
+MOV?99b31R99r52R99r53B55B42B99b99r03u20u99r99b99b01u
+MOV?99b31R99r52R99r53B55B42B99b99r03u20u99r99b99b01u
+rest:
+waitBoardInfo:MOV?99b31R99r52R99r53B55B42B99b99r03u20u99r99b99b01u
+ opposite
+  0 1 2 3 4 5
+0     d       
+1 h     B     
+2         H D 
+3 c         F 
+4             
+5           G 
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:B g:B h:U
+taken own items: A:B C:R E:R
+taken opposite player's items: a:B b:R e:R f:B g:B
+escaped own player's items:
+escaped opposite player's items:
+MOV:F,WEST
+
+OK 
+OK 
+rest:
+AIが手を解析できなかったのでランダム F
+ opposite
+  0 1 2 3 4 5
+0     d       
+1 h     B     
+2         H D 
+3 c         F 
+4             
+5           G 
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:B g:B h:U
+taken own items: A:B C:R E:R
+taken opposite player's items: a:B b:R e:R f:B g:B
+escaped own player's items:
+escaped opposite player's items:
+ opposite
+  0 1 2 3 4 5
+0     d       
+1 h     B     
+2         H D 
+3 c         F 
+4             
+5           G 
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:B g:B h:U
+taken own items: A:B C:R E:R
+taken opposite player's items: a:B b:R e:R f:B g:B
+escaped own player's items:
+escaped opposite player's items:
+MOV?99b31R99r52R99r43B55B42B99b99r03u21u99r99b99b01u
+MOV?99b31R99r52R99r43B55B42B99b99r03u21u99r99b99b01u
+rest:
+waitBoardInfo:MOV?99b31R99r52R99r43B55B42B99b99r03u21u99r99b99b01u
+ opposite
+  0 1 2 3 4 5
+0             
+1 h   d B     
+2         H D 
+3 c       F   
+4             
+5           G 
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:B g:B h:U
+taken own items: A:B C:R E:R
+taken opposite player's items: a:B b:R e:R f:B g:B
+escaped own player's items:
+escaped opposite player's items:
+MOV:G,WEST
+
+OK 
+OK 
+rest:
+AIが手を解析できなかったのでランダム G
+ opposite
+  0 1 2 3 4 5
+0             
+1 h   d B     
+2         H D 
+3 c       F   
+4             
+5           G 
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:B g:B h:U
+taken own items: A:B C:R E:R
+taken opposite player's items: a:B b:R e:R f:B g:B
+escaped own player's items:
+escaped opposite player's items:
+ opposite
+  0 1 2 3 4 5
+0             
+1 h   d B     
+2         H D 
+3 c       F   
+4             
+5           G 
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:B g:B h:U
+taken own items: A:B C:R E:R
+taken opposite player's items: a:B b:R e:R f:B g:B
+escaped own player's items:
+escaped opposite player's items:
+MOV?99b31R99r52R99r43B45B42B99b99r13u21u99r99b99b01u
+MOV?99b31R99r52R99r43B45B42B99b99r13u21u99r99b99b01u
+rest:
+waitBoardInfo:MOV?99b31R99r52R99r43B45B42B99b99r13u21u99r99b99b01u
+ opposite
+  0 1 2 3 4 5
+0             
+1 h   d B     
+2         H D 
+3   c     F   
+4             
+5         G   
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:B g:B h:U
+taken own items: A:B C:R E:R
+taken opposite player's items: a:B b:R e:R f:B g:B
+escaped own player's items:
+escaped opposite player's items:
+MOV:H,WEST
+
+OK 
+OK 
+rest:
+AIが手を解析できなかったのでランダム H
+ opposite
+  0 1 2 3 4 5
+0             
+1 h   d B     
+2         H D 
+3   c     F   
+4             
+5         G   
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:B g:B h:U
+taken own items: A:B C:R E:R
+taken opposite player's items: a:B b:R e:R f:B g:B
+escaped own player's items:
+escaped opposite player's items:
+ opposite
+  0 1 2 3 4 5
+0             
+1 h   d B     
+2         H D 
+3   c     F   
+4             
+5         G   
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:B g:B h:U
+taken own items: A:B C:R E:R
+taken opposite player's items: a:B b:R e:R f:B g:B
+escaped own player's items:
+escaped opposite player's items:
+MOV?99b31R99r52R99r43B45B32B99b99r23u21u99r99b99b01u
+MOV?99b31R99r52R99r43B45B32B99b99r23u21u99r99b99b01u
+rest:
+waitBoardInfo:MOV?99b31R99r52R99r43B45B32B99b99r23u21u99r99b99b01u
+ opposite
+  0 1 2 3 4 5
+0             
+1 h   d B     
+2       H   D 
+3     c   F   
+4             
+5         G   
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:B g:B h:U
+taken own items: A:B C:R E:R
+taken opposite player's items: a:B b:R e:R f:B g:B
+escaped own player's items:
+escaped opposite player's items:
+MOV:D,SOUTH
+
+OK 
+OK 
+rest:
+AIが手を解析できなかったのでランダム D
+ opposite
+  0 1 2 3 4 5
+0             
+1 h   d B     
+2       H   D 
+3     c   F   
+4             
+5         G   
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:B g:B h:U
+taken own items: A:B C:R E:R
+taken opposite player's items: a:B b:R e:R f:B g:B
+escaped own player's items:
+escaped opposite player's items:
+ opposite
+  0 1 2 3 4 5
+0             
+1 h   d B     
+2       H   D 
+3     c   F   
+4             
+5         G   
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:B g:B h:U
+taken own items: A:B C:R E:R
+taken opposite player's items: a:B b:R e:R f:B g:B
+escaped own player's items:
+escaped opposite player's items:
+MOV?99b31R99r53R99r43B45B32B99b99r22u21u99r99b99b01u
+MOV?99b31R99r53R99r43B45B32B99b99r22u21u99r99b99b01u
+rest:
+waitBoardInfo:MOV?99b31R99r53R99r43B45B32B99b99r22u21u99r99b99b01u
+ opposite
+  0 1 2 3 4 5
+0             
+1 h   d B     
+2     c H     
+3         F D 
+4             
+5         G   
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:B g:B h:U
+taken own items: A:B C:R E:R
+taken opposite player's items: a:B b:R e:R f:B g:B
+escaped own player's items:
+escaped opposite player's items:
+MOV:F,SOUTH
+
+OK 
+OK 
+rest:
+AIが手を解析できなかったのでランダム F
+ opposite
+  0 1 2 3 4 5
+0             
+1 h   d B     
+2     c H     
+3         F D 
+4             
+5         G   
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:B g:B h:U
+taken own items: A:B C:R E:R
+taken opposite player's items: a:B b:R e:R f:B g:B
+escaped own player's items:
+escaped opposite player's items:
+ opposite
+  0 1 2 3 4 5
+0             
+1 h   d B     
+2     c H     
+3         F D 
+4             
+5         G   
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:B g:B h:U
+taken own items: A:B C:R E:R
+taken opposite player's items: a:B b:R e:R f:B g:B
+escaped own player's items:
+escaped opposite player's items:
+MOV?99b31R99r53R99r44B45B32B99b99r12u21u99r99b99b01u
+MOV?99b31R99r53R99r44B45B32B99b99r12u21u99r99b99b01u
+rest:
+waitBoardInfo:MOV?99b31R99r53R99r44B45B32B99b99r12u21u99r99b99b01u
+ opposite
+  0 1 2 3 4 5
+0             
+1 h   d B     
+2   c   H     
+3           D 
+4         F   
+5         G   
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:B g:B h:U
+taken own items: A:B C:R E:R
+taken opposite player's items: a:B b:R e:R f:B g:B
+escaped own player's items:
+escaped opposite player's items:
+MOV:D,SOUTH
+
+OK 
+OK 
+rest:
+AIが手を解析できなかったのでランダム D
+ opposite
+  0 1 2 3 4 5
+0             
+1 h   d B     
+2   c   H     
+3           D 
+4         F   
+5         G   
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:B g:B h:U
+taken own items: A:B C:R E:R
+taken opposite player's items: a:B b:R e:R f:B g:B
+escaped own player's items:
+escaped opposite player's items:
+ opposite
+  0 1 2 3 4 5
+0             
+1 h   d B     
+2   c   H     
+3           D 
+4         F   
+5         G   
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:B g:B h:U
+taken own items: A:B C:R E:R
+taken opposite player's items: a:B b:R e:R f:B g:B
+escaped own player's items:
+escaped opposite player's items:
+MOV?99b31R99r54R99r44B45B32B99b99r02u21u99r99b99b01u
+MOV?99b31R99r54R99r44B45B32B99b99r02u21u99r99b99b01u
+rest:
+waitBoardInfo:MOV?99b31R99r54R99r44B45B32B99b99r02u21u99r99b99b01u
+ opposite
+  0 1 2 3 4 5
+0             
+1 h   d B     
+2 c     H     
+3             
+4         F D 
+5         G   
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:B g:B h:U
+taken own items: A:B C:R E:R
+taken opposite player's items: a:B b:R e:R f:B g:B
+escaped own player's items:
+escaped opposite player's items:
+MOV:H,SOUTH
+
+OK 
+OK 
+rest:
+AIが手を解析できなかったのでランダム H
+ opposite
+  0 1 2 3 4 5
+0             
+1 h   d B     
+2 c     H     
+3             
+4         F D 
+5         G   
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:B g:B h:U
+taken own items: A:B C:R E:R
+taken opposite player's items: a:B b:R e:R f:B g:B
+escaped own player's items:
+escaped opposite player's items:
+ opposite
+  0 1 2 3 4 5
+0             
+1 h   d B     
+2 c     H     
+3             
+4         F D 
+5         G   
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:B g:B h:U
+taken own items: A:B C:R E:R
+taken opposite player's items: a:B b:R e:R f:B g:B
+escaped own player's items:
+escaped opposite player's items:
+MOV?99b31R99r54R99r44B45B33B99b99r03u21u99r99b99b01u
+MOV?99b31R99r54R99r44B45B33B99b99r03u21u99r99b99b01u
+rest:
+waitBoardInfo:MOV?99b31R99r54R99r44B45B33B99b99r03u21u99r99b99b01u
+ opposite
+  0 1 2 3 4 5
+0             
+1 h   d B     
+2             
+3 c     H     
+4         F D 
+5         G   
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:B g:B h:U
+taken own items: A:B C:R E:R
+taken opposite player's items: a:B b:R e:R f:B g:B
+escaped own player's items:
+escaped opposite player's items:
+MOV:H,EAST
+
+OK 
+OK 
+rest:
+AIが手を解析できなかったのでランダム H
+ opposite
+  0 1 2 3 4 5
+0             
+1 h   d B     
+2             
+3 c     H     
+4         F D 
+5         G   
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:B g:B h:U
+taken own items: A:B C:R E:R
+taken opposite player's items: a:B b:R e:R f:B g:B
+escaped own player's items:
+escaped opposite player's items:
+ opposite
+  0 1 2 3 4 5
+0             
+1 h   d B     
+2             
+3 c     H     
+4         F D 
+5         G   
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:B g:B h:U
+taken own items: A:B C:R E:R
+taken opposite player's items: a:B b:R e:R f:B g:B
+escaped own player's items:
+escaped opposite player's items:
+MOV?99b31R99r54R99r44B45B43B99b99r03u21u99r99b99b02u
+MOV?99b31R99r54R99r44B45B43B99b99r03u21u99r99b99b02u
+rest:
+waitBoardInfo:MOV?99b31R99r54R99r44B45B43B99b99r03u21u99r99b99b02u
+ opposite
+  0 1 2 3 4 5
+0             
+1     d B     
+2 h           
+3 c       H   
+4         F D 
+5         G   
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:B g:B h:U
+taken own items: A:B C:R E:R
+taken opposite player's items: a:B b:R e:R f:B g:B
+escaped own player's items:
+escaped opposite player's items:
+MOV:H,WEST
+
+OK 
+OK 
+rest:
+AIが手を解析できなかったのでランダム H
+ opposite
+  0 1 2 3 4 5
+0             
+1     d B     
+2 h           
+3 c       H   
+4         F D 
+5         G   
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:B g:B h:U
+taken own items: A:B C:R E:R
+taken opposite player's items: a:B b:R e:R f:B g:B
+escaped own player's items:
+escaped opposite player's items:
+ opposite
+  0 1 2 3 4 5
+0             
+1     d B     
+2 h           
+3 c       H   
+4         F D 
+5         G   
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:B g:B h:U
+taken own items: A:B C:R E:R
+taken opposite player's items: a:B b:R e:R f:B g:B
+escaped own player's items:
+escaped opposite player's items:
+MOV?99b31R99r54R99r44B45B33B99b99r03u20u99r99b99b02u
+MOV?99b31R99r54R99r44B45B33B99b99r03u20u99r99b99b02u
+rest:
+waitBoardInfo:MOV?99b31R99r54R99r44B45B33B99b99r03u20u99r99b99b02u
+ opposite
+  0 1 2 3 4 5
+0     d       
+1       B     
+2 h           
+3 c     H     
+4         F D 
+5         G   
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:B g:B h:U
+taken own items: A:B C:R E:R
+taken opposite player's items: a:B b:R e:R f:B g:B
+escaped own player's items:
+escaped opposite player's items:
+MOV:B,EAST
+
+OK 
+OK 
+rest:
+AIが手を解析できなかったのでランダム B
+ opposite
+  0 1 2 3 4 5
+0     d       
+1       B     
+2 h           
+3 c     H     
+4         F D 
+5         G   
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:B g:B h:U
+taken own items: A:B C:R E:R
+taken opposite player's items: a:B b:R e:R f:B g:B
+escaped own player's items:
+escaped opposite player's items:
+ opposite
+  0 1 2 3 4 5
+0     d       
+1       B     
+2 h           
+3 c     H     
+4         F D 
+5         G   
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:B g:B h:U
+taken own items: A:B C:R E:R
+taken opposite player's items: a:B b:R e:R f:B g:B
+escaped own player's items:
+escaped opposite player's items:
+MOV?99b41R99r54R99r44B45B33B99b99r04u20u99r99b99b02u
+MOV?99b41R99r54R99r44B45B33B99b99r04u20u99r99b99b02u
+rest:
+waitBoardInfo:MOV?99b41R99r54R99r44B45B33B99b99r04u20u99r99b99b02u
+ opposite
+  0 1 2 3 4 5
+0     d       
+1         B   
+2 h           
+3       H     
+4 c       F D 
+5         G   
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:B g:B h:U
+taken own items: A:B C:R E:R
+taken opposite player's items: a:B b:R e:R f:B g:B
+escaped own player's items:
+escaped opposite player's items:
+MOV:G,EAST
+
+OK 
+OK 
+rest:
+AIが手を解析できなかったのでランダム G
+ opposite
+  0 1 2 3 4 5
+0     d       
+1         B   
+2 h           
+3       H     
+4 c       F D 
+5         G   
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:B g:B h:U
+taken own items: A:B C:R E:R
+taken opposite player's items: a:B b:R e:R f:B g:B
+escaped own player's items:
+escaped opposite player's items:
+ opposite
+  0 1 2 3 4 5
+0     d       
+1         B   
+2 h           
+3       H     
+4 c       F D 
+5         G   
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:B g:B h:U
+taken own items: A:B C:R E:R
+taken opposite player's items: a:B b:R e:R f:B g:B
+escaped own player's items:
+escaped opposite player's items:
+MOV?99b41R99r54R99r44B55B33B99b99r04u20u99r99b99b01u
+MOV?99b41R99r54R99r44B55B33B99b99r04u20u99r99b99b01u
+rest:
+waitBoardInfo:MOV?99b41R99r54R99r44B55B33B99b99r04u20u99r99b99b01u
+ opposite
+  0 1 2 3 4 5
+0     d       
+1 h       B   
+2             
+3       H     
+4 c       F D 
+5           G 
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:B g:B h:U
+taken own items: A:B C:R E:R
+taken opposite player's items: a:B b:R e:R f:B g:B
+escaped own player's items:
+escaped opposite player's items:
+MOV:G,WEST
+
+OK 
+OK 
+rest:
+AIが手を解析できなかったのでランダム G
+ opposite
+  0 1 2 3 4 5
+0     d       
+1 h       B   
+2             
+3       H     
+4 c       F D 
+5           G 
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:B g:B h:U
+taken own items: A:B C:R E:R
+taken opposite player's items: a:B b:R e:R f:B g:B
+escaped own player's items:
+escaped opposite player's items:
+ opposite
+  0 1 2 3 4 5
+0     d       
+1 h       B   
+2             
+3       H     
+4 c       F D 
+5           G 
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:B g:B h:U
+taken own items: A:B C:R E:R
+taken opposite player's items: a:B b:R e:R f:B g:B
+escaped own player's items:
+escaped opposite player's items:
+MOV?99b41R99r54R99r44B45B33B99b99r14u20u99r99b99b01u
+MOV?99b41R99r54R99r44B45B33B99b99r14u20u99r99b99b01u
+rest:
+waitBoardInfo:MOV?99b41R99r54R99r44B45B33B99b99r14u20u99r99b99b01u
+ opposite
+  0 1 2 3 4 5
+0     d       
+1 h       B   
+2             
+3       H     
+4   c     F D 
+5         G   
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:B g:B h:U
+taken own items: A:B C:R E:R
+taken opposite player's items: a:B b:R e:R f:B g:B
+escaped own player's items:
+escaped opposite player's items:
+MOV:F,WEST
+
+OK 
+OK 
+rest:
+AIが手を解析できなかったのでランダム F
+ opposite
+  0 1 2 3 4 5
+0     d       
+1 h       B   
+2             
+3       H     
+4   c     F D 
+5         G   
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:B g:B h:U
+taken own items: A:B C:R E:R
+taken opposite player's items: a:B b:R e:R f:B g:B
+escaped own player's items:
+escaped opposite player's items:
+ opposite
+  0 1 2 3 4 5
+0     d       
+1 h       B   
+2             
+3       H     
+4   c     F D 
+5         G   
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:B g:B h:U
+taken own items: A:B C:R E:R
+taken opposite player's items: a:B b:R e:R f:B g:B
+escaped own player's items:
+escaped opposite player's items:
+MOV?99b41R99r54R99r34B45B33B99b99r14u10u99r99b99b01u
+MOV?99b41R99r54R99r34B45B33B99b99r14u10u99r99b99b01u
+rest:
+waitBoardInfo:MOV?99b41R99r54R99r34B45B33B99b99r14u10u99r99b99b01u
+ opposite
+  0 1 2 3 4 5
+0   d         
+1 h       B   
+2             
+3       H     
+4   c   F   D 
+5         G   
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:B g:B h:U
+taken own items: A:B C:R E:R
+taken opposite player's items: a:B b:R e:R f:B g:B
+escaped own player's items:
+escaped opposite player's items:
+MOV:B,NORTH
+
+OK 
+OK 
+rest:
+AIが手を解析できなかったのでランダム B
+ opposite
+  0 1 2 3 4 5
+0   d         
+1 h       B   
+2             
+3       H     
+4   c   F   D 
+5         G   
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:B g:B h:U
+taken own items: A:B C:R E:R
+taken opposite player's items: a:B b:R e:R f:B g:B
+escaped own player's items:
+escaped opposite player's items:
+ opposite
+  0 1 2 3 4 5
+0   d         
+1 h       B   
+2             
+3       H     
+4   c   F   D 
+5         G   
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:B g:B h:U
+taken own items: A:B C:R E:R
+taken opposite player's items: a:B b:R e:R f:B g:B
+escaped own player's items:
+escaped opposite player's items:
+MOV?99b40R99r54R99r34B45B33B99b99r14u10u99r99b99b00u
+MOV?99b40R99r54R99r34B45B33B99b99r14u10u99r99b99b00u
+rest:
+waitBoardInfo:MOV?99b40R99r54R99r34B45B33B99b99r14u10u99r99b99b00u
+ opposite
+  0 1 2 3 4 5
+0 h d     B   
+1             
+2             
+3       H     
+4   c   F   D 
+5         G   
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:B g:B h:U
+taken own items: A:B C:R E:R
+taken opposite player's items: a:B b:R e:R f:B g:B
+escaped own player's items:
+escaped opposite player's items:
+MOV:B,EAST
+
+OK 
+OK 
+rest:
+AIが手を解析できなかったのでランダム B
+ opposite
+  0 1 2 3 4 5
+0 h d     B   
+1             
+2             
+3       H     
+4   c   F   D 
+5         G   
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:B g:B h:U
+taken own items: A:B C:R E:R
+taken opposite player's items: a:B b:R e:R f:B g:B
+escaped own player's items:
+escaped opposite player's items:
+ opposite
+  0 1 2 3 4 5
+0 h d     B   
+1             
+2             
+3       H     
+4   c   F   D 
+5         G   
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:B g:B h:U
+taken own items: A:B C:R E:R
+taken opposite player's items: a:B b:R e:R f:B g:B
+escaped own player's items:
+escaped opposite player's items:
+MOV?99b50R99r54R99r34B45B33B99b99r13u10u99r99b99b00u
+MOV?99b50R99r54R99r34B45B33B99b99r13u10u99r99b99b00u
+rest:
+waitBoardInfo:MOV?99b50R99r54R99r34B45B33B99b99r13u10u99r99b99b00u
+ opposite
+  0 1 2 3 4 5
+0 h d       B 
+1             
+2             
+3   c   H     
+4       F   D 
+5         G   
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:B g:B h:U
+taken own items: A:B C:R E:R
+taken opposite player's items: a:B b:R e:R f:B g:B
+escaped own player's items:
+escaped opposite player's items:
+MOV:H,NORTH
+
+OK 
+OK 
+rest:
+AIが手を解析できなかったのでランダム H
+ opposite
+  0 1 2 3 4 5
+0 h d       B 
+1             
+2             
+3   c   H     
+4       F   D 
+5         G   
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:B g:B h:U
+taken own items: A:B C:R E:R
+taken opposite player's items: a:B b:R e:R f:B g:B
+escaped own player's items:
+escaped opposite player's items:
+ opposite
+  0 1 2 3 4 5
+0 h d       B 
+1             
+2             
+3   c   H     
+4       F   D 
+5         G   
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:B g:B h:U
+taken own items: A:B C:R E:R
+taken opposite player's items: a:B b:R e:R f:B g:B
+escaped own player's items:
+escaped opposite player's items:
+MOV?99b50R99r54R99r34B45B32B99b99r13u11u99r99b99b00u
+MOV?99b50R99r54R99r34B45B32B99b99r13u11u99r99b99b00u
+rest:
+waitBoardInfo:MOV?99b50R99r54R99r34B45B32B99b99r13u11u99r99b99b00u
+ opposite
+  0 1 2 3 4 5
+0 h         B 
+1   d         
+2       H     
+3   c         
+4       F   D 
+5         G   
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:B g:B h:U
+taken own items: A:B C:R E:R
+taken opposite player's items: a:B b:R e:R f:B g:B
+escaped own player's items:
+escaped opposite player's items:
+MOV:B,WEST
+
+OK 
+OK 
+rest:
+AIが手を解析できなかったのでランダム B
+ opposite
+  0 1 2 3 4 5
+0 h         B 
+1   d         
+2       H     
+3   c         
+4       F   D 
+5         G   
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:B g:B h:U
+taken own items: A:B C:R E:R
+taken opposite player's items: a:B b:R e:R f:B g:B
+escaped own player's items:
+escaped opposite player's items:
+ opposite
+  0 1 2 3 4 5
+0 h         B 
+1   d         
+2       H     
+3   c         
+4       F   D 
+5         G   
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:B g:B h:U
+taken own items: A:B C:R E:R
+taken opposite player's items: a:B b:R e:R f:B g:B
+escaped own player's items:
+escaped opposite player's items:
+MOV?99b40R99r54R99r34B45B32B99b99r12u11u99r99b99b00u
+MOV?99b40R99r54R99r34B45B32B99b99r12u11u99r99b99b00u
+rest:
+waitBoardInfo:MOV?99b40R99r54R99r34B45B32B99b99r12u11u99r99b99b00u
+ opposite
+  0 1 2 3 4 5
+0 h       B   
+1   d         
+2   c   H     
+3             
+4       F   D 
+5         G   
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:B g:B h:U
+taken own items: A:B C:R E:R
+taken opposite player's items: a:B b:R e:R f:B g:B
+escaped own player's items:
+escaped opposite player's items:
+MOV:G,EAST
+
+OK 
+OK 
+rest:
+AIが手を解析できなかったのでランダム G
+ opposite
+  0 1 2 3 4 5
+0 h       B   
+1   d         
+2   c   H     
+3             
+4       F   D 
+5         G   
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:B g:B h:U
+taken own items: A:B C:R E:R
+taken opposite player's items: a:B b:R e:R f:B g:B
+escaped own player's items:
+escaped opposite player's items:
+ opposite
+  0 1 2 3 4 5
+0 h       B   
+1   d         
+2   c   H     
+3             
+4       F   D 
+5         G   
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:B g:B h:U
+taken own items: A:B C:R E:R
+taken opposite player's items: a:B b:R e:R f:B g:B
+escaped own player's items:
+escaped opposite player's items:
+MOV?99b40R99r54R99r34B55B32B99b99r22u11u99r99b99b00u
+MOV?99b40R99r54R99r34B55B32B99b99r22u11u99r99b99b00u
+rest:
+waitBoardInfo:MOV?99b40R99r54R99r34B55B32B99b99r22u11u99r99b99b00u
+ opposite
+  0 1 2 3 4 5
+0 h       B   
+1   d         
+2     c H     
+3             
+4       F   D 
+5           G 
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:B g:B h:U
+taken own items: A:B C:R E:R
+taken opposite player's items: a:B b:R e:R f:B g:B
+escaped own player's items:
+escaped opposite player's items:
+MOV:B,SOUTH
+
+OK 
+OK 
+rest:
+AIが手を解析できなかったのでランダム B
+ opposite
+  0 1 2 3 4 5
+0 h       B   
+1   d         
+2     c H     
+3             
+4       F   D 
+5           G 
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:B g:B h:U
+taken own items: A:B C:R E:R
+taken opposite player's items: a:B b:R e:R f:B g:B
+escaped own player's items:
+escaped opposite player's items:
+ opposite
+  0 1 2 3 4 5
+0 h       B   
+1   d         
+2     c H     
+3             
+4       F   D 
+5           G 
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:B g:B h:U
+taken own items: A:B C:R E:R
+taken opposite player's items: a:B b:R e:R f:B g:B
+escaped own player's items:
+escaped opposite player's items:
+MOV?99b41R99r54R99r34B55B32B99b99r22u21u99r99b99b00u
+MOV?99b41R99r54R99r34B55B32B99b99r22u21u99r99b99b00u
+rest:
+waitBoardInfo:MOV?99b41R99r54R99r34B55B32B99b99r22u21u99r99b99b00u
+ opposite
+  0 1 2 3 4 5
+0 h           
+1     d   B   
+2     c H     
+3             
+4       F   D 
+5           G 
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:B g:B h:U
+taken own items: A:B C:R E:R
+taken opposite player's items: a:B b:R e:R f:B g:B
+escaped own player's items:
+escaped opposite player's items:
+MOV:B,NORTH
+
+OK 
+OK 
+rest:
+AIが手を解析できなかったのでランダム B
+ opposite
+  0 1 2 3 4 5
+0 h           
+1     d   B   
+2     c H     
+3             
+4       F   D 
+5           G 
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:B g:B h:U
+taken own items: A:B C:R E:R
+taken opposite player's items: a:B b:R e:R f:B g:B
+escaped own player's items:
+escaped opposite player's items:
+ opposite
+  0 1 2 3 4 5
+0 h           
+1     d   B   
+2     c H     
+3             
+4       F   D 
+5           G 
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:B g:B h:U
+taken own items: A:B C:R E:R
+taken opposite player's items: a:B b:R e:R f:B g:B
+escaped own player's items:
+escaped opposite player's items:
+MOV?99b40R99r54R99r34B55B32B99b99r12u21u99r99b99b00u
+MOV?99b40R99r54R99r34B55B32B99b99r12u21u99r99b99b00u
+rest:
+waitBoardInfo:MOV?99b40R99r54R99r34B55B32B99b99r12u21u99r99b99b00u
+ opposite
+  0 1 2 3 4 5
+0 h       B   
+1     d       
+2   c   H     
+3             
+4       F   D 
+5           G 
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:B g:B h:U
+taken own items: A:B C:R E:R
+taken opposite player's items: a:B b:R e:R f:B g:B
+escaped own player's items:
+escaped opposite player's items:
+MOV:H,EAST
+
+OK 
+OK 
+rest:
+AIが手を解析できなかったのでランダム H
+ opposite
+  0 1 2 3 4 5
+0 h       B   
+1     d       
+2   c   H     
+3             
+4       F   D 
+5           G 
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:B g:B h:U
+taken own items: A:B C:R E:R
+taken opposite player's items: a:B b:R e:R f:B g:B
+escaped own player's items:
+escaped opposite player's items:
+ opposite
+  0 1 2 3 4 5
+0 h       B   
+1     d       
+2   c   H     
+3             
+4       F   D 
+5           G 
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:B g:B h:U
+taken own items: A:B C:R E:R
+taken opposite player's items: a:B b:R e:R f:B g:B
+escaped own player's items:
+escaped opposite player's items:
+MOV?99b40R99r54R99r34B55B42B99b99r12u11u99r99b99b00u
+MOV?99b40R99r54R99r34B55B42B99b99r12u11u99r99b99b00u
+rest:
+waitBoardInfo:MOV?99b40R99r54R99r34B55B42B99b99r12u11u99r99b99b00u
+ opposite
+  0 1 2 3 4 5
+0 h       B   
+1   d         
+2   c     H   
+3             
+4       F   D 
+5           G 
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:B g:B h:U
+taken own items: A:B C:R E:R
+taken opposite player's items: a:B b:R e:R f:B g:B
+escaped own player's items:
+escaped opposite player's items:
+MOV:B,SOUTH
+
+OK 
+OK 
+rest:
+AIが手を解析できなかったのでランダム B
+ opposite
+  0 1 2 3 4 5
+0 h       B   
+1   d         
+2   c     H   
+3             
+4       F   D 
+5           G 
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:B g:B h:U
+taken own items: A:B C:R E:R
+taken opposite player's items: a:B b:R e:R f:B g:B
+escaped own player's items:
+escaped opposite player's items:
+ opposite
+  0 1 2 3 4 5
+0 h       B   
+1   d         
+2   c     H   
+3             
+4       F   D 
+5           G 
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:B g:B h:U
+taken own items: A:B C:R E:R
+taken opposite player's items: a:B b:R e:R f:B g:B
+escaped own player's items:
+escaped opposite player's items:
+MOV?99b41R99r54R99r34B55B42B99b99r12u11u99r99b99b10u
+MOV?99b41R99r54R99r34B55B42B99b99r12u11u99r99b99b10u
+rest:
+waitBoardInfo:MOV?99b41R99r54R99r34B55B42B99b99r12u11u99r99b99b10u
+ opposite
+  0 1 2 3 4 5
+0   h         
+1   d     B   
+2   c     H   
+3             
+4       F   D 
+5           G 
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:B g:B h:U
+taken own items: A:B C:R E:R
+taken opposite player's items: a:B b:R e:R f:B g:B
+escaped own player's items:
+escaped opposite player's items:
+MOV:D,NORTH
+
+OK 
+OK 
+rest:
+AIが手を解析できなかったのでランダム D
+ opposite
+  0 1 2 3 4 5
+0   h         
+1   d     B   
+2   c     H   
+3             
+4       F   D 
+5           G 
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:B g:B h:U
+taken own items: A:B C:R E:R
+taken opposite player's items: a:B b:R e:R f:B g:B
+escaped own player's items:
+escaped opposite player's items:
+ opposite
+  0 1 2 3 4 5
+0   h         
+1   d     B   
+2   c     H   
+3             
+4       F   D 
+5           G 
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:B g:B h:U
+taken own items: A:B C:R E:R
+taken opposite player's items: a:B b:R e:R f:B g:B
+escaped own player's items:
+escaped opposite player's items:
+MOV?99b41R99r53R99r34B55B42B99b99r12u21u99r99b99b10u
+MOV?99b41R99r53R99r34B55B42B99b99r12u21u99r99b99b10u
+rest:
+waitBoardInfo:MOV?99b41R99r53R99r34B55B42B99b99r12u21u99r99b99b10u
+ opposite
+  0 1 2 3 4 5
+0   h         
+1     d   B   
+2   c     H   
+3           D 
+4       F     
+5           G 
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:B g:B h:U
+taken own items: A:B C:R E:R
+taken opposite player's items: a:B b:R e:R f:B g:B
+escaped own player's items:
+escaped opposite player's items:
+MOV:B,WEST
+
+OK 
+OK 
+rest:
+AIが手を解析できなかったのでランダム B
+ opposite
+  0 1 2 3 4 5
+0   h         
+1     d   B   
+2   c     H   
+3           D 
+4       F     
+5           G 
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:B g:B h:U
+taken own items: A:B C:R E:R
+taken opposite player's items: a:B b:R e:R f:B g:B
+escaped own player's items:
+escaped opposite player's items:
+ opposite
+  0 1 2 3 4 5
+0   h         
+1     d   B   
+2   c     H   
+3           D 
+4       F     
+5           G 
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:B g:B h:U
+taken own items: A:B C:R E:R
+taken opposite player's items: a:B b:R e:R f:B g:B
+escaped own player's items:
+escaped opposite player's items:
+MOV?99b31R99r53R99r34B55B42B99b99r12u22u99r99b99b10u
+MOV?99b31R99r53R99r34B55B42B99b99r12u22u99r99b99b10u
+rest:
+waitBoardInfo:MOV?99b31R99r53R99r34B55B42B99b99r12u22u99r99b99b10u
+ opposite
+  0 1 2 3 4 5
+0   h         
+1       B     
+2   c d   H   
+3           D 
+4       F     
+5           G 
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:B g:B h:U
+taken own items: A:B C:R E:R
+taken opposite player's items: a:B b:R e:R f:B g:B
+escaped own player's items:
+escaped opposite player's items:
+MOV:H,NORTH
+
+OK 
+OK 
+rest:
+AIが手を解析できなかったのでランダム H
+ opposite
+  0 1 2 3 4 5
+0   h         
+1       B     
+2   c d   H   
+3           D 
+4       F     
+5           G 
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:B g:B h:U
+taken own items: A:B C:R E:R
+taken opposite player's items: a:B b:R e:R f:B g:B
+escaped own player's items:
+escaped opposite player's items:
+ opposite
+  0 1 2 3 4 5
+0   h         
+1       B     
+2   c d   H   
+3           D 
+4       F     
+5           G 
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:B g:B h:U
+taken own items: A:B C:R E:R
+taken opposite player's items: a:B b:R e:R f:B g:B
+escaped own player's items:
+escaped opposite player's items:
+MOV?99b31R99r53R99r34B55B41B99b99r02u22u99r99b99b10u
+MOV?99b31R99r53R99r34B55B41B99b99r02u22u99r99b99b10u
+rest:
+waitBoardInfo:MOV?99b31R99r53R99r34B55B41B99b99r02u22u99r99b99b10u
+ opposite
+  0 1 2 3 4 5
+0   h         
+1       B H   
+2 c   d       
+3           D 
+4       F     
+5           G 
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:B g:B h:U
+taken own items: A:B C:R E:R
+taken opposite player's items: a:B b:R e:R f:B g:B
+escaped own player's items:
+escaped opposite player's items:
+MOV:F,SOUTH
+
+OK 
+OK 
+rest:
+AIが手を解析できなかったのでランダム F
+ opposite
+  0 1 2 3 4 5
+0   h         
+1       B H   
+2 c   d       
+3           D 
+4       F     
+5           G 
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:B g:B h:U
+taken own items: A:B C:R E:R
+taken opposite player's items: a:B b:R e:R f:B g:B
+escaped own player's items:
+escaped opposite player's items:
+ opposite
+  0 1 2 3 4 5
+0   h         
+1       B H   
+2 c   d       
+3           D 
+4       F     
+5           G 
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:B g:B h:U
+taken own items: A:B C:R E:R
+taken opposite player's items: a:B b:R e:R f:B g:B
+escaped own player's items:
+escaped opposite player's items:
+MOV?99b31R99r53R99r35B55B41B99b99r02u21u99r99b99b10u
+MOV?99b31R99r53R99r35B55B41B99b99r02u21u99r99b99b10u
+rest:
+waitBoardInfo:MOV?99b31R99r53R99r35B55B41B99b99r02u21u99r99b99b10u
+ opposite
+  0 1 2 3 4 5
+0   h         
+1     d B H   
+2 c           
+3           D 
+4             
+5       F   G 
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:B g:B h:U
+taken own items: A:B C:R E:R
+taken opposite player's items: a:B b:R e:R f:B g:B
+escaped own player's items:
+escaped opposite player's items:
+MOV:G,WEST
+
+OK 
+OK 
+rest:
+AIが手を解析できなかったのでランダム G
+ opposite
+  0 1 2 3 4 5
+0   h         
+1     d B H   
+2 c           
+3           D 
+4             
+5       F   G 
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:B g:B h:U
+taken own items: A:B C:R E:R
+taken opposite player's items: a:B b:R e:R f:B g:B
+escaped own player's items:
+escaped opposite player's items:
+ opposite
+  0 1 2 3 4 5
+0   h         
+1     d B H   
+2 c           
+3           D 
+4             
+5       F   G 
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:B g:B h:U
+taken own items: A:B C:R E:R
+taken opposite player's items: a:B b:R e:R f:B g:B
+escaped own player's items:
+escaped opposite player's items:
+MOV?99b31R99r53R99r35B45B41B99b99r02u21u99r99b99b11u
+MOV?99b31R99r53R99r35B45B41B99b99r02u21u99r99b99b11u
+rest:
+waitBoardInfo:MOV?99b31R99r53R99r35B45B41B99b99r02u21u99r99b99b11u
+ opposite
+  0 1 2 3 4 5
+0             
+1   h d B H   
+2 c           
+3           D 
+4             
+5       F G   
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:B g:B h:U
+taken own items: A:B C:R E:R
+taken opposite player's items: a:B b:R e:R f:B g:B
+escaped own player's items:
+escaped opposite player's items:
+MOV:B,NORTH
+
+OK 
+OK 
+rest:
+AIが手を解析できなかったのでランダム B
+ opposite
+  0 1 2 3 4 5
+0             
+1   h d B H   
+2 c           
+3           D 
+4             
+5       F G   
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:B g:B h:U
+taken own items: A:B C:R E:R
+taken opposite player's items: a:B b:R e:R f:B g:B
+escaped own player's items:
+escaped opposite player's items:
+ opposite
+  0 1 2 3 4 5
+0             
+1   h d B H   
+2 c           
+3           D 
+4             
+5       F G   
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:B g:B h:U
+taken own items: A:B C:R E:R
+taken opposite player's items: a:B b:R e:R f:B g:B
+escaped own player's items:
+escaped opposite player's items:
+MOV?99b30R99r53R99r35B45B41B99b99r02u22u99r99b99b11u
+MOV?99b30R99r53R99r35B45B41B99b99r02u22u99r99b99b11u
+rest:
+waitBoardInfo:MOV?99b30R99r53R99r35B45B41B99b99r02u22u99r99b99b11u
+ opposite
+  0 1 2 3 4 5
+0       B     
+1   h     H   
+2 c   d       
+3           D 
+4             
+5       F G   
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:B g:B h:U
+taken own items: A:B C:R E:R
+taken opposite player's items: a:B b:R e:R f:B g:B
+escaped own player's items:
+escaped opposite player's items:
+MOV:H,WEST
+
+OK 
+OK 
+rest:
+AIが手を解析できなかったのでランダム H
+ opposite
+  0 1 2 3 4 5
+0       B     
+1   h     H   
+2 c   d       
+3           D 
+4             
+5       F G   
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:B g:B h:U
+taken own items: A:B C:R E:R
+taken opposite player's items: a:B b:R e:R f:B g:B
+escaped own player's items:
+escaped opposite player's items:
+ opposite
+  0 1 2 3 4 5
+0       B     
+1   h     H   
+2 c   d       
+3           D 
+4             
+5       F G   
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:B g:B h:U
+taken own items: A:B C:R E:R
+taken opposite player's items: a:B b:R e:R f:B g:B
+escaped own player's items:
+escaped opposite player's items:
+MOV?99b30R99r53R99r35B45B31B99b99r02u22u99r99b99b10u
+MOV?99b30R99r53R99r35B45B31B99b99r02u22u99r99b99b10u
+rest:
+waitBoardInfo:MOV?99b30R99r53R99r35B45B31B99b99r02u22u99r99b99b10u
+ opposite
+  0 1 2 3 4 5
+0   h   B     
+1       H     
+2 c   d       
+3           D 
+4             
+5       F G   
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:B g:B h:U
+taken own items: A:B C:R E:R
+taken opposite player's items: a:B b:R e:R f:B g:B
+escaped own player's items:
+escaped opposite player's items:
+MOV:F,NORTH
+
+OK 
+OK 
+rest:
+AIが手を解析できなかったのでランダム F
+ opposite
+  0 1 2 3 4 5
+0   h   B     
+1       H     
+2 c   d       
+3           D 
+4             
+5       F G   
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:B g:B h:U
+taken own items: A:B C:R E:R
+taken opposite player's items: a:B b:R e:R f:B g:B
+escaped own player's items:
+escaped opposite player's items:
+ opposite
+  0 1 2 3 4 5
+0   h   B     
+1       H     
+2 c   d       
+3           D 
+4             
+5       F G   
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:B g:B h:U
+taken own items: A:B C:R E:R
+taken opposite player's items: a:B b:R e:R f:B g:B
+escaped own player's items:
+escaped opposite player's items:
+MOV?99b30R99r53R99r34B45B31B99b99r02u22u99r99b99b11u
+MOV?99b30R99r53R99r34B45B31B99b99r02u22u99r99b99b11u
+rest:
+waitBoardInfo:MOV?99b30R99r53R99r34B45B31B99b99r02u22u99r99b99b11u
+ opposite
+  0 1 2 3 4 5
+0       B     
+1   h   H     
+2 c   d       
+3           D 
+4       F     
+5         G   
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:B g:B h:U
+taken own items: A:B C:R E:R
+taken opposite player's items: a:B b:R e:R f:B g:B
+escaped own player's items:
+escaped opposite player's items:
+MOV:D,SOUTH
+
+OK 
+OK 
+rest:
+AIが手を解析できなかったのでランダム D
+ opposite
+  0 1 2 3 4 5
+0       B     
+1   h   H     
+2 c   d       
+3           D 
+4       F     
+5         G   
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:B g:B h:U
+taken own items: A:B C:R E:R
+taken opposite player's items: a:B b:R e:R f:B g:B
+escaped own player's items:
+escaped opposite player's items:
+ opposite
+  0 1 2 3 4 5
+0       B     
+1   h   H     
+2 c   d       
+3           D 
+4       F     
+5         G   
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:B g:B h:U
+taken own items: A:B C:R E:R
+taken opposite player's items: a:B b:R e:R f:B g:B
+escaped own player's items:
+escaped opposite player's items:
+MOV?99b30R99r54R99r34B45B31B99b99r02u32u99r99b99b11u
+MOV?99b30R99r54R99r34B45B31B99b99r02u32u99r99b99b11u
+rest:
+waitBoardInfo:MOV?99b30R99r54R99r34B45B31B99b99r02u32u99r99b99b11u
+ opposite
+  0 1 2 3 4 5
+0       B     
+1   h   H     
+2 c     d     
+3             
+4       F   D 
+5         G   
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:B g:B h:U
+taken own items: A:B C:R E:R
+taken opposite player's items: a:B b:R e:R f:B g:B
+escaped own player's items:
+escaped opposite player's items:
+MOV:H,WEST
+
+OK 
+OK 
+rest:
+AIが手を解析できなかったのでランダム H
+ opposite
+  0 1 2 3 4 5
+0       B     
+1   h   H     
+2 c     d     
+3             
+4       F   D 
+5         G   
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:B g:B h:U
+taken own items: A:B C:R E:R
+taken opposite player's items: a:B b:R e:R f:B g:B
+escaped own player's items:
+escaped opposite player's items:
+ opposite
+  0 1 2 3 4 5
+0       B     
+1   h   H     
+2 c     d     
+3             
+4       F   D 
+5         G   
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:B g:B h:U
+taken own items: A:B C:R E:R
+taken opposite player's items: a:B b:R e:R f:B g:B
+escaped own player's items:
+escaped opposite player's items:
+MOV?99b30R99r54R99r34B45B21B99b99r02u32u99r99b99b12u
+MOV?99b30R99r54R99r34B45B21B99b99r02u32u99r99b99b12u
+rest:
+waitBoardInfo:MOV?99b30R99r54R99r34B45B21B99b99r02u32u99r99b99b12u
+ opposite
+  0 1 2 3 4 5
+0       B     
+1     H       
+2 c h   d     
+3             
+4       F   D 
+5         G   
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:B g:B h:U
+taken own items: A:B C:R E:R
+taken opposite player's items: a:B b:R e:R f:B g:B
+escaped own player's items:
+escaped opposite player's items:
+MOV:D,WEST
+
+OK 
+OK 
+rest:
+AIが手を解析できなかったのでランダム D
+ opposite
+  0 1 2 3 4 5
+0       B     
+1     H       
+2 c h   d     
+3             
+4       F   D 
+5         G   
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:B g:B h:U
+taken own items: A:B C:R E:R
+taken opposite player's items: a:B b:R e:R f:B g:B
+escaped own player's items:
+escaped opposite player's items:
+ opposite
+  0 1 2 3 4 5
+0       B     
+1     H       
+2 c h   d     
+3             
+4       F   D 
+5         G   
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:B g:B h:U
+taken own items: A:B C:R E:R
+taken opposite player's items: a:B b:R e:R f:B g:B
+escaped own player's items:
+escaped opposite player's items:
+MOV?99b30R99r44R99r34B45B21B99b99r01u32u99r99b99b12u
+MOV?99b30R99r44R99r34B45B21B99b99r01u32u99r99b99b12u
+rest:
+waitBoardInfo:MOV?99b30R99r44R99r34B45B21B99b99r01u32u99r99b99b12u
+ opposite
+  0 1 2 3 4 5
+0       B     
+1 c   H       
+2   h   d     
+3             
+4       F D   
+5         G   
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:B g:B h:U
+taken own items: A:B C:R E:R
+taken opposite player's items: a:B b:R e:R f:B g:B
+escaped own player's items:
+escaped opposite player's items:
+MOV:B,EAST
+
+OK 
+OK 
+rest:
+AIが手を解析できなかったのでランダム B
+ opposite
+  0 1 2 3 4 5
+0       B     
+1 c   H       
+2   h   d     
+3             
+4       F D   
+5         G   
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:B g:B h:U
+taken own items: A:B C:R E:R
+taken opposite player's items: a:B b:R e:R f:B g:B
+escaped own player's items:
+escaped opposite player's items:
+ opposite
+  0 1 2 3 4 5
+0       B     
+1 c   H       
+2   h   d     
+3             
+4       F D   
+5         G   
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:B g:B h:U
+taken own items: A:B C:R E:R
+taken opposite player's items: a:B b:R e:R f:B g:B
+escaped own player's items:
+escaped opposite player's items:
+MOV?99b40R99r44R99r34B45B21B99b99r01u32u99r99b99b11u
+MOV?99b40R99r44R99r34B45B21B99b99r01u32u99r99b99b11u
+rest:
+waitBoardInfo:MOV?99b40R99r44R99r34B45B21B99b99r01u32u99r99b99b11u
+ opposite
+  0 1 2 3 4 5
+0         B   
+1 c h H       
+2       d     
+3             
+4       F D   
+5         G   
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:B g:B h:U
+taken own items: A:B C:R E:R
+taken opposite player's items: a:B b:R e:R f:B g:B
+escaped own player's items:
+escaped opposite player's items:
+MOV:B,EAST
+
+OK 
+OK 
+rest:
+AIが手を解析できなかったのでランダム B
+ opposite
+  0 1 2 3 4 5
+0         B   
+1 c h H       
+2       d     
+3             
+4       F D   
+5         G   
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:B g:B h:U
+taken own items: A:B C:R E:R
+taken opposite player's items: a:B b:R e:R f:B g:B
+escaped own player's items:
+escaped opposite player's items:
+ opposite
+  0 1 2 3 4 5
+0         B   
+1 c h H       
+2       d     
+3             
+4       F D   
+5         G   
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:B g:B h:U
+taken own items: A:B C:R E:R
+taken opposite player's items: a:B b:R e:R f:B g:B
+escaped own player's items:
+escaped opposite player's items:
+MOV?99b50R99r44R99r34B45B21B99b99r01u22u99r99b99b11u
+MOV?99b50R99r44R99r34B45B21B99b99r01u22u99r99b99b11u
+rest:
+waitBoardInfo:MOV?99b50R99r44R99r34B45B21B99b99r01u22u99r99b99b11u
+ opposite
+  0 1 2 3 4 5
+0           B 
+1 c h H       
+2     d       
+3             
+4       F D   
+5         G   
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:B g:B h:U
+taken own items: A:B C:R E:R
+taken opposite player's items: a:B b:R e:R f:B g:B
+escaped own player's items:
+escaped opposite player's items:
+MOV:G,WEST
+
+OK 
+OK 
+rest:
+AIが手を解析できなかったのでランダム G
+ opposite
+  0 1 2 3 4 5
+0           B 
+1 c h H       
+2     d       
+3             
+4       F D   
+5         G   
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:B g:B h:U
+taken own items: A:B C:R E:R
+taken opposite player's items: a:B b:R e:R f:B g:B
+escaped own player's items:
+escaped opposite player's items:
+ opposite
+  0 1 2 3 4 5
+0           B 
+1 c h H       
+2     d       
+3             
+4       F D   
+5         G   
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:B g:B h:U
+taken own items: A:B C:R E:R
+taken opposite player's items: a:B b:R e:R f:B g:B
+escaped own player's items:
+escaped opposite player's items:
+MOV?99b50R99r44R99r34B35B21B99b99r01u32u99r99b99b11u
+MOV?99b50R99r44R99r34B35B21B99b99r01u32u99r99b99b11u
+rest:
+waitBoardInfo:MOV?99b50R99r44R99r34B35B21B99b99r01u32u99r99b99b11u
+ opposite
+  0 1 2 3 4 5
+0           B 
+1 c h H       
+2       d     
+3             
+4       F D   
+5       G     
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:B g:B h:U
+taken own items: A:B C:R E:R
+taken opposite player's items: a:B b:R e:R f:B g:B
+escaped own player's items:
+escaped opposite player's items:
+MOV:F,NORTH
+
+OK 
+OK 
+rest:
+AIが手を解析できなかったのでランダム F
+ opposite
+  0 1 2 3 4 5
+0           B 
+1 c h H       
+2       d     
+3             
+4       F D   
+5       G     
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:B g:B h:U
+taken own items: A:B C:R E:R
+taken opposite player's items: a:B b:R e:R f:B g:B
+escaped own player's items:
+escaped opposite player's items:
+ opposite
+  0 1 2 3 4 5
+0           B 
+1 c h H       
+2       d     
+3             
+4       F D   
+5       G     
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:B g:B h:U
+taken own items: A:B C:R E:R
+taken opposite player's items: a:B b:R e:R f:B g:B
+escaped own player's items:
+escaped opposite player's items:
+MOV?99b50R99r44R99r33B35B21B99b99r01u31u99r99b99b11u
+MOV?99b50R99r44R99r33B35B21B99b99r01u31u99r99b99b11u
+rest:
+waitBoardInfo:MOV?99b50R99r44R99r33B35B21B99b99r01u31u99r99b99b11u
+ opposite
+  0 1 2 3 4 5
+0           B 
+1 c h H d     
+2             
+3       F     
+4         D   
+5       G     
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:B g:B h:U
+taken own items: A:B C:R E:R
+taken opposite player's items: a:B b:R e:R f:B g:B
+escaped own player's items:
+escaped opposite player's items:
+MOV:G,WEST
+
+OK 
+OK 
+rest:
+AIが手を解析できなかったのでランダム G
+ opposite
+  0 1 2 3 4 5
+0           B 
+1 c h H d     
+2             
+3       F     
+4         D   
+5       G     
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:B g:B h:U
+taken own items: A:B C:R E:R
+taken opposite player's items: a:B b:R e:R f:B g:B
+escaped own player's items:
+escaped opposite player's items:
+ opposite
+  0 1 2 3 4 5
+0           B 
+1 c h H d     
+2             
+3       F     
+4         D   
+5       G     
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:B g:B h:U
+taken own items: A:B C:R E:R
+taken opposite player's items: a:B b:R e:R f:B g:B
+escaped own player's items:
+escaped opposite player's items:
+MOV?99b50R99r44R99r33B25B21B99b99r00u31u99r99b99b11u
+MOV?99b50R99r44R99r33B25B21B99b99r00u31u99r99b99b11u
+rest:
+waitBoardInfo:MOV?99b50R99r44R99r33B25B21B99b99r00u31u99r99b99b11u
+ opposite
+  0 1 2 3 4 5
+0 c         B 
+1   h H d     
+2             
+3       F     
+4         D   
+5     G       
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:B g:B h:U
+taken own items: A:B C:R E:R
+taken opposite player's items: a:B b:R e:R f:B g:B
+escaped own player's items:
+escaped opposite player's items:
+MOV:D,WEST
+
+OK 
+OK 
+rest:
+AIが手を解析できなかったのでランダム D
+ opposite
+  0 1 2 3 4 5
+0 c         B 
+1   h H d     
+2             
+3       F     
+4         D   
+5     G       
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:B g:B h:U
+taken own items: A:B C:R E:R
+taken opposite player's items: a:B b:R e:R f:B g:B
+escaped own player's items:
+escaped opposite player's items:
+ opposite
+  0 1 2 3 4 5
+0 c         B 
+1   h H d     
+2             
+3       F     
+4         D   
+5     G       
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:B g:B h:U
+taken own items: A:B C:R E:R
+taken opposite player's items: a:B b:R e:R f:B g:B
+escaped own player's items:
+escaped opposite player's items:
+MOV?99b50R99r34R99r33B25B21B99b99r00u32u99r99b99b11u
+MOV?99b50R99r34R99r33B25B21B99b99r00u32u99r99b99b11u
+rest:
+waitBoardInfo:MOV?99b50R99r34R99r33B25B21B99b99r00u32u99r99b99b11u
+ opposite
+  0 1 2 3 4 5
+0 c         B 
+1   h H       
+2       d     
+3       F     
+4       D     
+5     G       
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:B g:B h:U
+taken own items: A:B C:R E:R
+taken opposite player's items: a:B b:R e:R f:B g:B
+escaped own player's items:
+escaped opposite player's items:
+MOV:D,WEST
+
+OK 
+OK 
+rest:
+AIが手を解析できなかったのでランダム D
+ opposite
+  0 1 2 3 4 5
+0 c         B 
+1   h H       
+2       d     
+3       F     
+4       D     
+5     G       
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:B g:B h:U
+taken own items: A:B C:R E:R
+taken opposite player's items: a:B b:R e:R f:B g:B
+escaped own player's items:
+escaped opposite player's items:
+ opposite
+  0 1 2 3 4 5
+0 c         B 
+1   h H       
+2       d     
+3       F     
+4       D     
+5     G       
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:B g:B h:U
+taken own items: A:B C:R E:R
+taken opposite player's items: a:B b:R e:R f:B g:B
+escaped own player's items:
+escaped opposite player's items:
+
+# 1 9 65 120 175 231 286 341 396 451 506 561 616 671 726 782 838 894 950 1006 1061 1116 1171 1226 1281 1336 1391 1446 1501 1556 1611 1666 1721 1776 1831 1886 1941 1996 2051 2106 2161 2216 2271 2326 2381 2436 2491 2546 2601 2656 2711 2766 2821 2876 2931 2986 3041 3096 3151 3206 3261 3316 3371 3426 3481 3536 3591 3646 3701 3756 3811 3866 3921 3976 4031 4086 4141 4196 4251 4306 4361 4416 4471 4526 4581 4636 4691 4746 4801 4856 4911 4966 5021 5076 5131 5186 5241 5296 5351 5406 5461 #
+
+###
+Account: a20
+Mode: TCP
+Path: C:\Program Files\Java\jre1.8.0_461\bin\java.exe
+Arg: -jar C:\Users\perco\OneDrive\ドキュメント\kochi-techlesson\GST_windows_20250524_5_4_3\windows\sample_code\sample_code\TCP\src\Sample.jar
+Name: 
+Version: 
+###

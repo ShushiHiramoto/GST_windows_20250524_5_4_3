@@ -1,0 +1,1521 @@
+INITIAL
+* 1:53am Jan 28, 2026
+* a20 vs a21
+* 4 4 4 4
+* - b b b r -
+* - r r r b -
+* - - - - - -
+* - - - - - -
+* - R B R R -
+* - B B B R -
+* time 0
+* 1. A,NORTH A,WEST
+* 2. A,NORTH A,NORTH
+* 3. A,WEST D,NORTH
+* 4. A,NORTH D,SOUTH
+* 5. A,NORTH H,EAST
+* 6. B,NORTH A,NORTH
+* 7. B,WEST H,NORTH
+* 8. C,NORTH D,SOUTH
+* 9. C,NORTH D,EAST
+* 10. C,EAST G,EAST
+* 11. C,NORTH G,NORTH
+* 12. C,EAST H,NORTH
+* 13. C,NORTH D,WEST
+* 14. B,EAST F,EAST
+* 15. D,NORTH H,NORTH
+* 16. D,NORTH G,EAST
+* 17. D,NORTH G,NORTH
+* 18. D,EAST H,NORTH
+* 19. B,WEST A,NORTH
+* 20. F,NORTH B,WEST
+* 21. G,NORTH B,EAST
+* 22. G,NORTH C,NORTH
+* 23. G,EAST F,NORTH
+* 24. G,NORTH F,EAST
+* 25. G,EAST F,NORTH
+* 26. B,SOUTH H,WEST
+* 27. F,WEST G,NORTH
+* 28. E,WEST B,NORTH
+* 29. D,WEST C,SOUTH
+* 30. G,NORTH B,NORTH
+* 31. D,SOUTH C,SOUTH
+* 32. D,NORTH D,NORTH
+* 33. D,SOUTH B,NORTH
+* 34. D,NORTH B,NORTH
+* 35. C,WEST F,EAST
+* 36. G,NORTH D,WEST
+* 37. G,EAST
+* ChessEscape a20 wins 1.000000,0.000000
+* Comment 0 0
+0. 1769532836719
+1. 1769532836719
+2. 1769532836731
+3. 1769532836742
+4. 1769532836766
+5. 1769532836778
+6. 1769532836791
+7. 1769532836811
+8. 1769532836822
+9. 1769532836833
+10. 1769532836854
+11. 1769532836865
+12. 1769532836874
+13. 1769532836888
+14. 1769532836906
+15. 1769532836918
+16. 1769532836935
+17. 1769532836946
+18. 1769532836963
+19. 1769532836974
+20. 1769532836994
+21. 1769532837004
+22. 1769532837019
+23. 1769532837031
+24. 1769532837050
+25. 1769532837061
+26. 1769532837078
+27. 1769532837091
+28. 1769532837105
+29. 1769532837118
+30. 1769532837139
+31. 1769532837156
+32. 1769532837179
+33. 1769532837194
+34. 1769532837212
+35. 1769532837227
+36. 1769532837245
+37. 1769532837261
+38. 1769532837289
+39. 1769532837306
+40. 1769532837342
+41. 1769532837359
+42. 1769532837395
+43. 1769532837411
+44. 1769532837436
+45. 1769532837465
+46. 1769532837488
+47. 1769532837514
+48. 1769532837549
+49. 1769532837569
+50. 1769532837591
+51. 1769532837610
+52. 1769532837631
+53. 1769532837648
+54. 1769532837665
+55. 1769532837681
+56. 1769532837704
+57. 1769532837719
+58. 1769532837746
+59. 1769532837764
+60. 1769532837797
+61. 1769532837810
+62. 1769532837842
+63. 1769532837857
+64. 1769532837881
+65. 1769532837897
+66. 1769532837923
+67. 1769532837941
+68. 1769532837966
+69. 1769532837984
+70. 1769532838000
+71. 1769532838013
+72. 1769532838029
+73. 1769532838044
+0. 0
+1. 0
+2. 0
+3. 0
+4. 0
+5. 0
+6. 0
+7. 0
+8. 0
+9. 1
+10. 0
+11. 0
+12. 0
+13. 0
+14. 0
+15. 0
+16. 0
+17. 0
+18. 0
+19. 0
+20. 0
+21. 0
+22. 0
+23. 0
+24. 0
+25. 0
+26. 0
+27. 0
+28. 0
+29. 0
+30. 0
+31. 0
+32. 0
+33. 0
+34. 0
+35. 0
+36. 0
+37. 0
+38. 0
+39. 0
+40. 0
+41. 0
+42. 0
+43. 0
+44. 0
+45. 0
+46. 0
+47. 0
+48. 0
+49. 0
+50. 0
+51. 2
+52. 2
+53. 0
+54. 0
+55. 0
+56. 0
+57. 0
+58. 0
+59. 0
+60. 0
+61. 0
+62. 0
+63. 0
+64. 0
+65. 0
+66. 0
+67. 0
+68. 1
+69. 0
+70. 0
+71. 0
+72. 0
+
+# 1 8 34 70 105 141 177 213 249 285 321 357 393 429 465 501 537 573 609 645 681 717 753 789 825 861 897 933 968 1004 1040 1076 1112 1148 1184 1220 1256 #
+SET?
+SET?
+rest:
+SET:BCDE
+
+OK 
+OK 
+rest:
+MOV?14B24R34R44R15R25B35B45B42u31u21u11u40u30u20u10u
+MOV?14B24R34R44R15R25B35B45B42u31u21u11u40u30u20u10u
+rest:
+waitBoardInfo:MOV?14B24R34R44R15R25B35B45B42u31u21u11u40u30u20u10u
+ opposite
+  0 1 2 3 4 5
+0   h g f e   
+1   d c b     
+2         a   
+3             
+4   A B C D   
+5   E F G H   
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:U b:U c:U d:U e:U f:U g:U h:U
+taken own items:
+taken opposite player's items:
+escaped own player's items:
+escaped opposite player's items:
+2818
+[Action] í èÌíTçı ) [1,4]
+MOV:A,WEST
+
+OK 
+OK 
+rest:
+MOV?04B24R34R44R15R25B35B45B43u31u21u11u40u30u20u10u
+MOV?04B24R34R44R15R25B35B45B43u31u21u11u40u30u20u10u
+rest:
+waitBoardInfo:MOV?04B24R34R44R15R25B35B45B43u31u21u11u40u30u20u10u
+ opposite
+  0 1 2 3 4 5
+0   h g f e   
+1   d c b     
+2             
+3         a   
+4 A   B C D   
+5   E F G H   
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:U b:U c:U d:U e:U f:U g:U h:U
+taken own items:
+taken opposite player's items:
+escaped own player's items:
+escaped opposite player's items:
+ãÓÇÃí«Ç¢Ç©ÇØÇíTímÇµÇ‹ÇµÇΩ
+=== Redness Debug Board ===
+   0      1      2      3      4      5
+0   .       -680    -85    -85   -680   .     
+1   .       -680    -85    -85   .       .     
+2   .       .       .       .       .       .     
+3   .       .       .       .         85   .     
+4   B       .       R       R       R       .     
+5   .       R       B       B       B       .     
+===========================
+6195
+[Action] í èÌíTçı ) [0,4]
+MOV:A,NORTH
+
+OK 
+OK 
+rest:
+MOV?03B24R34R44R15R25B35B45B53u31u21u11u40u30u20u10u
+MOV?03B24R34R44R15R25B35B45B53u31u21u11u40u30u20u10u
+rest:
+waitBoardInfo:MOV?03B24R34R44R15R25B35B45B53u31u21u11u40u30u20u10u
+ opposite
+  0 1 2 3 4 5
+0   h g f e   
+1   d c b     
+2             
+3 A         a 
+4     B C D   
+5   E F G H   
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:U b:U c:U d:U e:U f:U g:U h:U
+taken own items:
+taken opposite player's items:
+escaped own player's items:
+escaped opposite player's items:
+=== Redness Debug Board ===
+   0      1      2      3      4      5
+0   .       -680    -72    -72   -680   .     
+1   .       -680    -72    -72   .       .     
+2   .       .       .       .       .       .     
+3   B       .       .       .       .          0 
+4   .       .       R       R       R       .     
+5   .       R       B       B       B       .     
+===========================
+11667
+[Action] í èÌíTçı ) [4,4]
+MOV:D,NORTH
+
+OK 
+OK 
+rest:
+MOV?03B24R34R43R15R25B35B45B54u31u21u11u40u30u20u10u
+MOV?03B24R34R43R15R25B35B45B54u31u21u11u40u30u20u10u
+rest:
+waitBoardInfo:MOV?03B24R34R43R15R25B35B45B54u31u21u11u40u30u20u10u
+ opposite
+  0 1 2 3 4 5
+0   h g f e   
+1   d c b     
+2             
+3 A       D   
+4     B C   a 
+5   E F G H   
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:U b:U c:U d:U e:U f:U g:U h:U
+taken own items:
+taken opposite player's items:
+escaped own player's items:
+escaped opposite player's items:
+ãÓÇÃí«Ç¢Ç©ÇØÇíTímÇµÇ‹ÇµÇΩ
+=== Redness Debug Board ===
+   0      1      2      3      4      5
+0   .       -680    -61    -61   -680   .     
+1   .       -680    -61    -61   .       .     
+2   .       .       .       .       .       .     
+3   B       .       .       .       R       .     
+4   .       .       R       R       .         85 
+5   .       R       B       B       B       .     
+===========================
+18025
+[Action] í èÌíTçı ) [4,3]
+MOV:D,SOUTH
+
+OK 
+OK 
+rest:
+MOV?03B24R34R44R15R25B35B45B55u31u21u11u40u30u20u10u
+MOV?03B24R34R44R15R25B35B45B55u31u21u11u40u30u20u10u
+rest:
+waitBoardInfo:MOV?03B24R34R44R15R25B35B45B55u31u21u11u40u30u20u10u
+ opposite
+  0 1 2 3 4 5
+0   h g f e   
+1   d c b     
+2             
+3 A           
+4     B C D   
+5   E F G H a 
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:U b:U c:U d:U e:U f:U g:U h:U
+taken own items:
+taken opposite player's items:
+escaped own player's items:
+escaped opposite player's items:
+ãÓÇÃí«Ç¢Ç©ÇØÇíTímÇµÇ‹ÇµÇΩ
+=== Redness Debug Board ===
+   0      1      2      3      4      5
+0   .       -680    -52    -52   -680   .     
+1   .       -680    -52    -52   .       .     
+2   .       .       .       .       .       .     
+3   B       .       .       .       .       .     
+4   .       .       R       R       R       .     
+5   .       R       B       B       B         85 
+===========================
+67055
+[Action] í èÌíTçı ) [4,5]
+MOV:H,EAST
+
+OKR
+OKR
+rest:
+MOV?03B24R34R44R15R25B35B55B99r32u21u11u40u30u20u10u
+MOV?03B24R34R44R15R25B35B55B99r32u21u11u40u30u20u10u
+rest:
+waitBoardInfo:MOV?03B24R34R44R15R25B35B55B99r32u21u11u40u30u20u10u
+ opposite
+  0 1 2 3 4 5
+0   h g f e   
+1   d c       
+2       b     
+3 A           
+4     B C D   
+5   E F G   H 
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:R b:U c:U d:U e:U f:U g:U h:U
+taken own items:
+taken opposite player's items: a:R
+escaped own player's items:
+escaped opposite player's items:
+ãÓÇÃí«Ç¢Ç©ÇØÇíTímÇµÇ‹ÇµÇΩ
+=== Redness Debug Board ===
+   0      1      2      3      4      5
+0   .       -680    -44    -44   -680   .     
+1   .       -680    -44   .       .       .     
+2   .       .       .         85   .       .     
+3   B       .       .       .       .       .     
+4   .       .       R       R       R       .     
+5   .       R       B       B       .       B     
+===========================
+73489
+[Action] í èÌíTçı ) [0,3]
+MOV:A,NORTH
+
+OK 
+OK 
+rest:
+MOV?02B24R34R44R15R25B35B55B99r42u21u11u40u30u20u10u
+MOV?02B24R34R44R15R25B35B55B99r42u21u11u40u30u20u10u
+rest:
+waitBoardInfo:MOV?02B24R34R44R15R25B35B55B99r42u21u11u40u30u20u10u
+ opposite
+  0 1 2 3 4 5
+0   h g f e   
+1   d c       
+2 A       b   
+3             
+4     B C D   
+5   E F G   H 
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:R b:U c:U d:U e:U f:U g:U h:U
+taken own items:
+taken opposite player's items: a:R
+escaped own player's items:
+escaped opposite player's items:
+ãÓÇÃí«Ç¢Ç©ÇØÇíTímÇµÇ‹ÇµÇΩ
+=== Redness Debug Board ===
+   0      1      2      3      4      5
+0   .       -680    -38    -38   -680   .     
+1   .       -680    -38   .       .       .     
+2   B       .       .       .         85   .     
+3   .       .       .       .       .       .     
+4   .       .       R       R       R       .     
+5   .       R       B       B       .       B     
+===========================
+86595
+[Action] í èÌíTçı ) [5,5]
+MOV:H,NORTH
+
+OK 
+OK 
+rest:
+MOV?02B24R34R44R15R25B35B54B99r42u22u11u40u30u20u10u
+MOV?02B24R34R44R15R25B35B54B99r42u22u11u40u30u20u10u
+rest:
+waitBoardInfo:MOV?02B24R34R44R15R25B35B54B99r42u22u11u40u30u20u10u
+ opposite
+  0 1 2 3 4 5
+0   h g f e   
+1   d         
+2 A   c   b   
+3             
+4     B C D H 
+5   E F G     
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:R b:U c:U d:U e:U f:U g:U h:U
+taken own items:
+taken opposite player's items: a:R
+escaped own player's items:
+escaped opposite player's items:
+ãÓÇÃí«Ç¢Ç©ÇØÇíTímÇµÇ‹ÇµÇΩ
+=== Redness Debug Board ===
+   0      1      2      3      4      5
+0   .       -680    -32    -32   -680   .     
+1   .       -680   .       .       .       .     
+2   B       .         85   .         72   .     
+3   .       .       .       .       .       .     
+4   .       .       R       R       R       B     
+5   .       R       B       B       .       .     
+===========================
+115885
+[Action] í èÌíTçı ) [4,4]
+MOV:D,SOUTH
+
+OK 
+OK 
+rest:
+MOV?02B24R34R45R15R25B35B54B99r42u23u11u40u30u20u10u
+MOV?02B24R34R45R15R25B35B54B99r42u23u11u40u30u20u10u
+rest:
+waitBoardInfo:MOV?02B24R34R45R15R25B35B54B99r42u23u11u40u30u20u10u
+ opposite
+  0 1 2 3 4 5
+0   h g f e   
+1   d         
+2 A       b   
+3     c       
+4     B C   H 
+5   E F G D   
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:R b:U c:U d:U e:U f:U g:U h:U
+taken own items:
+taken opposite player's items: a:R
+escaped own player's items:
+escaped opposite player's items:
+ãÓÇÃí«Ç¢Ç©ÇØÇíTímÇµÇ‹ÇµÇΩ
+=== Redness Debug Board ===
+   0      1      2      3      4      5
+0   .       -680    -27    -27   -680   .     
+1   .       -680   .       .       .       .     
+2   B       .       .       .         61   .     
+3   .       .         85   .       .       .     
+4   .       .       R       R       .       B     
+5   .       R       B       B       R       .     
+===========================
+152443
+[Action] í èÌíTçı ) [4,5]
+MOV:D,EAST
+
+OK 
+OK 
+rest:
+MOV?02B24R34R55R15R25B35B54B99r42u13u11u40u30u20u10u
+MOV?02B24R34R55R15R25B35B54B99r42u13u11u40u30u20u10u
+rest:
+waitBoardInfo:MOV?02B24R34R55R15R25B35B54B99r42u13u11u40u30u20u10u
+ opposite
+  0 1 2 3 4 5
+0   h g f e   
+1   d         
+2 A       b   
+3   c         
+4     B C   H 
+5   E F G   D 
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:R b:U c:U d:U e:U f:U g:U h:U
+taken own items:
+taken opposite player's items: a:R
+escaped own player's items:
+escaped opposite player's items:
+ãÓÇÃí«Ç¢Ç©ÇØÇíTímÇµÇ‹ÇµÇΩ
+=== Redness Debug Board ===
+   0      1      2      3      4      5
+0   .       -680    -23    -23   -680   .     
+1   .       -680   .       .       .       .     
+2   B       .       .       .         52   .     
+3   .         85   .       .       .       .     
+4   .       .       R       R       .       B     
+5   .       R       B       B       .       R     
+===========================
+200894
+[Action] í èÌíTçı ) [3,5]
+MOV:G,EAST
+
+OK 
+OK 
+rest:
+MOV?02B24R34R55R15R25B45B54B99r42u14u11u40u30u20u10u
+MOV?02B24R34R55R15R25B45B54B99r42u14u11u40u30u20u10u
+rest:
+waitBoardInfo:MOV?02B24R34R55R15R25B45B54B99r42u14u11u40u30u20u10u
+ opposite
+  0 1 2 3 4 5
+0   h g f e   
+1   d         
+2 A       b   
+3             
+4   c B C   H 
+5   E F   G D 
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:R b:U c:U d:U e:U f:U g:U h:U
+taken own items:
+taken opposite player's items: a:R
+escaped own player's items:
+escaped opposite player's items:
+ãÓÇÃí«Ç¢Ç©ÇØÇíTímÇµÇ‹ÇµÇΩ
+=== Redness Debug Board ===
+   0      1      2      3      4      5
+0   .       -680    -20    -20   -680   .     
+1   .       -680   .       .       .       .     
+2   B       .       .       .         44   .     
+3   .       .       .       .       .       .     
+4   .         85   R       R       .       B     
+5   .       R       B       .       B       R     
+===========================
+228697
+[Action] í èÌíTçı ) [4,5]
+MOV:G,NORTH
+
+OK 
+OK 
+rest:
+MOV?02B24R34R55R15R25B44B54B99r42u04u11u40u30u20u10u
+MOV?02B24R34R55R15R25B44B54B99r42u04u11u40u30u20u10u
+rest:
+waitBoardInfo:MOV?02B24R34R55R15R25B44B54B99r42u04u11u40u30u20u10u
+ opposite
+  0 1 2 3 4 5
+0   h g f e   
+1   d         
+2 A       b   
+3             
+4 c   B C G H 
+5   E F     D 
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:R b:U c:U d:U e:U f:U g:U h:U
+taken own items:
+taken opposite player's items: a:R
+escaped own player's items:
+escaped opposite player's items:
+ãÓÇÃí«Ç¢Ç©ÇØÇíTímÇµÇ‹ÇµÇΩ
+=== Redness Debug Board ===
+   0      1      2      3      4      5
+0   .       -680    -17    -17   -680   .     
+1   .       -680   .       .       .       .     
+2   B       .       .       .         38   .     
+3   .       .       .       .       .       .     
+4     85   .       R       R       B       B     
+5   .       R       B       .       .       R     
+===========================
+278839
+[Action] í èÌíTçı ) [5,4]
+MOV:H,NORTH
+
+OK 
+OK 
+rest:
+MOV?02B24R34R55R15R25B44B53B99r42u05u11u40u30u20u10u
+MOV?02B24R34R55R15R25B44B53B99r42u05u11u40u30u20u10u
+rest:
+waitBoardInfo:MOV?02B24R34R55R15R25B44B53B99r42u05u11u40u30u20u10u
+ opposite
+  0 1 2 3 4 5
+0   h g f e   
+1   d         
+2 A       b   
+3           H 
+4     B C G   
+5 c E F     D 
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:R b:U c:U d:U e:U f:U g:U h:U
+taken own items:
+taken opposite player's items: a:R
+escaped own player's items:
+escaped opposite player's items:
+ãÓÇÃí«Ç¢Ç©ÇØÇíTímÇµÇ‹ÇµÇΩ
+=== Redness Debug Board ===
+   0      1      2      3      4      5
+0   .       -680    -14    -14   -680   .     
+1   .       -680   .       .       .       .     
+2   B       .       .       .         32   .     
+3   .       .       .       .       .       B     
+4   .       .       R       R       B       .     
+5     85   R       B       .       .       R     
+===========================
+327875
+[Action] í èÌíTçı ) [5,5]
+MOV:D,WEST
+
+OK 
+OK 
+rest:
+MOV?02B24R34R45R15R25B44B53B99r32u05u11u40u30u20u10u
+MOV?02B24R34R45R15R25B44B53B99r32u05u11u40u30u20u10u
+rest:
+waitBoardInfo:MOV?02B24R34R45R15R25B44B53B99r32u05u11u40u30u20u10u
+ opposite
+  0 1 2 3 4 5
+0   h g f e   
+1   d         
+2 A     b     
+3           H 
+4     B C G   
+5 c E F   D   
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:R b:U c:U d:U e:U f:U g:U h:U
+taken own items:
+taken opposite player's items: a:R
+escaped own player's items:
+escaped opposite player's items:
+ãÓÇÃí«Ç¢Ç©ÇØÇíTímÇµÇ‹ÇµÇΩ
+=== Redness Debug Board ===
+   0      1      2      3      4      5
+0   .       -680    -12    -12   -680   .     
+1   .       -680   .       .       .       .     
+2   B       .       .        108   .       .     
+3   .       .       .       .       .       B     
+4   .       .       R       R       B       .     
+5     72   R       B       .       R       .     
+===========================
+345205
+[Action] í èÌíTçı ) [2,5]
+MOV:F,EAST
+
+OK 
+OK 
+rest:
+MOV?02B24R34R45R15R35B44B53B99r32u05u12u40u30u20u10u
+MOV?02B24R34R45R15R35B44B53B99r32u05u12u40u30u20u10u
+rest:
+waitBoardInfo:MOV?02B24R34R45R15R35B44B53B99r32u05u12u40u30u20u10u
+ opposite
+  0 1 2 3 4 5
+0   h g f e   
+1             
+2 A d   b     
+3           H 
+4     B C G   
+5 c E   F D   
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:R b:U c:U d:U e:U f:U g:U h:U
+taken own items:
+taken opposite player's items: a:R
+escaped own player's items:
+escaped opposite player's items:
+ãÓÇÃí«Ç¢Ç©ÇØÇíTímÇµÇ‹ÇµÇΩ
+=== Redness Debug Board ===
+   0      1      2      3      4      5
+0   .       -680    -10    -10   -680   .     
+1   .       .       .       .       .       .     
+2   B         85   .         92   .       .     
+3   .       .       .       .       .       B     
+4   .       .       R       R       B       .     
+5     61   R       .       B       R       .     
+===========================
+373031
+[Action] í èÌíTçı ) [5,3]
+MOV:H,NORTH
+
+OK 
+OK 
+rest:
+MOV?02B24R34R45R15R35B44B52B99r32u05u13u40u30u20u10u
+MOV?02B24R34R45R15R35B44B52B99r32u05u13u40u30u20u10u
+rest:
+waitBoardInfo:MOV?02B24R34R45R15R35B44B52B99r32u05u13u40u30u20u10u
+ opposite
+  0 1 2 3 4 5
+0   h g f e   
+1             
+2 A     b   H 
+3   d         
+4     B C G   
+5 c E   F D   
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:R b:U c:U d:U e:U f:U g:U h:U
+taken own items:
+taken opposite player's items: a:R
+escaped own player's items:
+escaped opposite player's items:
+ãÓÇÃí«Ç¢Ç©ÇØÇíTímÇµÇ‹ÇµÇΩ
+=== Redness Debug Board ===
+   0      1      2      3      4      5
+0   .       -680     -9     -9   -680   .     
+1   .       .       .       .       .       .     
+2   B       .       .         78   .       B     
+3   .        117   .       .       .       .     
+4   .       .       R       R       B       .     
+5     52   R       .       B       R       .     
+===========================
+383145
+[Action] í èÌíTçı ) [4,4]
+MOV:G,EAST
+
+OK 
+OK 
+rest:
+MOV?02B24R34R45R15R35B54B52B99r32u05u14u40u30u20u10u
+MOV?02B24R34R45R15R35B54B52B99r32u05u14u40u30u20u10u
+rest:
+waitBoardInfo:MOV?02B24R34R45R15R35B54B52B99r32u05u14u40u30u20u10u
+ opposite
+  0 1 2 3 4 5
+0   h g f e   
+1             
+2 A     b   H 
+3             
+4   d B C   G 
+5 c E   F D   
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:R b:U c:U d:U e:U f:U g:U h:U
+taken own items:
+taken opposite player's items: a:R
+escaped own player's items:
+escaped opposite player's items:
+ãÓÇÃí«Ç¢Ç©ÇØÇíTímÇµÇ‹ÇµÇΩ
+=== Redness Debug Board ===
+   0      1      2      3      4      5
+0   .       -680     -7     -7   -680   .     
+1   .       .       .       .       .       .     
+2   B       .       .         66   .       B     
+3   .       .       .       .       .       .     
+4   .        117   R       R       .       B     
+5     44   R       .       B       R       .     
+===========================
+395927
+[Action] í èÌíTçı ) [5,4]
+MOV:G,NORTH
+
+OK 
+OK 
+rest:
+MOV?02B24R34R45R15R35B53B52B99r32u05u04u40u30u20u10u
+MOV?02B24R34R45R15R35B53B52B99r32u05u04u40u30u20u10u
+rest:
+waitBoardInfo:MOV?02B24R34R45R15R35B53B52B99r32u05u04u40u30u20u10u
+ opposite
+  0 1 2 3 4 5
+0   h g f e   
+1             
+2 A     b   H 
+3           G 
+4 d   B C     
+5 c E   F D   
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:R b:U c:U d:U e:U f:U g:U h:U
+taken own items:
+taken opposite player's items: a:R
+escaped own player's items:
+escaped opposite player's items:
+ãÓÇÃí«Ç¢Ç©ÇØÇíTímÇµÇ‹ÇµÇΩ
+=== Redness Debug Board ===
+   0      1      2      3      4      5
+0   .       -680     -6     -6   -680   .     
+1   .       .       .       .       .       .     
+2   B       .       .         56   .       B     
+3   .       .       .       .       .       B     
+4    117   .       R       R       .       .     
+5     38   R       .       B       R       .     
+===========================
+408046
+[Action] í èÌíTçı ) [5,2]
+MOV:H,NORTH
+
+OK 
+OK 
+rest:
+MOV?02B24R34R45R15R35B53B51B99r42u05u04u40u30u20u10u
+MOV?02B24R34R45R15R35B53B51B99r42u05u04u40u30u20u10u
+rest:
+waitBoardInfo:MOV?02B24R34R45R15R35B53B51B99r42u05u04u40u30u20u10u
+ opposite
+  0 1 2 3 4 5
+0   h g f e   
+1           H 
+2 A       b   
+3           G 
+4 d   B C     
+5 c E   F D   
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:R b:U c:U d:U e:U f:U g:U h:U
+taken own items:
+taken opposite player's items: a:R
+escaped own player's items:
+escaped opposite player's items:
+ãÓÇÃí«Ç¢Ç©ÇØÇíTímÇµÇ‹ÇµÇΩ
+=== Redness Debug Board ===
+   0      1      2      3      4      5
+0   .       -680     -5     -5   -680   .     
+1   .       .       .       .       .       B     
+2   B       .       .       .         97   .     
+3   .       .       .       .       .       B     
+4     99   .       R       R       .       .     
+5     32   R       .       B       R       .     
+===========================
+448414
+[Action] í èÌíTçı ) [0,2]
+MOV:A,NORTH
+
+OK 
+OK 
+rest:
+MOV?01B24R34R45R15R35B53B51B99r42u05u04u40u31u20u10u
+MOV?01B24R34R45R15R35B53B51B99r42u05u04u40u31u20u10u
+rest:
+waitBoardInfo:MOV?01B24R34R45R15R35B53B51B99r42u05u04u40u31u20u10u
+ opposite
+  0 1 2 3 4 5
+0   h g   e   
+1 A     f   H 
+2         b   
+3           G 
+4 d   B C     
+5 c E   F D   
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:R b:U c:U d:U e:U f:U g:U h:U
+taken own items:
+taken opposite player's items: a:R
+escaped own player's items:
+escaped opposite player's items:
+ãÓÇÃí«Ç¢Ç©ÇØÇíTímÇµÇ‹ÇµÇΩ
+=== Redness Debug Board ===
+   0      1      2      3      4      5
+0   .       -680      0   .       -680   .     
+1   B       .       .         80   .       B     
+2   .       .       .       .         83   .     
+3   .       .       .       .       .       B     
+4     85   .       R       R       .       .     
+5     27   R       .       B       R       .     
+===========================
+498842
+[Action] í èÌíTçı ) [2,4]
+MOV:B,WEST
+
+OK 
+OK 
+rest:
+MOV?01B14R34R45R15R35B53B51B99r42u05u04u40u31u21u10u
+MOV?01B14R34R45R15R35B53B51B99r42u05u04u40u31u21u10u
+rest:
+waitBoardInfo:MOV?01B14R34R45R15R35B53B51B99r42u05u04u40u31u21u10u
+ opposite
+  0 1 2 3 4 5
+0   h     e   
+1 A   g f   H 
+2         b   
+3           G 
+4 d B   C     
+5 c E   F D   
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:R b:U c:U d:U e:U f:U g:U h:U
+taken own items:
+taken opposite player's items: a:R
+escaped own player's items:
+escaped opposite player's items:
+ãÓÇÃí«Ç¢Ç©ÇØÇíTímÇµÇ‹ÇµÇΩ
+=== Redness Debug Board ===
+   0      1      2      3      4      5
+0   .       -680   .       .       -680   .     
+1   B       .         85     68   .       B     
+2   .       .       .       .         70   .     
+3   .       .       .       .       .       B     
+4     72   R       .       R       .       .     
+5     23   R       .       B       R       .     
+===========================
+565810
+[Action] í èÌíTçı ) [1,4]
+MOV:B,EAST
+
+OK 
+OK 
+rest:
+MOV?01B24R34R45R15R35B53B51B99r42u05u04u40u31u22u10u
+MOV?01B24R34R45R15R35B53B51B99r42u05u04u40u31u22u10u
+rest:
+waitBoardInfo:MOV?01B24R34R45R15R35B53B51B99r42u05u04u40u31u22u10u
+ opposite
+  0 1 2 3 4 5
+0   h     e   
+1 A     f   H 
+2     g   b   
+3           G 
+4 d   B C     
+5 c E   F D   
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:R b:U c:U d:U e:U f:U g:U h:U
+taken own items:
+taken opposite player's items: a:R
+escaped own player's items:
+escaped opposite player's items:
+ãÓÇÃí«Ç¢Ç©ÇØÇíTímÇµÇ‹ÇµÇΩ
+=== Redness Debug Board ===
+   0      1      2      3      4      5
+0   .       -680   .       .       -680   .     
+1   B       .       .         58   .       B     
+2   .       .         94   .         60   .     
+3   .       .       .       .       .       B     
+4     61   .       R       R       .       .     
+5     20   R       .       B       R       .     
+===========================
+610244
+[Action] í èÌíTçı ) [3,4]
+MOV:C,NORTH
+
+OK 
+OK 
+rest:
+MOV?01B24R33R45R15R35B53B51B99r42u05u04u40u31u12u10u
+MOV?01B24R33R45R15R35B53B51B99r42u05u04u40u31u12u10u
+rest:
+waitBoardInfo:MOV?01B24R33R45R15R35B53B51B99r42u05u04u40u31u12u10u
+ opposite
+  0 1 2 3 4 5
+0   h     e   
+1 A     f   H 
+2   g     b   
+3       C   G 
+4 d   B       
+5 c E   F D   
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:R b:U c:U d:U e:U f:U g:U h:U
+taken own items:
+taken opposite player's items: a:R
+escaped own player's items:
+escaped opposite player's items:
+ãÓÇÃí«Ç¢Ç©ÇØÇíTímÇµÇ‹ÇµÇΩ
+=== Redness Debug Board ===
+   0      1      2      3      4      5
+0   .       -680   .       .       -680   .     
+1   B       .       .         49   .       B     
+2   .        108   .       .         51   .     
+3   .       .       .       R       .       B     
+4     52   .       R       .       .       .     
+5     17   R       .       B       R       .     
+===========================
+678612
+[Action] í èÌíTçı ) [3,5]
+MOV:F,NORTH
+
+OK 
+OK 
+rest:
+MOV?01B24R33R45R15R34B53B51B99r42u05u04u40u31u13u10u
+MOV?01B24R33R45R15R34B53B51B99r42u05u04u40u31u13u10u
+rest:
+waitBoardInfo:MOV?01B24R33R45R15R34B53B51B99r42u05u04u40u31u13u10u
+ opposite
+  0 1 2 3 4 5
+0   h     e   
+1 A     f   H 
+2         b   
+3   g   C   G 
+4 d   B F     
+5 c E     D   
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:R b:U c:U d:U e:U f:U g:U h:U
+taken own items:
+taken opposite player's items: a:R
+escaped own player's items:
+escaped opposite player's items:
+ãÓÇÃí«Ç¢Ç©ÇØÇíTímÇµÇ‹ÇµÇΩ
+=== Redness Debug Board ===
+   0      1      2      3      4      5
+0   .       -680   .       .       -680   .     
+1   B       .       .         42   .       B     
+2   .       .       .       .         43   .     
+3   .        117   .       R       .       B     
+4     44   .       R       B       .       .     
+5     14   R       .       .       R       .     
+===========================
+741885
+[Action] í èÌíTçı ) [3,4]
+MOV:F,EAST
+
+OK 
+OK 
+rest:
+MOV?01B24R33R45R15R44B53B51B99r42u05u04u40u31u03u10u
+MOV?01B24R33R45R15R44B53B51B99r42u05u04u40u31u03u10u
+rest:
+waitBoardInfo:MOV?01B24R33R45R15R44B53B51B99r42u05u04u40u31u03u10u
+ opposite
+  0 1 2 3 4 5
+0   h     e   
+1 A     f   H 
+2         b   
+3 g     C   G 
+4 d   B   F   
+5 c E     D   
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:R b:U c:U d:U e:U f:U g:U h:U
+taken own items:
+taken opposite player's items: a:R
+escaped own player's items:
+escaped opposite player's items:
+ãÓÇÃí«Ç¢Ç©ÇØÇíTímÇµÇ‹ÇµÇΩ
+=== Redness Debug Board ===
+   0      1      2      3      4      5
+0   .       -680   .       .       -680   .     
+1   B       .       .         36   .       B     
+2   .       .       .       .         37   .     
+3     85   .       .       R       .       B     
+4     38   .       R       .       B       .     
+5     12   R       .       .       R       .     
+===========================
+814627
+[Action] í èÌíTçı ) [4,4]
+MOV:F,NORTH
+
+OK 
+OK 
+rest:
+MOV?01B24R33R45R15R43B53B51B99r41u05u04u40u31u03u10u
+MOV?01B24R33R45R15R43B53B51B99r41u05u04u40u31u03u10u
+rest:
+waitBoardInfo:MOV?01B24R33R45R15R43B53B51B99r41u05u04u40u31u03u10u
+ opposite
+  0 1 2 3 4 5
+0   h     e   
+1 A     f b H 
+2             
+3 g     C F G 
+4 d   B       
+5 c E     D   
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:R b:U c:U d:U e:U f:U g:U h:U
+taken own items:
+taken opposite player's items: a:R
+escaped own player's items:
+escaped opposite player's items:
+ãÓÇÃí«Ç¢Ç©ÇØÇíTímÇµÇ‹ÇµÇΩ
+=== Redness Debug Board ===
+   0      1      2      3      4      5
+0   .       -680   .       .       -680   .     
+1   B       .       .         30   -340   B     
+2   .       .       .       .       .       .     
+3     72   .       .       R       B       B     
+4     32   .       R       .       .       .     
+5     10   R       .       .       R       .     
+===========================
+867480
+[Action] í èÌíTçı ) [5,1]
+MOV:H,WEST
+
+OKB
+OKB
+rest:
+MOV?01B24R33R45R15R43B53B99b99r99b05u04u40u41u03u10u
+MOV?01B24R33R45R15R43B53B99b99r99b05u04u40u41u03u10u
+rest:
+waitBoardInfo:MOV?01B24R33R45R15R43B53B99b99r99b05u04u40u41u03u10u
+ opposite
+  0 1 2 3 4 5
+0   h     e   
+1 A       f   
+2             
+3 g     C F G 
+4 d   B       
+5 c E     D   
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:R b:B c:U d:U e:U f:U g:U h:U
+taken own items: H:B
+taken opposite player's items: a:R b:B
+escaped own player's items:
+escaped opposite player's items:
+=== Redness Debug Board ===
+   0      1      2      3      4      5
+0   .       -680   .       .       -680   .     
+1   B       .       .       .       -680   .     
+2   .       .       .       .       .       .     
+3     61   .       .       R       B       B     
+4     27   .       R       .       .       .     
+5      9   R       .       .       R       .     
+===========================
+891885
+[Action] í èÌíTçı ) [5,3]
+MOV:G,NORTH
+
+OK 
+OK 
+rest:
+MOV?01B24R33R45R15R43B52B99b99r99b05u04u50u41u03u10u
+MOV?01B24R33R45R15R43B52B99b99r99b05u04u50u41u03u10u
+rest:
+waitBoardInfo:MOV?01B24R33R45R15R43B52B99b99r99b05u04u50u41u03u10u
+ opposite
+  0 1 2 3 4 5
+0   h       e 
+1 A       f   
+2           G 
+3 g     C F   
+4 d   B       
+5 c E     D   
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:R b:B c:U d:U e:U f:U g:U h:U
+taken own items: H:B
+taken opposite player's items: a:R b:B
+escaped own player's items:
+escaped opposite player's items:
+ãÓÇÃí«Ç¢Ç©ÇØÇíTímÇµÇ‹ÇµÇΩ
+=== Redness Debug Board ===
+   0      1      2      3      4      5
+0   .       -680   .       .       .       -340 
+1   B       .       .       .       -680   .     
+2   .       .       .       .       .       B     
+3     52   .       .       R       B       .     
+4     23   .       R       .       .       .     
+5      7   R       .       .       R       .     
+===========================
+943350
+[Action] í èÌíTçı ) [2,4]
+MOV:B,NORTH
+
+OK 
+OK 
+rest:
+MOV?01B23R33R45R15R43B52B99b99r99b05u14u50u41u03u10u
+MOV?01B23R33R45R15R43B52B99b99r99b05u14u50u41u03u10u
+rest:
+waitBoardInfo:MOV?01B23R33R45R15R43B52B99b99r99b05u14u50u41u03u10u
+ opposite
+  0 1 2 3 4 5
+0   h       e 
+1 A       f   
+2           G 
+3 g   B C F   
+4   d         
+5 c E     D   
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:R b:B c:U d:U e:U f:U g:U h:U
+taken own items: H:B
+taken opposite player's items: a:R b:B
+escaped own player's items:
+escaped opposite player's items:
+ãÓÇÃí«Ç¢Ç©ÇØÇíTímÇµÇ‹ÇµÇΩ
+=== Redness Debug Board ===
+   0      1      2      3      4      5
+0   .       -680   .       .       .       -680 
+1   B       .       .       .       -680   .     
+2   .       .       .       .       .       B     
+3     44   .       R       R       B       .     
+4   .        102   .       .       .       .     
+5      6   R       .       .       R       .     
+===========================
+993120
+[Action] í èÌíTçı ) [3,3]
+MOV:C,SOUTH
+
+OK 
+OK 
+rest:
+MOV?01B23R34R45R15R43B52B99b99r99b05u14u50u41u04u10u
+MOV?01B23R34R45R15R43B52B99b99r99b05u14u50u41u04u10u
+rest:
+waitBoardInfo:MOV?01B23R34R45R15R43B52B99b99r99b05u14u50u41u04u10u
+ opposite
+  0 1 2 3 4 5
+0   h       e 
+1 A       f   
+2           G 
+3     B   F   
+4 g d   C     
+5 c E     D   
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:R b:B c:U d:U e:U f:U g:U h:U
+taken own items: H:B
+taken opposite player's items: a:R b:B
+escaped own player's items:
+escaped opposite player's items:
+ãÓÇÃí«Ç¢Ç©ÇØÇíTímÇµÇ‹ÇµÇΩ
+=== Redness Debug Board ===
+   0      1      2      3      4      5
+0   .       -680   .       .       .       -680 
+1   B       .       .       .       -680   .     
+2   .       .       .       .       .       B     
+3   .       .       R       .       B       .     
+4    102     86   .       R       .       .     
+5      5   R       .       .       R       .     
+===========================
+1050840
+[Action] í èÌíTçı ) [2,3]
+MOV:B,NORTH
+
+OK 
+OK 
+rest:
+MOV?01B22R34R45R15R43B52B99b99r99b05u13u50u41u04u10u
+MOV?01B22R34R45R15R43B52B99b99r99b05u13u50u41u04u10u
+rest:
+waitBoardInfo:MOV?01B22R34R45R15R43B52B99b99r99b05u13u50u41u04u10u
+ opposite
+  0 1 2 3 4 5
+0   h       e 
+1 A       f   
+2     B     G 
+3   d     F   
+4 g     C     
+5 c E     D   
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:R b:B c:U d:U e:U f:U g:U h:U
+taken own items: H:B
+taken opposite player's items: a:R b:B
+escaped own player's items:
+escaped opposite player's items:
+ãÓÇÃí«Ç¢Ç©ÇØÇíTímÇµÇ‹ÇµÇΩ
+=== Redness Debug Board ===
+   0      1      2      3      4      5
+0   .       -680   .       .       .       -680 
+1   B       .       .       .       -680   .     
+2   .       .       R       .       .       B     
+3   .        122   .       .       B       .     
+4     86   .       .       R       .       .     
+5      0   R       .       .       R       .     
+===========================
+1119625
+[Action] í èÌíTçı ) [3,4]
+MOV:C,SOUTH
+
+OK 
+OK 
+rest:
+MOV?01B22R35R45R15R43B52B99b99r99b05u14u50u41u04u10u
+MOV?01B22R35R45R15R43B52B99b99r99b05u14u50u41u04u10u
+rest:
+waitBoardInfo:MOV?01B22R35R45R15R43B52B99b99r99b05u14u50u41u04u10u
+ opposite
+  0 1 2 3 4 5
+0   h       e 
+1 A       f   
+2     B     G 
+3         F   
+4 g d         
+5 c E   C D   
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:R b:B c:U d:U e:U f:U g:U h:U
+taken own items: H:B
+taken opposite player's items: a:R b:B
+escaped own player's items:
+escaped opposite player's items:
+ãÓÇÃí«Ç¢Ç©ÇØÇíTímÇµÇ‹ÇµÇΩ
+=== Redness Debug Board ===
+   0      1      2      3      4      5
+0   .       -680   .       .       .       -680 
+1   B       .       .       .       -680   .     
+2   .       .       R       .       .       B     
+3   .       .       .       .       B       .     
+4     73    147   .       .       .       .     
+5      0   R       .       R       R       .     
+===========================
+1170169
+[Action] í èÌíTçı ) [4,5]
+MOV:D,NORTH
+
+OK 
+OK 
+rest:
+MOV?01B22R35R44R15R43B52B99b99r99b05u13u50u41u04u10u
+MOV?01B22R35R44R15R43B52B99b99r99b05u13u50u41u04u10u
+rest:
+waitBoardInfo:MOV?01B22R35R44R15R43B52B99b99r99b05u13u50u41u04u10u
+ opposite
+  0 1 2 3 4 5
+0   h       e 
+1 A       f   
+2     B     G 
+3   d     F   
+4 g       D   
+5 c E   C     
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:R b:B c:U d:U e:U f:U g:U h:U
+taken own items: H:B
+taken opposite player's items: a:R b:B
+escaped own player's items:
+escaped opposite player's items:
+ãÓÇÃí«Ç¢Ç©ÇØÇíTímÇµÇ‹ÇµÇΩ
+=== Redness Debug Board ===
+   0      1      2      3      4      5
+0   .       -680   .       .       .       -680 
+1   B       .       .       .       -680   .     
+2   .       .       R       .       .       B     
+3   .        173   .       .       B       .     
+4     62   .       .       .       R       .     
+5      0   R       .       R       .       .     
+===========================
+1228985
+[Action] í èÌíTçı ) [2,2]
+MOV:B,NORTH
+
+OK 
+OK 
+rest:
+MOV?01B21R35R44R15R43B52B99b99r99b05u14u50u41u04u10u
+MOV?01B21R35R44R15R43B52B99b99r99b05u14u50u41u04u10u
+rest:
+waitBoardInfo:MOV?01B21R35R44R15R43B52B99b99r99b05u14u50u41u04u10u
+ opposite
+  0 1 2 3 4 5
+0   h       e 
+1 A   B   f   
+2           G 
+3         F   
+4 g d     D   
+5 c E   C     
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:R b:B c:U d:U e:U f:U g:U h:U
+taken own items: H:B
+taken opposite player's items: a:R b:B
+escaped own player's items:
+escaped opposite player's items:
+ãÓÇÃí«Ç¢Ç©ÇØÇíTímÇµÇ‹ÇµÇΩ
+=== Redness Debug Board ===
+   0      1      2      3      4      5
+0   .       -680   .       .       .       -680 
+1   B       .       R       .       -680   .     
+2   .       .       .       .       .       B     
+3   .       .       .       .       B       .     
+4     53    192   .       .       R       .     
+5      0   R       .       R       .       .     
+===========================
+1257873
+[Action] í èÌíTçı ) [2,1]
+MOV:B,NORTH
+
+OK 
+OK 
+rest:
+MOV?01B20R35R44R99r43B52B99b99r99b15u14u50u41u04u10u
+MOV?01B20R35R44R99r43B52B99b99r99b15u14u50u41u04u10u
+rest:
+waitBoardInfo:MOV?01B20R35R44R99r43B52B99b99r99b15u14u50u41u04u10u
+ opposite
+  0 1 2 3 4 5
+0   h B     e 
+1 A       f   
+2           G 
+3         F   
+4 g d     D   
+5   c   C     
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:R b:B c:U d:U e:U f:U g:U h:U
+taken own items: E:R H:B
+taken opposite player's items: a:R b:B
+escaped own player's items:
+escaped opposite player's items:
+ãÓÇÃí«Ç¢Ç©ÇØÇíTímÇµÇ‹ÇµÇΩ
+=== Redness Debug Board ===
+   0      1      2      3      4      5
+0   .       -680   R       .       .       -680 
+1   B       .       .       .       -680   .     
+2   .       .       .       .       .       B     
+3   .       .       .       .       B       .     
+4     45    163   .       .       R       .     
+5   .         85   .       R       .       .     
+===========================
+1272007
+[Action] í èÌíTçı ) [4,3]
+MOV:F,EAST
+
+OK 
+OK 
+rest:
+MOV?01B20R35R44R99r53B52B99b99r99b15u14u50u41u05u10u
+MOV?01B20R35R44R99r53B52B99b99r99b15u14u50u41u05u10u
+rest:
+waitBoardInfo:MOV?01B20R35R44R99r53B52B99b99r99b15u14u50u41u05u10u
+ opposite
+  0 1 2 3 4 5
+0   h B     e 
+1 A       f   
+2           G 
+3           F 
+4   d     D   
+5 g c   C     
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:R b:B c:U d:U e:U f:U g:U h:U
+taken own items: E:R H:B
+taken opposite player's items: a:R b:B
+escaped own player's items:
+escaped opposite player's items:
+ãÓÇÃí«Ç¢Ç©ÇØÇíTímÇµÇ‹ÇµÇΩ
+=== Redness Debug Board ===
+   0      1      2      3      4      5
+0   .       -680   R       .       .       -680 
+1   B       .       .       .       -680   .     
+2   .       .       .       .       .       B     
+3   .       .       .       .       .       B     
+4   .        138   .       .       R       .     
+5     85     72   .       R       .       .     
+===========================
+1282788
+[Action] í èÌíTçı ) [4,4]
+MOV:D,WEST
+
+OK 
+OK 
+rest:
+LST:01B20R35R34R99r53B52B99b99r99b15u14u50u41u05u10u
+LST:01B20R35R34R99r53B52B99b99r99b15u14u50u41u05u10u
+rest:
+waitBoardInfo:LST:01B20R35R34R99r53B52B99b99r99b15u14u50u41u05u10u
+ opposite
+  0 1 2 3 4 5
+0   h B     e 
+1 A       f   
+2           G 
+3           F 
+4   d   D     
+5 g c   C     
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:R b:B c:U d:U e:U f:U g:U h:U
+taken own items: E:R H:B
+taken opposite player's items: a:R b:B
+escaped own player's items:
+escaped opposite player's items:
+
+# 1 8 34 70 105 141 177 213 249 285 321 357 393 429 465 501 537 573 609 645 681 717 753 789 825 861 897 933 968 1004 1040 1076 1112 1148 1184 1220 1256 #
+
+###
+Account: a21
+Mode: TCP
+Path: C:\Program Files\Java\jre1.8.0_461\bin\java.exe
+Arg: -jar C:\Users\perco\OneDrive\ÉhÉLÉÖÉÅÉìÉg\kochi-techlesson\GST_windows_20250524_5_4_3\windows\sample_code\sample_code\TCP\src\Sample.jar
+Name: 
+Version: 
+###

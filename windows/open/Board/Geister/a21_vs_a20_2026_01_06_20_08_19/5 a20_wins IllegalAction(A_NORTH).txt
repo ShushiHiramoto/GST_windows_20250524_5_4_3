@@ -1,0 +1,384 @@
+INITIAL
+* 8:8pm Jan 6, 2026
+* a20 vs a21
+* 4 4 4 4
+* - b b b r -
+* - r r r b -
+* - - - - - -
+* - - - - - -
+* - B R R R -
+* - R B B B -
+* time 0
+* 1. A,NORTH B,NORTH
+* 2. E,WEST A,NORTH
+* 3. F,WEST B,NORTH
+* 4. B,SOUTH D,NORTH
+* 5. A,NORTH A,NORTH
+* 6. A,NORTH B,NORTH
+* 7. E,NORTH B,NORTH
+* 8. A,SOUTH B,EAST
+* 9. A,NORTH C,WEST
+* 10. D,EAST A,NORTH
+* 11. H,EAST A,EAST
+* 12. A,NORTH A,NORTH
+* 13. E,SOUTH G,NORTH
+* 14. D,NORTH
+* IllegalAction,A,NORTH a20 wins 1.000000,0.000000
+* Comment 0 0
+0. 1767697722716
+1. 1767697722716
+2. 1767697722771
+3. 1767697722779
+4. 1767697722785
+5. 1767697722795
+6. 1767697722802
+7. 1767697722811
+8. 1767697722818
+9. 1767697722827
+10. 1767697722832
+11. 1767697722841
+12. 1767697722848
+13. 1767697722856
+14. 1767697722864
+15. 1767697722877
+16. 1767697722889
+17. 1767697722898
+18. 1767697722906
+19. 1767697722915
+20. 1767697722925
+21. 1767697722933
+22. 1767697722942
+23. 1767697722950
+24. 1767697722957
+25. 1767697722968
+26. 1767697722977
+27. 1767697722986
+0. 0
+1. 0
+2. 0
+3. 0
+4. 0
+5. 0
+6. 0
+7. 0
+8. 1
+9. 0
+10. 0
+11. 1
+12. 0
+13. 2
+14. 0
+15. 1
+16. 0
+17. 0
+18. 0
+19. 0
+20. 0
+21. 0
+22. 2
+23. 0
+24. 0
+25. 0
+26. 0
+
+# 1 9 20 44 70 80 104 130 156 182 192 216 226 250 260 #
+SET?
+SET?
+rest:
+SET:BCDE
+
+OK 
+OK 
+rest:
+true
+MOV?14B24R34R44R15R25B35B45B42u31u21u11u40u30u20u10u
+MOV?14B24R34R44R15R25B35B45B42u31u21u11u40u30u20u10u
+rest:
+waitBoardInfo:MOV?14B24R34R44R15R25B35B45B42u31u21u11u40u30u20u10u
+Side Detected: NORMAL (Bottom)
+MOV:B,NORTH
+
+OK 
+OK 
+rest:
+MOV:A,NORTH
+
+MOV?14B23R34R44R15R25B35B45B42u31u21u11u50u30u20u10u
+MOV?14B23R34R44R15R25B35B45B42u31u21u11u50u30u20u10u
+rest:
+Name = A,Direction = NORTH
+ opposite
+  0 1 2 3 4 5
+0   h g f   e 
+1   d c b     
+2         a   
+3     B       
+4   A   C D   
+5   E F G H   
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:U b:U c:U d:U e:U f:U g:U h:U
+taken own items:
+taken opposite player's items:
+escaped own player's items:
+escaped opposite player's items:
+OK 
+OK 
+rest:
+waitBoardInfo:OK 
+MOV?13B23R34R44R15R25B35B45B42u31u21u11u50u40u20u10u
+MOV?13B23R34R44R15R25B35B45B42u31u21u11u50u40u20u10u
+rest:
+waitBoardInfo:MOV?13B23R34R44R15R25B35B45B42u31u21u11u50u40u20u10u
+AI wants (3,2) dir=0 -> real (3,2) name=B
+AI Move: B -> NORTH
+MOV:B,NORTH
+
+OK 
+OK 
+rest:
+ opposite
+  0 1 2 3 4 5
+0   h g   f e 
+1   d c b     
+2         a   
+3   A B       
+4       C D   
+5   E F G H   
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:U b:U c:U d:U e:U f:U g:U h:U
+taken own items:
+taken opposite player's items:
+escaped own player's items:
+escaped opposite player's items:
+MOV?13B22R34R44R15R25B35B45B42u30u21u11u50u40u20u10u
+MOV?13B22R34R44R15R25B35B45B42u30u21u11u50u40u20u10u
+rest:
+waitBoardInfo:MOV?13B22R34R44R15R25B35B45B42u30u21u11u50u40u20u10u
+MOV:D,NORTH
+
+OK 
+OK 
+rest:
+MOV:A,NORTH
+
+MOV?13B22R34R99r15R25B35B45B43u30u21u11u50u40u20u10u
+MOV?13B22R34R99r15R25B35B45B43u30u21u11u50u40u20u10u
+rest:
+Name = A,Direction = NORTH
+ opposite
+  0 1 2 3 4 5
+0   h g b f e 
+1   d c       
+2     B       
+3   A     a   
+4       C     
+5   E F G H   
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:U b:U c:U d:U e:U f:U g:U h:U
+taken own items: D:R
+taken opposite player's items:
+escaped own player's items:
+escaped opposite player's items:
+OK 
+OK 
+rest:
+waitBoardInfo:OK 
+MOV?12B22R34R99r15R25B35B45B44u30u21u11u50u40u20u10u
+MOV?12B22R34R99r15R25B35B45B44u30u21u11u50u40u20u10u
+rest:
+waitBoardInfo:MOV?12B22R34R99r15R25B35B45B44u30u21u11u50u40u20u10u
+AI wants (2,2) dir=0 -> real (2,2) name=B
+AI Move: B -> NORTH
+MOV:B,NORTH
+
+OKR
+OKR
+rest:
+ opposite
+  0 1 2 3 4 5
+0   h g b f e 
+1   d c       
+2   A B       
+3             
+4       C a   
+5   E F G H   
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:U b:U c:U d:U e:U f:U g:U h:U
+taken own items: D:R
+taken opposite player's items:
+escaped own player's items:
+escaped opposite player's items:
+MOV?12B21R34R99r15R25B35B45B44u30u99r11u51u40u20u10u
+MOV?12B21R34R99r15R25B35B45B44u30u99r11u51u40u20u10u
+rest:
+waitBoardInfo:MOV?12B21R34R99r15R25B35B45B44u30u99r11u51u40u20u10u
+AI wants (1,2) dir=0 -> real (1,2) name=B
+AI Move: B -> NORTH
+MOV:B,NORTH
+
+OKB
+OKB
+rest:
+ opposite
+  0 1 2 3 4 5
+0   h g b f   
+1   d B     e 
+2   A         
+3             
+4       C a   
+5   E F G H   
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:U b:U c:R d:U e:U f:U g:U h:U
+taken own items: D:R
+taken opposite player's items: c:R
+escaped own player's items:
+escaped opposite player's items:
+MOV?12B20R34R99r15R25B35B45B43u30u99r11u51u40u99b10u
+MOV?12B20R34R99r15R25B35B45B43u30u99r11u51u40u99b10u
+rest:
+waitBoardInfo:MOV?12B20R34R99r15R25B35B45B43u30u99r11u51u40u99b10u
+AI wants (0,2) dir=1 -> real (0,2) name=B
+AI Move: B -> EAST
+MOV:B,EAST
+
+OKR
+OKR
+rest:
+ opposite
+  0 1 2 3 4 5
+0   h B b f   
+1   d       e 
+2   A         
+3         a   
+4       C     
+5   E F G H   
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:U b:U c:R d:U e:U f:U g:B h:U
+taken own items: D:R
+taken opposite player's items: c:R g:B
+escaped own player's items:
+escaped opposite player's items:
+MOV?12B30R34R99r15R25B35B45B44u99r99r11u51u40u99b10u
+MOV?12B30R34R99r15R25B35B45B44u99r99r11u51u40u99b10u
+rest:
+waitBoardInfo:MOV?12B30R34R99r15R25B35B45B44u99r99r11u51u40u99b10u
+MOV:C,WEST
+
+OK 
+OK 
+rest:
+MOV:A,NORTH
+
+MOV?12B30R24R99r15R25B35B45B44u99r99r01u51u40u99b10u
+MOV?12B30R24R99r15R25B35B45B44u99r99r01u51u40u99b10u
+rest:
+Name = A,Direction = NORTH
+ opposite
+  0 1 2 3 4 5
+0   h   B f   
+1 d         e 
+2   A         
+3             
+4     C   a   
+5   E F G H   
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:U b:R c:R d:U e:U f:U g:B h:U
+taken own items: D:R
+taken opposite player's items: b:R c:R g:B
+escaped own player's items:
+escaped opposite player's items:
+OK 
+OK 
+rest:
+waitBoardInfo:OK 
+MOV?11B30R24R99r15R25B35B45B44u99r99r01u51u40u99b00u
+MOV?11B30R24R99r15R25B35B45B44u99r99r01u51u40u99b00u
+rest:
+waitBoardInfo:MOV?11B30R24R99r15R25B35B45B44u99r99r01u51u40u99b00u
+MOV:A,EAST
+
+OK 
+OK 
+rest:
+MOV:A,NORTH
+
+MOV?21B30R24R99r15R25B35B99b45u99r99r01u51u40u99b00u
+MOV?21B30R24R99r15R25B35B99b45u99r99r01u51u40u99b00u
+rest:
+Name = A,Direction = NORTH
+ opposite
+  0 1 2 3 4 5
+0 h     B f   
+1 d   A     e 
+2             
+3             
+4     C       
+5   E F G a   
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:U b:R c:R d:U e:U f:U g:B h:U
+taken own items: D:R H:B
+taken opposite player's items: b:R c:R g:B
+escaped own player's items:
+escaped opposite player's items:
+OK 
+OK 
+rest:
+waitBoardInfo:OK 
+MOV?20B30R24R99r15R25B35B99b45u99r99r01u50u40u99b00u
+MOV?20B30R24R99r15R25B35B99b45u99r99r01u50u40u99b00u
+rest:
+waitBoardInfo:MOV?20B30R24R99r15R25B35B99b45u99r99r01u50u40u99b00u
+MOV:G,NORTH
+
+OK 
+OK 
+rest:
+MOV:A,NORTH
+
+MOV?20B30R24R99r15R25B34B99b45u99r99r02u50u40u99b00u
+MOV?20B30R24R99r15R25B34B99b45u99r99r02u50u40u99b00u
+rest:
+Name = A,Direction = NORTH
+ opposite
+  0 1 2 3 4 5
+0 h   A B f e 
+1             
+2 d           
+3             
+4     C G     
+5   E F   a   
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:U b:R c:R d:U e:U f:U g:B h:U
+taken own items: D:R H:B
+taken opposite player's items: b:R c:R g:B
+escaped own player's items:
+escaped opposite player's items:
+NG
+NG
+rest:
+waitBoardInfo:NG
+LST:20B30R24R99r15R25B34B99b45u99r99r02u50u40u99b00u
+LST:20B30R24R99r15R25B34B99b45u99r99r02u50u40u99b00u
+rest:
+waitBoardInfo:LST:20B30R24R99r15R25B34B99b45u99r99r02u50u40u99b00u
+Stats: Nige(R=2, B=0), Oikake(R=1, B=0)
+
+# 1 9 20 44 70 80 104 130 156 182 192 216 226 250 260 #
+
+###
+Account: a21
+Mode: TCP
+Path: C:\Program Files\Java\jre1.8.0_461\bin\java.exe
+Arg: -jar C:\Users\perco\OneDrive\ÉhÉLÉÖÉÅÉìÉg\kochi-techlesson\GST_windows_20250524_5_4_3\windows\sample_code\sample_code\TCP\src\Sample.jar
+Name: 
+Version: 
+###

@@ -1,0 +1,159 @@
+INITIAL
+* 8:8pm Jan 6, 2026
+* a20 vs a21
+* 4 4 4 4
+* - b b b r -
+* - r r r b -
+* - - - - - -
+* - - - - - -
+* - B R R R -
+* - R B B B -
+* time 0
+* 1. C,NORTH C,NORTH
+* 2. C,NORTH A,NORTH
+* 3. B,NORTH C,NORTH
+* 4. C,EAST G,NORTH
+* 5. H,EAST
+* IllegalAction,A,NORTH a20 wins 1.000000,0.000000
+* Comment 0 0
+0. 1767697705625
+1. 1767697705625
+2. 1767697705712
+3. 1767697705722
+4. 1767697705728
+5. 1767697705738
+6. 1767697705746
+7. 1767697705756
+8. 1767697705763
+9. 1767697705772
+0. 0
+1. 0
+2. 0
+3. 0
+4. 0
+5. 1
+6. 2
+7. 0
+8. 0
+
+# 1 9 20 44 70 80 #
+SET?
+SET?
+rest:
+SET:BCDE
+
+OK 
+OK 
+rest:
+true
+MOV?14B24R34R44R15R25B35B45B41u31u22u11u40u30u20u10u
+MOV?14B24R34R44R15R25B35B45B41u31u22u11u40u30u20u10u
+rest:
+waitBoardInfo:MOV?14B24R34R44R15R25B35B45B41u31u22u11u40u30u20u10u
+Side Detected: NORMAL (Bottom)
+MOV:C,NORTH
+
+OK 
+OK 
+rest:
+MOV:A,NORTH
+
+MOV?14B24R33R44R15R25B35B45B41u31u23u11u40u30u20u10u
+MOV?14B24R33R44R15R25B35B45B41u31u23u11u40u30u20u10u
+rest:
+Name = A,Direction = NORTH
+ opposite
+  0 1 2 3 4 5
+0   h g f e   
+1   d   b a   
+2             
+3     c C     
+4   A B   D   
+5   E F G H   
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:U b:U c:U d:U e:U f:U g:U h:U
+taken own items:
+taken opposite player's items:
+escaped own player's items:
+escaped opposite player's items:
+OK 
+OK 
+rest:
+waitBoardInfo:OK 
+MOV?13B24R33R44R15R25B35B45B41u32u23u11u40u30u20u10u
+MOV?13B24R33R44R15R25B35B45B41u32u23u11u40u30u20u10u
+rest:
+waitBoardInfo:MOV?13B24R33R44R15R25B35B45B41u32u23u11u40u30u20u10u
+AI wants (3,3) dir=0 -> real (3,3) name=C
+AI Move: C -> NORTH
+MOV:C,NORTH
+
+OKR
+OKR
+rest:
+ opposite
+  0 1 2 3 4 5
+0   h g f e   
+1   d     a   
+2       b     
+3   A c C     
+4     B   D   
+5   E F G H   
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:U b:U c:U d:U e:U f:U g:U h:U
+taken own items:
+taken opposite player's items:
+escaped own player's items:
+escaped opposite player's items:
+MOV?99b24R32R44R15R25B35B45B41u99r13u11u40u30u20u10u
+MOV?99b24R32R44R15R25B35B45B41u99r13u11u40u30u20u10u
+rest:
+waitBoardInfo:MOV?99b24R32R44R15R25B35B45B41u99r13u11u40u30u20u10u
+MOV:G,NORTH
+
+OK 
+OK 
+rest:
+MOV:A,NORTH
+
+MOV?99b24R32R44R15R25B34B45B41u99r13u11u40u30u20u00u
+MOV?99b24R32R44R15R25B34B45B41u99r13u11u40u30u20u00u
+rest:
+Name = A,Direction = NORTH
+ opposite
+  0 1 2 3 4 5
+0 h   g f e   
+1   d     a   
+2       C     
+3   c         
+4     B G D   
+5   E F   H   
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:U b:R c:U d:U e:U f:U g:U h:U
+taken own items: A:B
+taken opposite player's items: b:R
+escaped own player's items:
+escaped opposite player's items:
+NG
+NG
+rest:
+waitBoardInfo:NG
+LST:99b24R32R44R15R25B34B45B41u99r13u11u40u30u20u00u
+LST:99b24R32R44R15R25B34B45B41u99r13u11u40u30u20u00u
+rest:/exit
+waitBoardInfo:LST:99b24R32R44R15R25B34B45B41u99r13u11u40u30u20u00u
+Stats: Nige(R=0, B=0), Oikake(R=0, B=0)
+
+# 1 9 20 44 70 80 #
+
+###
+Account: a21
+Mode: TCP
+Path: C:\Program Files\Java\jre1.8.0_461\bin\java.exe
+Arg: -jar C:\Users\perco\OneDrive\ÉhÉLÉÖÉÅÉìÉg\kochi-techlesson\GST_windows_20250524_5_4_3\windows\sample_code\sample_code\TCP\src\Sample.jar
+Name: 
+Version: 
+###

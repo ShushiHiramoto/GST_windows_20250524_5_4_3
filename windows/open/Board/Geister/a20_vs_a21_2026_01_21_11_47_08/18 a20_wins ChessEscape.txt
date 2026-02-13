@@ -1,0 +1,663 @@
+INITIAL
+* 11:49am Jan 21, 2026
+* a21 vs a20
+* 4 4 4 4
+* - b b b r -
+* - r r r b -
+* - - - - - -
+* - - - - - -
+* - B R R R -
+* - R B B B -
+* time 0
+* 1. D,EAST H,EAST
+* 2. H,NORTH A,WEST
+* 3. A,NORTH G,EAST
+* 4. B,NORTH A,NORTH
+* 5. E,WEST H,NORTH
+* 6. B,EAST H,NORTH
+* 7. C,WEST G,EAST
+* 8. A,EAST H,NORTH
+* 9. A,NORTH G,NORTH
+* 10. B,EAST C,NORTH
+* 11. C,WEST B,EAST
+* 12. C,NORTH A,SOUTH
+* 13. B,WEST G,NORTH
+* 14. B,WEST C,NORTH
+* 15. G,NORTH B,SOUTH
+* 16. E,NORTH H,NORTH
+* 17. F,NORTH H,NORTH
+* 18. F,SOUTH H,EAST
+* ChessEscape a20 wins 0.000000,1.000000
+* Comment 0 0
+0. 1768963750130
+1. 1768963750130
+2. 1768963750146
+3. 1768963750155
+4. 1768963750167
+5. 1768963750178
+6. 1768963750188
+7. 1768963750197
+8. 1768963750209
+9. 1768963750218
+10. 1768963750230
+11. 1768963750242
+12. 1768963750255
+13. 1768963750264
+14. 1768963750276
+15. 1768963750283
+16. 1768963750295
+17. 1768963750303
+18. 1768963750316
+19. 1768963750325
+20. 1768963750335
+21. 1768963750346
+22. 1768963750357
+23. 1768963750368
+24. 1768963750378
+25. 1768963750387
+26. 1768963750397
+27. 1768963750406
+28. 1768963750416
+29. 1768963750426
+30. 1768963750436
+31. 1768963750445
+32. 1768963750456
+33. 1768963750465
+34. 1768963750476
+35. 1768963750487
+36. 1768963750495
+0. 0
+1. 0
+2. 0
+3. 0
+4. 0
+5. 0
+6. 0
+7. 0
+8. 0
+9. 0
+10. 0
+11. 0
+12. 0
+13. 0
+14. 0
+15. 0
+16. 0
+17. 0
+18. 0
+19. 2
+20. 0
+21. 0
+22. 0
+23. 0
+24. 0
+25. 0
+26. 0
+27. 1
+28. 0
+29. 0
+30. 0
+31. 1
+32. 0
+33. 0
+34. 0
+35. 0
+
+# 1 8 38 68 98 128 157 187 216 246 276 305 335 365 395 424 454 484 513 #
+SET?
+SET?
+rest:
+SET:BCDE
+
+OK 
+OK 
+rest:
+MOV?14B24R34R44R15R25B35B45B41u31u21u01u40u30u20u10u
+MOV?14B24R34R44R15R25B35B45B41u31u21u01u40u30u20u10u
+rest:
+waitBoardInfo:MOV?14B24R34R44R15R25B35B45B41u31u21u01u40u30u20u10u
+ opposite
+  0 1 2 3 4 5
+0   h g f e   
+1 d   c b a   
+2             
+3             
+4   A B C D   
+5   E F G H   
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:U b:U c:U d:U e:U f:U g:U h:U
+taken own items:
+taken opposite player's items:
+escaped own player's items:
+escaped opposite player's items:
+自分の青駒が正しく含まれていますか?.uuuu.u.uuu..............BRRR..RBBB.
+[Log] Loop prevention: random choice from 3
+AIの推奨手: x=4, y=5, dir=1
+--- 駒操作ログ ---
+対象:H 現在:(4,5) 行使する方向:EAST
+AIの確定手: H 移動を実行
+MOV:H,EAST
+
+OK 
+OK 
+rest:
+MOV?14B24R34R44R15R25B35B55B41u31u21u01u40u30u20u11u
+MOV?14B24R34R44R15R25B35B55B41u31u21u01u40u30u20u11u
+rest:
+waitBoardInfo:MOV?14B24R34R44R15R25B35B55B41u31u21u01u40u30u20u11u
+ opposite
+  0 1 2 3 4 5
+0     g f e   
+1 d h c b a   
+2             
+3             
+4   A B C D   
+5   E F G   H 
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:U b:U c:U d:U e:U f:U g:U h:U
+taken own items:
+taken opposite player's items:
+escaped own player's items:
+escaped opposite player's items:
+自分の青駒が正しく含まれていますか?..uuu.uuuuu..............BRRR..RBB.B
+[Log] Loop prevention: random choice from 4
+AIの推奨手: x=1, y=4, dir=3
+--- 駒操作ログ ---
+対象:A 現在:(1,4) 行使する方向:WEST
+AIの確定手: A 移動を実行
+MOV:A,WEST
+
+OK 
+OK 
+rest:
+MOV?04B24R34R44R15R25B35B55B42u31u21u01u40u30u20u11u
+MOV?04B24R34R44R15R25B35B55B42u31u21u01u40u30u20u11u
+rest:
+waitBoardInfo:MOV?04B24R34R44R15R25B35B55B42u31u21u01u40u30u20u11u
+ opposite
+  0 1 2 3 4 5
+0     g f e   
+1 d h c b     
+2         a   
+3             
+4 A   B C D   
+5   E F G   H 
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:U b:U c:U d:U e:U f:U g:U h:U
+taken own items:
+taken opposite player's items:
+escaped own player's items:
+escaped opposite player's items:
+自分の青駒が正しく含まれていますか?..uuu.uuuu......u.......B.RRR..RBB.B
+[Log] Loop prevention: random choice from 3
+AIの推奨手: x=3, y=5, dir=1
+--- 駒操作ログ ---
+対象:G 現在:(3,5) 行使する方向:EAST
+AIの確定手: G 移動を実行
+MOV:G,EAST
+
+OK 
+OK 
+rest:
+MOV?04B24R34R44R15R25B45B55B42u32u21u01u40u30u20u11u
+MOV?04B24R34R44R15R25B45B55B42u32u21u01u40u30u20u11u
+rest:
+waitBoardInfo:MOV?04B24R34R44R15R25B45B55B42u32u21u01u40u30u20u11u
+ opposite
+  0 1 2 3 4 5
+0     g f e   
+1 d h c       
+2       b a   
+3             
+4 A   B C D   
+5   E F   G H 
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:U b:U c:U d:U e:U f:U g:U h:U
+taken own items:
+taken opposite player's items:
+escaped own player's items:
+escaped opposite player's items:
+自分の青駒が正しく含まれていますか?..uuu.uuu......uu.......B.RRR..RB.BB
+[Log] Loop prevention: random choice from 2
+AIの推奨手: x=0, y=4, dir=0
+--- 駒操作ログ ---
+対象:A 現在:(0,4) 行使する方向:NORTH
+AIの確定手: A 移動を実行
+MOV:A,NORTH
+
+OK 
+OK 
+rest:
+MOV?03B24R34R44R15R25B45B55B42u32u21u01u50u30u20u11u
+MOV?03B24R34R44R15R25B45B55B42u32u21u01u50u30u20u11u
+rest:
+waitBoardInfo:MOV?03B24R34R44R15R25B45B55B42u32u21u01u50u30u20u11u
+ opposite
+  0 1 2 3 4 5
+0     g f   e 
+1 d h c       
+2       b a   
+3 A           
+4     B C D   
+5   E F   G H 
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:U b:U c:U d:U e:U f:U g:U h:U
+taken own items:
+taken opposite player's items:
+escaped own player's items:
+escaped opposite player's items:
+自分の青駒が正しく含まれていますか?..uu.uuuu......uu.B.......RRR..RB.BB
+AIの推奨手: x=5, y=5, dir=0
+--- 駒操作ログ ---
+対象:H 現在:(5,5) 行使する方向:NORTH
+AIの確定手: H 移動を実行
+MOV:H,NORTH
+
+OK 
+OK 
+rest:
+MOV?03B24R34R44R15R25B45B54B42u22u21u01u50u30u20u11u
+MOV?03B24R34R44R15R25B45B54B42u22u21u01u50u30u20u11u
+rest:
+waitBoardInfo:MOV?03B24R34R44R15R25B45B54B42u22u21u01u50u30u20u11u
+ opposite
+  0 1 2 3 4 5
+0     g f   e 
+1 d h c       
+2     b   a   
+3 A           
+4     B C D H 
+5   E F   G   
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:U b:U c:U d:U e:U f:U g:U h:U
+taken own items:
+taken opposite player's items:
+escaped own player's items:
+escaped opposite player's items:
+自分の青駒が正しく含まれていますか?..uu.uuuu.....u.u.B.......RRRB.RB.B.
+[Log] Loop prevention: random choice from 2
+AIの推奨手: x=5, y=4, dir=0
+--- 駒操作ログ ---
+対象:H 現在:(5,4) 行使する方向:NORTH
+AIの確定手: H 移動を実行
+MOV:H,NORTH
+
+OK 
+OK 
+rest:
+MOV?03B24R34R44R15R25B45B53B42u22u31u01u50u30u20u11u
+MOV?03B24R34R44R15R25B45B53B42u22u31u01u50u30u20u11u
+rest:
+waitBoardInfo:MOV?03B24R34R44R15R25B45B53B42u22u31u01u50u30u20u11u
+ opposite
+  0 1 2 3 4 5
+0     g f   e 
+1 d h   c     
+2     b   a   
+3 A         H 
+4     B C D   
+5   E F   G   
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:U b:U c:U d:U e:U f:U g:U h:U
+taken own items:
+taken opposite player's items:
+escaped own player's items:
+escaped opposite player's items:
+自分の青駒が正しく含まれていますか?..uu.uuu.u....u.u.B....B..RRR..RB.B.
+AIの推奨手: x=4, y=5, dir=1
+--- 駒操作ログ ---
+対象:G 現在:(4,5) 行使する方向:EAST
+AIの確定手: G 移動を実行
+MOV:G,EAST
+
+OK 
+OK 
+rest:
+MOV?03B24R34R44R15R25B55B53B32u22u31u01u50u30u20u11u
+MOV?03B24R34R44R15R25B55B53B32u22u31u01u50u30u20u11u
+rest:
+waitBoardInfo:MOV?03B24R34R44R15R25B55B53B32u22u31u01u50u30u20u11u
+ opposite
+  0 1 2 3 4 5
+0     g f   e 
+1 d h   c     
+2     b a     
+3 A         H 
+4     B C D   
+5   E F     G 
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:U b:U c:U d:U e:U f:U g:U h:U
+taken own items:
+taken opposite player's items:
+escaped own player's items:
+escaped opposite player's items:
+自分の青駒が正しく含まれていますか?..uu.uuu.u....uu..B....B..RRR..RB..B
+[Log] Loop prevention: random choice from 2
+AIの推奨手: x=5, y=3, dir=0
+--- 駒操作ログ ---
+対象:H 現在:(5,3) 行使する方向:NORTH
+AIの確定手: H 移動を実行
+MOV:H,NORTH
+
+OK 
+OK 
+rest:
+MOV?03B24R34R44R15R25B55B52B33u22u31u01u50u30u20u11u
+MOV?03B24R34R44R15R25B55B52B33u22u31u01u50u30u20u11u
+rest:
+waitBoardInfo:MOV?03B24R34R44R15R25B55B52B33u22u31u01u50u30u20u11u
+ opposite
+  0 1 2 3 4 5
+0     g f   e 
+1 d h   c     
+2     b     H 
+3 A     a     
+4     B C D   
+5   E F     G 
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:U b:U c:U d:U e:U f:U g:U h:U
+taken own items:
+taken opposite player's items:
+escaped own player's items:
+escaped opposite player's items:
+自分の青駒が正しく含まれていますか?..uu.uuu.u....u..BB..u....RRR..RB..B
+[Log] Loop prevention: random choice from 2
+AIの推奨手: x=5, y=5, dir=0
+--- 駒操作ログ ---
+対象:G 現在:(5,5) 行使する方向:NORTH
+AIの確定手: G 移動を実行
+MOV:G,NORTH
+
+OK 
+OK 
+rest:
+MOV?03B24R34R44R15R25B54B52B33u12u31u01u50u30u20u11u
+MOV?03B24R34R44R15R25B54B52B33u12u31u01u50u30u20u11u
+rest:
+waitBoardInfo:MOV?03B24R34R44R15R25B54B52B33u12u31u01u50u30u20u11u
+ opposite
+  0 1 2 3 4 5
+0     g f   e 
+1 d h   c     
+2   b       H 
+3 A     a     
+4     B C D G 
+5   E F       
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:U b:U c:U d:U e:U f:U g:U h:U
+taken own items:
+taken opposite player's items:
+escaped own player's items:
+escaped opposite player's items:
+自分の青駒が正しく含まれていますか?..uu.uuu.u...u...BB..u....RRRB.RB...
+AIの推奨手: x=3, y=4, dir=0
+--- 駒操作ログ ---
+対象:C 現在:(3,4) 行使する方向:NORTH
+AIの確定手: C 移動を実行
+MOV:C,NORTH
+
+OKB
+OKB
+rest:
+MOV?03B24R33R44R15R25B54B52B99b12u41u01u50u30u20u11u
+MOV?03B24R33R44R15R25B54B52B99b12u41u01u50u30u20u11u
+rest:
+waitBoardInfo:MOV?03B24R33R44R15R25B54B52B99b12u41u01u50u30u20u11u
+ opposite
+  0 1 2 3 4 5
+0     g f   e 
+1 d h     c   
+2   b       H 
+3 A     C     
+4     B   D G 
+5   E F       
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:U c:U d:U e:U f:U g:U h:U
+taken own items:
+taken opposite player's items: a:B
+escaped own player's items:
+escaped opposite player's items:
+自分の青駒が正しく含まれていますか?..uu.uuu..u..u...BB..R....R.RB.RB...
+[Log] Loop prevention: random choice from 13
+AIの推奨手: x=2, y=4, dir=1
+--- 駒操作ログ ---
+対象:B 現在:(2,4) 行使する方向:EAST
+AIの確定手: B 移動を実行
+MOV:B,EAST
+
+OK 
+OK 
+rest:
+MOV?03B34R33R44R15R25B54B52B99b12u42u01u50u30u20u11u
+MOV?03B34R33R44R15R25B54B52B99b12u42u01u50u30u20u11u
+rest:
+waitBoardInfo:MOV?03B34R33R44R15R25B54B52B99b12u42u01u50u30u20u11u
+ opposite
+  0 1 2 3 4 5
+0     g f   e 
+1 d h         
+2   b     c H 
+3 A     C     
+4       B D G 
+5   E F       
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:U c:U d:U e:U f:U g:U h:U
+taken own items:
+taken opposite player's items: a:B
+escaped own player's items:
+escaped opposite player's items:
+自分の青駒が正しく含まれていますか?..uu.uuu.....u..uBB..R.....RRB.RB...
+[Log] Loop prevention: random choice from 4
+AIの推奨手: x=0, y=3, dir=2
+--- 駒操作ログ ---
+対象:A 現在:(0,3) 行使する方向:SOUTH
+AIの確定手: A 移動を実行
+MOV:A,SOUTH
+
+OK 
+OK 
+rest:
+MOV?04B34R33R44R15R25B54B52B99b22u42u01u50u30u20u11u
+MOV?04B34R33R44R15R25B54B52B99b22u42u01u50u30u20u11u
+rest:
+waitBoardInfo:MOV?04B34R33R44R15R25B54B52B99b22u42u01u50u30u20u11u
+ opposite
+  0 1 2 3 4 5
+0     g f   e 
+1 d h         
+2     b   c H 
+3       C     
+4 A     B D G 
+5   E F       
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:U c:U d:U e:U f:U g:U h:U
+taken own items:
+taken opposite player's items: a:B
+escaped own player's items:
+escaped opposite player's items:
+自分の青駒が正しく含まれていますか?..uu.uuu......u.uB...R..B..RRB.RB...
+[Log] Loop prevention: random choice from 7
+AIの推奨手: x=5, y=4, dir=0
+--- 駒操作ログ ---
+対象:G 現在:(5,4) 行使する方向:NORTH
+AIの確定手: G 移動を実行
+MOV:G,NORTH
+
+OK 
+OK 
+rest:
+MOV?04B34R33R44R15R25B53B52B99b32u42u01u50u30u20u11u
+MOV?04B34R33R44R15R25B53B52B99b32u42u01u50u30u20u11u
+rest:
+waitBoardInfo:MOV?04B34R33R44R15R25B53B52B99b32u42u01u50u30u20u11u
+ opposite
+  0 1 2 3 4 5
+0     g f   e 
+1 d h         
+2       b c H 
+3       C   G 
+4 A     B D   
+5   E F       
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:U c:U d:U e:U f:U g:U h:U
+taken own items:
+taken opposite player's items: a:B
+escaped own player's items:
+escaped opposite player's items:
+自分の青駒が正しく含まれていますか?..uu.uuu.......uuB...R.BB..RR..RB...
+AIの推奨手: x=3, y=3, dir=0
+--- 駒操作ログ ---
+対象:C 現在:(3,3) 行使する方向:NORTH
+AIの確定手: C 移動を実行
+MOV:C,NORTH
+
+OKR
+OKR
+rest:
+MOV?04B34R32R44R15R25B53B52B99b99r42u01u50u30u21u11u
+MOV?04B34R32R44R15R25B53B52B99b99r42u01u50u30u21u11u
+rest:
+waitBoardInfo:MOV?04B34R32R44R15R25B53B52B99b99r42u01u50u30u21u11u
+ opposite
+  0 1 2 3 4 5
+0       f   e 
+1 d h g       
+2       C c H 
+3           G 
+4 A     B D   
+5   E F       
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:U f:U g:U h:U
+taken own items:
+taken opposite player's items: a:B b:R
+escaped own player's items:
+escaped opposite player's items:
+自分の青駒が正しく含まれていますか?...u.uuuu......RuB.....BB..RR..RB...
+[Log] Loop prevention: random choice from 12
+AIの推奨手: x=3, y=4, dir=2
+--- 駒操作ログ ---
+対象:B 現在:(3,4) 行使する方向:SOUTH
+AIの確定手: B 移動を実行
+MOV:B,SOUTH
+
+OK 
+OK 
+rest:
+MOV?04B35R32R44R15R25B53B52B99b99r42u01u51u30u21u11u
+MOV?04B35R32R44R15R25B53B52B99b99r42u01u51u30u21u11u
+rest:
+waitBoardInfo:MOV?04B35R32R44R15R25B53B52B99b99r42u01u51u30u21u11u
+ opposite
+  0 1 2 3 4 5
+0       f     
+1 d h g     e 
+2       C c H 
+3           G 
+4 A       D   
+5   E F B     
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:U f:U g:U h:U
+taken own items:
+taken opposite player's items: a:B b:R
+escaped own player's items:
+escaped opposite player's items:
+自分の青駒が正しく含まれていますか?...u..uuu..u...RuB.....BB...R..RBR..
+[Log] Loop prevention: random choice from 3
+AIの推奨手: x=5, y=2, dir=0
+--- 駒操作ログ ---
+対象:H 現在:(5,2) 行使する方向:NORTH
+AIの確定手: H 移動を実行
+MOV:H,NORTH
+
+OKR
+OKR
+rest:
+MOV?04B35R32R44R15R25B53B51B99b99r42u01u99r31u21u11u
+MOV?04B35R32R44R15R25B53B51B99b99r42u01u99r31u21u11u
+rest:
+waitBoardInfo:MOV?04B35R32R44R15R25B53B51B99b99r42u01u99r31u21u11u
+ opposite
+  0 1 2 3 4 5
+0             
+1 d h g f   H 
+2       C c   
+3           G 
+4 A       D   
+5   E F B     
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:U g:U h:U
+taken own items:
+taken opposite player's items: a:B b:R e:R
+escaped own player's items:
+escaped opposite player's items:
+自分の青駒が正しく含まれていますか?......uuuu.B...Ru......BB...R..RBR..
+AIの推奨手: x=5, y=1, dir=0
+--- 駒操作ログ ---
+対象:H 現在:(5,1) 行使する方向:NORTH
+AIの確定手: H 移動を実行
+MOV:H,NORTH
+
+OK 
+OK 
+rest:
+MOV?04B35R32R44R15R25B53B50B99b99r42u01u99r30u21u11u
+MOV?04B35R32R44R15R25B53B50B99b99r42u01u99r30u21u11u
+rest:
+waitBoardInfo:MOV?04B35R32R44R15R25B53B50B99b99r42u01u99r30u21u11u
+ opposite
+  0 1 2 3 4 5
+0       f   H 
+1 d h g       
+2       C c   
+3           G 
+4 A       D   
+5   E F B     
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:B b:R c:U d:U e:R f:U g:U h:U
+taken own items:
+taken opposite player's items: a:B b:R e:R
+escaped own player's items:
+escaped opposite player's items:
+自分の青駒が正しく含まれていますか?...u.Buuu......Ru......BB...R..RBR..
+AIの推奨手: x=5, y=0, dir=1
+--- 駒操作ログ ---
+対象:H 現在:(5,0) 行使する方向:EAST
+!!! H から脱出命令を送信します !!!
+MOV:H,EAST
+
+OK 
+OK 
+rest:
+WON:04B35R32R44R15R25B53B50B99b99r42u01u99r30u21u11u
+WON:04B35R32R44R15R25B53B50B99b99r42u01u99r30u21u11u
+rest:
+waitBoardInfo:WON:04B35R32R44R15R25B53B50B99b99r42u01u99r30u21u11u
+
+# 1 8 38 68 98 128 157 187 216 246 276 305 335 365 395 424 454 484 513 #
+
+###
+Account: a20
+Mode: TCP
+Path: C:\Program Files\Java\jre1.8.0_461\bin\java.exe
+Arg: -jar C:\Users\perco\OneDrive\ドキュメント\kochi-techlesson\GST_windows_20250524_5_4_3\windows\sample_code\sample_code\TCP\src\Naotti2.jar
+Name: 
+Version: 
+###

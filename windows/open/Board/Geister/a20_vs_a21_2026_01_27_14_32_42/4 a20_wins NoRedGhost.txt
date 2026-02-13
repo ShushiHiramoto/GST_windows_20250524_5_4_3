@@ -1,0 +1,847 @@
+INITIAL
+* 2:33pm Jan 27, 2026
+* a21 vs a20
+* 4 4 4 4
+* - b b b r -
+* - b r r r -
+* - - - - - -
+* - - - - - -
+* - B R R R -
+* - R B B B -
+* time 0
+* 1. H,EAST A,NORTH
+* 2. A,NORTH A,NORTH
+* 3. H,NORTH A,WEST
+* 4. H,SOUTH A,NORTH
+* 5. H,NORTH B,NORTH
+* 6. G,EAST B,NORTH
+* 7. H,NORTH B,WEST
+* 8. G,EAST C,NORTH
+* 9. H,NORTH B,WEST
+* 10. H,WEST B,NORTH
+* 11. G,NORTH C,NORTH
+* 12. B,NORTH D,EAST
+* 13. G,NORTH E,WEST
+* 14. G,NORTH F,NORTH
+* 15. D,NORTH G,NORTH
+* 16. D,SOUTH G,EAST
+* 17. B,NORTH H,EAST
+* 18. A,WEST F,SOUTH
+* 19. H,NORTH G,NORTH
+* 20. G,NORTH G,NORTH
+* 21. G,NORTH
+* NoRedGhost a20 wins 0.000000,1.000000
+* Comment 0 0
+0. 1769491982722
+1. 1769491982722
+2. 1769491982861
+3. 1769491982872
+4. 1769491982890
+5. 1769491982912
+6. 1769491982927
+7. 1769491982951
+8. 1769491982961
+9. 1769491982985
+10. 1769491982994
+11. 1769491983004
+12. 1769491983015
+13. 1769491983026
+14. 1769491983036
+15. 1769491983046
+16. 1769491983057
+17. 1769491983069
+18. 1769491983082
+19. 1769491983100
+20. 1769491983112
+21. 1769491983183
+22. 1769491983194
+23. 1769491983209
+24. 1769491983221
+25. 1769491983235
+26. 1769491983246
+27. 1769491983258
+28. 1769491983274
+29. 1769491983293
+30. 1769491983307
+31. 1769491983323
+32. 1769491983338
+33. 1769491983353
+34. 1769491983368
+35. 1769491983381
+36. 1769491983395
+37. 1769491983411
+38. 1769491983432
+39. 1769491983446
+40. 1769491983470
+41. 1769491983482
+0. 0
+1. 0
+2. 0
+3. 0
+4. 0
+5. 0
+6. 0
+7. 0
+8. 1
+9. 0
+10. 0
+11. 0
+12. 0
+13. 0
+14. 0
+15. 0
+16. 0
+17. 0
+18. 0
+19. 0
+20. 1
+21. 0
+22. 1
+23. 0
+24. 0
+25. 0
+26. 0
+27. 0
+28. 0
+29. 0
+30. 0
+31. 0
+32. 0
+33. 0
+34. 0
+35. 0
+36. 0
+37. 0
+38. 0
+39. 0
+40. 1
+
+# 2 11 36 72 107 143 178 214 249 284 319 355 391 426 461 496 531 566 601 636 673 #
+=== NaottiFixPlayer2 (v3.0 Final) Start ===
+Host: 127.0.0.1, Port: 49153, MaxDepth: 5
+SET?
+SET?
+rest:
+Init Placement: ABCE
+SET:ABCE
+
+OK 
+OK 
+rest:
+MOV?14R24R34R44B15R25B35B45B41u31u21u11u40u30u20u00u
+MOV?14R24R34R44B15R25B35B45B41u31u21u11u40u30u20u00u
+rest:
+waitBoardInfo:MOV?14R24R34R44B15R25B35B45B41u31u21u11u40u30u20u00u
+[System] Side Detected: NORMAL (Bottom/1P)
+
+--- Turn 1 Start ---
+[Debug] Internal Board State:
+   0 1 2 3 4 5
+0| u . u u u . 
+1| . u u u u . 
+2| . . . . . . 
+3| . . . . . . 
+4| . R R R B . 
+5| . R B B B . 
+[RedLogic] initGame called.
+[Think] Strategy: PURPLE (Unknown Colors)
+[Stats] PurpleSearch: Depth=5/5, Nodes=3653
+[Eval] Score: 4000
+[Action] (4, 1) RED -> Å™ (Real: A NORTH)
+MOV:A,NORTH
+
+OK 
+OK 
+rest:
+MOV?13R24R34R44B15R25B35B45B42u31u21u11u40u30u20u00u
+MOV?13R24R34R44B15R25B35B45B42u31u21u11u40u30u20u00u
+rest:
+waitBoardInfo:MOV?13R24R34R44B15R25B35B45B42u31u21u11u40u30u20u00u
+
+--- Turn 2 Start ---
+[Debug] Internal Board State:
+   0 1 2 3 4 5
+0| u . u u u . 
+1| . u u u . . 
+2| . . . . u . 
+3| . R . . . . 
+4| . . R R B . 
+5| . R B B B . 
+[RedLogic] myTurn processing... histCnt=2
+[RedLogic] Detected Move: (1, 4) -> (2, 4)
+--- [Debug] Red Probability Check ---
+   0   1   2   3   4   5
+0| .   .   .   .   .   .  
+1| .   .   .   .   .   .  
+2| .   .   .   .   .   .  
+3| .   .   .   .   .   .  
+4| .   .   .   .   .   .  
+5| .   .   .   .   .   .  
+>> ALL VALUES ARE ZERO
+-------------------------------------
+[Think] Strategy: PURPLE (Unknown Colors)
+[Stats] PurpleSearch: Depth=5/5, Nodes=7768
+[Eval] Score: 4000
+[Stats] Oikake (R)
+[Action] (3, 1) RED -> Å™ (Real: A NORTH)
+MOV:A,NORTH
+
+OK 
+OK 
+rest:
+MOV?12R24R34R44B15R25B35B45B42u31u21u11u40u30u20u01u
+MOV?12R24R34R44B15R25B35B45B42u31u21u11u40u30u20u01u
+rest:
+waitBoardInfo:MOV?12R24R34R44B15R25B35B45B42u31u21u11u40u30u20u01u
+
+--- Turn 3 Start ---
+[Debug] Internal Board State:
+   0 1 2 3 4 5
+0| . . u u u . 
+1| u u u u . . 
+2| . R . . u . 
+3| . . . . . . 
+4| . . R R B . 
+5| . R B B B . 
+[RedLogic] myTurn processing... histCnt=4
+[RedLogic] Detected Move: (0, 0) -> (1, 0)
+--- [Debug] Red Probability Check ---
+   0   1   2   3   4   5
+0| .   .   .   .   .   .  
+1| .   .   .   .   .   .  
+2| .   .   .   .   .   .  
+3| .   .   .   .   .   .  
+4| .   .   .   .   .   .  
+5| .   .   .   .   .   .  
+>> ALL VALUES ARE ZERO
+-------------------------------------
+[Think] Strategy: PURPLE (Unknown Colors)
+[Stats] PurpleSearch: Depth=5/5, Nodes=9539
+[Eval] Score: 4000
+[Action] (2, 1) RED -> Å© (Real: A WEST)
+MOV:A,WEST
+
+OK 
+OK 
+rest:
+MOV?02R24R34R44B15R25B35B45B42u31u21u11u40u30u20u00u
+MOV?02R24R34R44B15R25B35B45B42u31u21u11u40u30u20u00u
+rest:
+waitBoardInfo:MOV?02R24R34R44B15R25B35B45B42u31u21u11u40u30u20u00u
+
+--- Turn 4 Start ---
+[Debug] Internal Board State:
+   0 1 2 3 4 5
+0| u . u u u . 
+1| . u u u . . 
+2| R . . . u . 
+3| . . . . . . 
+4| . . R R B . 
+5| . R B B B . 
+[RedLogic] myTurn processing... histCnt=6
+[RedLogic] Detected Move: (1, 0) -> (0, 0)
+--- [Debug] Red Probability Check ---
+   0   1   2   3   4   5
+0| .   .   .   .   .   .  
+1| .   .   .   .   .   .  
+2| .   .   .   .   .   .  
+3| .   .   .   .   .   .  
+4| .   .   .   .   .   .  
+5| .   .   .   .   .   .  
+>> ALL VALUES ARE ZERO
+-------------------------------------
+[Think] Strategy: PURPLE (Unknown Colors)
+[Stats] PurpleSearch: Depth=5/5, Nodes=7389
+[Eval] Score: 4002
+[Stats] Oikake (R)
+[Action] (2, 0) RED -> Å™ (Real: A NORTH)
+MOV:A,NORTH
+
+OK 
+OK 
+rest:
+MOV?99r24R34R44B15R25B35B45B42u31u21u11u40u30u20u01u
+MOV?99r24R34R44B15R25B35B45B42u31u21u11u40u30u20u01u
+rest:
+waitBoardInfo:MOV?99r24R34R44B15R25B35B45B42u31u21u11u40u30u20u01u
+
+--- Turn 5 Start ---
+[Debug] Internal Board State:
+   0 1 2 3 4 5
+0| . . u u u . 
+1| u u u u . . 
+2| . . . . u . 
+3| . . . . . . 
+4| . . R R B . 
+5| . R B B B . 
+[RedLogic] myTurn processing... histCnt=8
+[RedLogic] Detected Move: (0, 0) -> (1, 0)
+--- [Debug] Red Probability Check ---
+   0   1   2   3   4   5
+0| .   .   .   .   .   .  
+1| .   .   .   .   .   .  
+2| .   .   .   .   .   .  
+3| .   .   .   .   .   .  
+4| .   .   .   .   .   .  
+5| .   .   .   .   .   .  
+>> ALL VALUES ARE ZERO
+-------------------------------------
+[Think] Strategy: PURPLE (Unknown Colors)
+[Stats] PurpleSearch: Depth=5/5, Nodes=3510
+[Eval] Score: 4003
+[Action] (4, 2) RED -> Å™ (Real: B NORTH)
+MOV:B,NORTH
+
+OK 
+OK 
+rest:
+MOV?99r23R34R44B15R25B35B45B42u31u21u11u40u30u10u01u
+MOV?99r23R34R44B15R25B35B45B42u31u21u11u40u30u10u01u
+rest:
+waitBoardInfo:MOV?99r23R34R44B15R25B35B45B42u31u21u11u40u30u10u01u
+
+--- Turn 6 Start ---
+[Debug] Internal Board State:
+   0 1 2 3 4 5
+0| . u . u u . 
+1| u u u u . . 
+2| . . . . u . 
+3| . . R . . . 
+4| . . . R B . 
+5| . R B B B . 
+[RedLogic] myTurn processing... histCnt=10
+[RedLogic] Detected Move: (0, 2) -> (0, 1)
+--- [Debug] Red Probability Check ---
+   0   1   2   3   4   5
+0| .   .   .   .   .   .  
+1| .   .   .   .   .   .  
+2| .   .   .   .   .   .  
+3| .   .   .   .   .   .  
+4| .   .   .   .   .   .  
+5| .   .   .   .   .   .  
+>> ALL VALUES ARE ZERO
+-------------------------------------
+[Think] Strategy: PURPLE (Unknown Colors)
+[Stats] PurpleSearch: Depth=5/5, Nodes=10449
+[Eval] Score: 4003
+[Stats] Oikake (R)
+[Action] (3, 2) RED -> Å™ (Real: B NORTH)
+MOV:B,NORTH
+
+OK 
+OK 
+rest:
+MOV?99r22R34R44B15R25B35B45B42u31u21u11u40u30u10u02u
+MOV?99r22R34R44B15R25B35B45B42u31u21u11u40u30u10u02u
+rest:
+waitBoardInfo:MOV?99r22R34R44B15R25B35B45B42u31u21u11u40u30u10u02u
+
+--- Turn 7 Start ---
+[Debug] Internal Board State:
+   0 1 2 3 4 5
+0| . u . u u . 
+1| . u u u . . 
+2| u . R . u . 
+3| . . . . . . 
+4| . . . R B . 
+5| . R B B B . 
+[RedLogic] myTurn processing... histCnt=12
+[RedLogic] Detected Move: (1, 0) -> (2, 0)
+--- [Debug] Red Probability Check ---
+   0   1   2   3   4   5
+0| .   .   .   .   .   .  
+1| .   .   .   .   .   .  
+2| .   .   .   .   .   .  
+3| .   .   .   .   .   .  
+4| .   .   .   .   .   .  
+5| .   .   .   .   .   .  
+>> ALL VALUES ARE ZERO
+-------------------------------------
+[Think] Strategy: PURPLE (Unknown Colors)
+[Stats] PurpleSearch: Depth=5/5, Nodes=15173
+[Eval] Score: 4003
+[Action] (2, 2) RED -> Å© (Real: B WEST)
+MOV:B,WEST
+
+OK 
+OK 
+rest:
+MOV?99r12R34R44B15R25B35B45B42u31u21u11u40u30u00u02u
+MOV?99r12R34R44B15R25B35B45B42u31u21u11u40u30u00u02u
+rest:
+waitBoardInfo:MOV?99r12R34R44B15R25B35B45B42u31u21u11u40u30u00u02u
+
+--- Turn 8 Start ---
+[Debug] Internal Board State:
+   0 1 2 3 4 5
+0| u . . u u . 
+1| . u u u . . 
+2| u R . . u . 
+3| . . . . . . 
+4| . . . R B . 
+5| . R B B B . 
+[RedLogic] myTurn processing... histCnt=14
+[RedLogic] Detected Move: (0, 1) -> (0, 0)
+--- [Debug] Red Probability Check ---
+   0   1   2   3   4   5
+0| .   .   .   .   .   .  
+1| .   .   .   .   .   .  
+2| .   .   .   .   .   .  
+3| .   .   .   .   .   .  
+4| .   .   .   .   .   .  
+5| .   .   .   .   .   .  
+>> ALL VALUES ARE ZERO
+-------------------------------------
+[Think] Strategy: PURPLE (Unknown Colors)
+[Stats] PurpleSearch: Depth=5/5, Nodes=17088
+[Eval] Score: 4003
+[Action] (4, 3) RED -> Å™ (Real: C NORTH)
+MOV:C,NORTH
+
+OK 
+OK 
+rest:
+MOV?99r12R33R44B15R25B35B45B42u31u21u11u40u30u00u03u
+MOV?99r12R33R44B15R25B35B45B42u31u21u11u40u30u00u03u
+rest:
+waitBoardInfo:MOV?99r12R33R44B15R25B35B45B42u31u21u11u40u30u00u03u
+
+--- Turn 9 Start ---
+[Debug] Internal Board State:
+   0 1 2 3 4 5
+0| u . . u u . 
+1| . u u u . . 
+2| . R . . u . 
+3| u . . R . . 
+4| . . . . B . 
+5| . R B B B . 
+[RedLogic] myTurn processing... histCnt=16
+[RedLogic] Detected Move: (2, 0) -> (3, 0)
+--- [Debug] Red Probability Check ---
+   0   1   2   3   4   5
+0| .   .   .   .   .   .  
+1| .   .   .   .   .   .  
+2| .   .   .   .   .   .  
+3| .   .   .   .   .   .  
+4| .   .   .   .   .   .  
+5| .   .   .   .   .   .  
+>> ALL VALUES ARE ZERO
+-------------------------------------
+[Think] Strategy: PURPLE (Unknown Colors)
+[Stats] PurpleSearch: Depth=5/5, Nodes=22705
+[Eval] Score: 4003
+[Action] (2, 1) RED -> Å© (Real: B WEST)
+MOV:B,WEST
+
+OK 
+OK 
+rest:
+MOV?99r02R33R44B15R25B35B45B42u31u21u11u40u30u00u13u
+MOV?99r02R33R44B15R25B35B45B42u31u21u11u40u30u00u13u
+rest:
+waitBoardInfo:MOV?99r02R33R44B15R25B35B45B42u31u21u11u40u30u00u13u
+
+--- Turn 10 Start ---
+[Debug] Internal Board State:
+   0 1 2 3 4 5
+0| u . . u u . 
+1| . u u u . . 
+2| R . . . u . 
+3| . u . R . . 
+4| . . . . B . 
+5| . R B B B . 
+[RedLogic] myTurn processing... histCnt=18
+[RedLogic] Detected Move: (3, 0) -> (3, 1)
+--- [Debug] Red Probability Check ---
+   0   1   2   3   4   5
+0| .   .   .   .   .   .  
+1| .   .   .   .   .   .  
+2| .   .   .   .   .   .  
+3| .   .   .   .   .   .  
+4| .   .   .   .   .   .  
+5| .   .   .   .   .   .  
+>> ALL VALUES ARE ZERO
+-------------------------------------
+[Think] Strategy: PURPLE (Unknown Colors)
+[Stats] PurpleSearch: Depth=5/5, Nodes=17189
+[Eval] Score: 4005
+[Stats] Oikake (R)
+[Action] (2, 0) RED -> Å™ (Real: B NORTH)
+MOV:B,NORTH
+
+OK 
+OK 
+rest:
+MOV?99r99r33R44B15R25B35B45B42u31u21u11u40u30u01u13u
+MOV?99r99r33R44B15R25B35B45B42u31u21u11u40u30u01u13u
+rest:
+waitBoardInfo:MOV?99r99r33R44B15R25B35B45B42u31u21u11u40u30u01u13u
+
+--- Turn 11 Start ---
+[Debug] Internal Board State:
+   0 1 2 3 4 5
+0| . . . u u . 
+1| u u u u . . 
+2| . . . . u . 
+3| . u . R . . 
+4| . . . . B . 
+5| . R B B B . 
+[RedLogic] myTurn processing... histCnt=20
+[RedLogic] Detected Move: (0, 0) -> (1, 0)
+--- [Debug] Red Probability Check ---
+   0   1   2   3   4   5
+0| .   .   .   .   .   .  
+1| .   .   .   .   .   .  
+2| .   .   .   .   .   .  
+3| .   .   .   .   .   .  
+4| .   .   .   .   .   .  
+5| .   .   .   .   .   .  
+>> ALL VALUES ARE ZERO
+-------------------------------------
+[Think] Strategy: PURPLE (Unknown Colors)
+[Stats] PurpleSearch: Depth=5/5, Nodes=11492
+[Eval] Score: 4006
+[Stats] Oikake (R)
+[Action] (3, 3) RED -> Å™ (Real: C NORTH)
+MOV:C,NORTH
+
+OK 
+OK 
+rest:
+MOV?99r99r99r44B15R25B35B45B42u32u21u11u40u30u01u13u
+MOV?99r99r99r44B15R25B35B45B42u32u21u11u40u30u01u13u
+rest:
+waitBoardInfo:MOV?99r99r99r44B15R25B35B45B42u32u21u11u40u30u01u13u
+
+--- Turn 12 Start ---
+[Debug] Internal Board State:
+   0 1 2 3 4 5
+0| . . . u u . 
+1| u u u . . . 
+2| . . . u u . 
+3| . u . . . . 
+4| . . . . B . 
+5| . R B B B . 
+[RedLogic] myTurn processing... histCnt=22
+[RedLogic] Detected Move: (1, 3) -> (2, 3)
+--- [Debug] Red Probability Check ---
+   0   1   2   3   4   5
+0| .   .   .   .   .   .  
+1| .   .   .   .   .   .  
+2| .   .   .   .   .   .  
+3| .   .   .   .   .   .  
+4| .   .   .   .   .   .  
+5| .   .   .   .   .   .  
+>> ALL VALUES ARE ZERO
+-------------------------------------
+[Think] Strategy: PURPLE (Unknown Colors)
+[Stats] PurpleSearch: Depth=5/5, Nodes=5164
+[Eval] Score: 4010
+[Action] (4, 4) BLUE -> Å® (Real: D EAST)
+MOV:D,EAST
+
+OK 
+OK 
+rest:
+MOV?99r99r99r54B15R25B35B45B42u32u21u11u40u30u02u13u
+MOV?99r99r99r54B15R25B35B45B42u32u21u11u40u30u02u13u
+rest:
+waitBoardInfo:MOV?99r99r99r54B15R25B35B45B42u32u21u11u40u30u02u13u
+
+--- Turn 13 Start ---
+[Debug] Internal Board State:
+   0 1 2 3 4 5
+0| . . . u u . 
+1| . u u . . . 
+2| u . . u u . 
+3| . u . . . . 
+4| . . . . . B 
+5| . R B B B . 
+[RedLogic] myTurn processing... histCnt=24
+[RedLogic] Detected Move: (1, 0) -> (2, 0)
+--- [Debug] Red Probability Check ---
+   0   1   2   3   4   5
+0| .   .   .   .   .   .  
+1| .   .   .   .   .   .  
+2| .   .   .   .   .   .  
+3| .   .   .   .   .   .  
+4| .   .   .   .   .   .  
+5| .   .   .   .   .   .  
+>> ALL VALUES ARE ZERO
+-------------------------------------
+[Think] Strategy: PURPLE (Unknown Colors)
+[Stats] PurpleSearch: Depth=5/5, Nodes=8413
+[Eval] Score: 4010
+[Action] (5, 1) RED -> Å© (Real: E WEST)
+MOV:E,WEST
+
+OK 
+OK 
+rest:
+MOV?99r99r99r54B05R25B35B45B42u32u21u11u40u30u03u13u
+MOV?99r99r99r54B05R25B35B45B42u32u21u11u40u30u03u13u
+rest:
+waitBoardInfo:MOV?99r99r99r54B05R25B35B45B42u32u21u11u40u30u03u13u
+
+--- Turn 14 Start ---
+[Debug] Internal Board State:
+   0 1 2 3 4 5
+0| . . . u u . 
+1| . u u . . . 
+2| . . . u u . 
+3| u u . . . . 
+4| . . . . . B 
+5| R . B B B . 
+[RedLogic] myTurn processing... histCnt=26
+[RedLogic] Detected Move: (2, 0) -> (3, 0)
+--- [Debug] Red Probability Check ---
+   0   1   2   3   4   5
+0| .   .   .   .   .   .  
+1| .   .   .   .   .   .  
+2| .   .   .   .   .   .  
+3| .   .   .   .   .   .  
+4| .   .   .   .   .   .  
+5| .   .   .   .   .   .  
+>> ALL VALUES ARE ZERO
+-------------------------------------
+[Think] Strategy: PURPLE (Unknown Colors)
+[Stats] PurpleSearch: Depth=5/5, Nodes=16952
+[Eval] Score: 4009
+[Action] (5, 2) BLUE -> Å™ (Real: F NORTH)
+MOV:F,NORTH
+
+OK 
+OK 
+rest:
+MOV?99r99r99r54B05R24B35B45B42u32u21u12u40u30u03u13u
+MOV?99r99r99r54B05R24B35B45B42u32u21u12u40u30u03u13u
+rest:
+waitBoardInfo:MOV?99r99r99r54B05R24B35B45B42u32u21u12u40u30u03u13u
+
+--- Turn 15 Start ---
+[Debug] Internal Board State:
+   0 1 2 3 4 5
+0| . . . u u . 
+1| . . u . . . 
+2| . u . u u . 
+3| u u . . . . 
+4| . . B . . B 
+5| R . . B B . 
+[RedLogic] myTurn processing... histCnt=28
+[RedLogic] Detected Move: (1, 1) -> (2, 1)
+--- [Debug] Red Probability Check ---
+   0   1   2   3   4   5
+0| .   .   .   .   .   .  
+1| .   .   .   .   .   .  
+2| .   .   .   .   .   .  
+3| .   .   .   .   .   .  
+4| .   .   .   .   .   .  
+5| .   .   .   .   .   .  
+>> ALL VALUES ARE ZERO
+-------------------------------------
+[Think] Strategy: PURPLE (Unknown Colors)
+[Stats] PurpleSearch: Depth=5/5, Nodes=25422
+[Eval] Score: 4009
+[Action] (5, 3) BLUE -> Å™ (Real: G NORTH)
+MOV:G,NORTH
+
+OK 
+OK 
+rest:
+MOV?99r99r99r54B05R24B34B45B42u32u21u11u40u30u03u13u
+MOV?99r99r99r54B05R24B34B45B42u32u21u11u40u30u03u13u
+rest:
+waitBoardInfo:MOV?99r99r99r54B05R24B34B45B42u32u21u11u40u30u03u13u
+
+--- Turn 16 Start ---
+[Debug] Internal Board State:
+   0 1 2 3 4 5
+0| . . . u u . 
+1| . u u . . . 
+2| . . . u u . 
+3| u u . . . . 
+4| . . B B . B 
+5| R . . . B . 
+[RedLogic] myTurn processing... histCnt=30
+[RedLogic] Detected Move: (2, 1) -> (1, 1)
+--- [Debug] Red Probability Check ---
+   0   1   2   3   4   5
+0| .   .   .   .   .   .  
+1| .   .   .   .   .   .  
+2| .   .   .   .   .   .  
+3| .   .   .   .   .   .  
+4| .   .   .   .   .   .  
+5| .   .   .   .   .   .  
+>> ALL VALUES ARE ZERO
+-------------------------------------
+[Think] Strategy: PURPLE (Unknown Colors)
+[Stats] PurpleSearch: Depth=5/5, Nodes=30433
+[Eval] Score: 4010
+[Action] (4, 3) BLUE -> Å® (Real: G EAST)
+MOV:G,EAST
+
+OK 
+OK 
+rest:
+MOV?99r99r99r54B05R24B44B45B42u33u21u11u40u30u03u13u
+MOV?99r99r99r54B05R24B44B45B42u33u21u11u40u30u03u13u
+rest:
+waitBoardInfo:MOV?99r99r99r54B05R24B44B45B42u33u21u11u40u30u03u13u
+
+--- Turn 17 Start ---
+[Debug] Internal Board State:
+   0 1 2 3 4 5
+0| . . . u u . 
+1| . u u . . . 
+2| . . . . u . 
+3| u u . u . . 
+4| . . B . B B 
+5| R . . . B . 
+[RedLogic] myTurn processing... histCnt=32
+[RedLogic] Detected Move: (2, 3) -> (3, 3)
+--- [Debug] Red Probability Check ---
+   0   1   2   3   4   5
+0| .   .   .   .   .   .  
+1| .   .   .   .   .   .  
+2| .   .   .   .   .   .  
+3| .   .   .   .   .   .  
+4| .   .   .   .   .   .  
+5| .   .   .   .   .   .  
+>> ALL VALUES ARE ZERO
+-------------------------------------
+[Think] Strategy: PURPLE (Unknown Colors)
+[Stats] PurpleSearch: Depth=5/5, Nodes=53831
+[Eval] Score: 4008
+[Action] (5, 4) BLUE -> Å® (Real: H EAST)
+MOV:H,EAST
+
+OK 
+OK 
+rest:
+MOV?99r99r99r54B05R24B44B55B52u33u21u11u40u30u03u13u
+MOV?99r99r99r54B05R24B44B55B52u33u21u11u40u30u03u13u
+rest:
+waitBoardInfo:MOV?99r99r99r54B05R24B44B55B52u33u21u11u40u30u03u13u
+
+--- Turn 18 Start ---
+[Debug] Internal Board State:
+   0 1 2 3 4 5
+0| . . . u u . 
+1| . u u . . . 
+2| . . . . . u 
+3| u u . u . . 
+4| . . B . B B 
+5| R . . . . B 
+[RedLogic] myTurn processing... histCnt=34
+[RedLogic] Detected Move: (2, 4) -> (2, 5)
+--- [Debug] Red Probability Check ---
+   0   1   2   3   4   5
+0| .   .   .   .   .   .  
+1| .   .   .   .   .   .  
+2| .   .   .   .   .   .  
+3| .   .   .   .   .   .  
+4| .   .   .   .   .   .  
+5| .   .   .   .   .   .  
+>> ALL VALUES ARE ZERO
+-------------------------------------
+[Think] Strategy: PURPLE (Unknown Colors)
+[Stats] PurpleSearch: Depth=5/5, Nodes=35997
+[Eval] Score: 4008
+[Action] (4, 2) BLUE -> Å´ (Real: F SOUTH)
+MOV:F,SOUTH
+
+OK 
+OK 
+rest:
+MOV?99r99r99r54B05R25B44B55B52u33u21u11u40u30u03u14u
+MOV?99r99r99r54B05R25B44B55B52u33u21u11u40u30u03u14u
+rest:
+waitBoardInfo:MOV?99r99r99r54B05R25B44B55B52u33u21u11u40u30u03u14u
+
+--- Turn 19 Start ---
+[Debug] Internal Board State:
+   0 1 2 3 4 5
+0| . . . u u . 
+1| . u u . . . 
+2| . . . . . u 
+3| u . . u . . 
+4| . u . . B B 
+5| R . B . . B 
+[RedLogic] myTurn processing... histCnt=36
+[RedLogic] Detected Move: (3, 1) -> (4, 1)
+--- [Debug] Red Probability Check ---
+   0   1   2   3   4   5
+0| .   .   .   .   .   .  
+1| .   .   .   .   .   .  
+2| .   .   .   .   .   .  
+3| .   .   .   .   .   .  
+4| .   .   .   .   .   .  
+5| .   .   .   .   .   .  
+>> ALL VALUES ARE ZERO
+-------------------------------------
+[Think] Purple result bad (-99999996), fallback.
+[Think] Strategy: PURPLE (Last Resort)
+[Stats] PurpleSearch: Depth=5/5, Nodes=40173
+[Eval] Score: -99999996
+[Stats] Oikake (B)
+[Action] (4, 4) BLUE -> Å™ (Real: G NORTH)
+MOV:G,NORTH
+
+OK 
+OK 
+rest:
+MOV?99r99r99r54B05R25B43B55B52u33u21u11u40u30u04u14u
+MOV?99r99r99r54B05R25B43B55B52u33u21u11u40u30u04u14u
+rest:
+waitBoardInfo:MOV?99r99r99r54B05R25B43B55B52u33u21u11u40u30u04u14u
+
+--- Turn 20 Start ---
+[Debug] Internal Board State:
+   0 1 2 3 4 5
+0| . . . u u . 
+1| . u u . . . 
+2| . . . . . u 
+3| . . . u B . 
+4| u u . . . B 
+5| R . B . . B 
+[RedLogic] myTurn processing... histCnt=38
+[RedLogic] Detected Move: (3, 0) -> (4, 0)
+[RedLogic] Inference: Oikake detected! (+1.0 at 4,0)
+--- [Debug] Red Probability Check ---
+   0   1   2   3   4   5
+0| .   .   .   .   .   .  
+1| .   .   .   .   .   .  
+2| .   .   .   .   .   .  
+3| .   .   .   .   .   .  
+4|  1  .   .   .   .   .  
+5| .   .   .   .   .   .  
+-------------------------------------
+[Think] Purple result bad (-99999998), fallback.
+[Think] Strategy: PURPLE (Last Resort)
+[Stats] PurpleSearch: Depth=5/5, Nodes=21011
+[Eval] Score: -99999998
+[Action] (3, 4) BLUE -> Å™ (Real: G NORTH)
+MOV:G,NORTH
+
+OK 
+OK 
+rest:
+WON:99r99r99r54B99r25B42B55B52u33u21u11u40u30u05u14u
+WON:99r99r99r54B99r25B42B55B52u33u21u11u40u30u05u14u
+rest:
+waitBoardInfo:WON:99r99r99r54B99r25B42B55B52u33u21u11u40u30u05u14u
+
+=== Game Ended ===
+Result: WON:99r99r99r54B99r25B42B55B52u33u21u11u40u30u05u14u
+Time: 0.203 sec
+
+# 2 11 36 72 107 143 178 214 249 284 319 355 391 426 461 496 531 566 601 636 673 #
+
+###
+Account: a20
+Mode: TCP
+Path: C:\Program Files\Java\jre1.8.0_461\bin\java.exe
+Arg: -jar C:\Users\perco\OneDrive\ÉhÉLÉÖÉÅÉìÉg\kochi-techlesson\GST_windows_20250524_5_4_3\windows\sample_code\sample_code\TCP\src\Naotti.jar
+Name: 
+Version: 
+###

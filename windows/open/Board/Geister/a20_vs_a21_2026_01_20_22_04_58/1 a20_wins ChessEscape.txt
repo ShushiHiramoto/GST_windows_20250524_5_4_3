@@ -1,0 +1,770 @@
+INITIAL
+* 10:4pm Jan 20, 2026
+* a20 vs a21
+* 4 4 4 4
+* - b b b r -
+* - r r r b -
+* - - - - - -
+* - - - - - -
+* - B R R R -
+* - R B B B -
+* time 0
+* 1. A,WEST E,WEST
+* 2. A,NORTH E,EAST
+* 3. H,EAST E,WEST
+* 4. A,NORTH F,WEST
+* 5. H,NORTH A,NORTH
+* 6. G,EAST D,NORTH
+* 7. H,NORTH C,EAST
+* 8. H,NORTH B,WEST
+* 9. E,NORTH B,EAST
+* 10. F,WEST A,NORTH
+* 11. G,WEST G,WEST
+* 12. F,EAST A,WEST
+* 13. C,NORTH F,NORTH
+* 14. D,WEST C,EAST
+* 15. G,EAST H,NORTH
+* 16. A,EAST C,NORTH
+* 17. F,WEST F,NORTH
+* 18. F,WEST C,NORTH
+* 19. G,NORTH B,NORTH
+* 20. A,NORTH B,EAST
+* 21. A,NORTH F,SOUTH
+* 22. A,WEST G,NORTH
+* 23. A,NORTH
+* ChessEscape a20 wins 1.000000,0.000000
+* Comment 0 0
+0. 1768914298198
+1. 1768914298198
+2. 1768914298211
+3. 1768914298219
+4. 1768914298225
+5. 1768914298234
+6. 1768914298241
+7. 1768914298249
+8. 1768914298258
+9. 1768914298279
+10. 1768914298287
+11. 1768914298294
+12. 1768914298301
+13. 1768914298307
+14. 1768914298315
+15. 1768914298321
+16. 1768914298327
+17. 1768914298336
+18. 1768914298342
+19. 1768914298351
+20. 1768914298358
+21. 1768914298364
+22. 1768914298371
+23. 1768914298378
+24. 1768914298385
+25. 1768914298391
+26. 1768914298399
+27. 1768914298406
+28. 1768914298416
+29. 1768914298421
+30. 1768914298429
+31. 1768914298437
+32. 1768914298443
+33. 1768914298450
+34. 1768914298458
+35. 1768914298466
+36. 1768914298474
+37. 1768914298480
+38. 1768914298488
+39. 1768914298495
+40. 1768914298503
+41. 1768914298510
+42. 1768914298518
+43. 1768914298524
+44. 1768914298532
+45. 1768914298538
+0. 0
+1. 0
+2. 0
+3. 0
+4. 0
+5. 0
+6. 0
+7. 0
+8. 0
+9. 0
+10. 0
+11. 0
+12. 0
+13. 0
+14. 0
+15. 0
+16. 0
+17. 0
+18. 0
+19. 0
+20. 0
+21. 0
+22. 0
+23. 0
+24. 0
+25. 0
+26. 0
+27. 0
+28. 0
+29. 0
+30. 1
+31. 0
+32. 0
+33. 0
+34. 0
+35. 0
+36. 0
+37. 0
+38. 2
+39. 0
+40. 0
+41. 0
+42. 0
+43. 0
+44. 0
+
+# 1 8 35 62 89 116 143 170 197 224 251 278 305 332 359 386 413 440 467 494 521 548 575 601 #
+SET?
+SET?
+rest:
+SET:BCDE
+
+OK 
+OK 
+rest:
+MOV?14B24R34R44R15R25B35B45B41u31u21u11u40u30u20u10u
+MOV?14B24R34R44R15R25B35B45B41u31u21u11u40u30u20u10u
+rest:
+waitBoardInfo:MOV?14B24R34R44R15R25B35B45B41u31u21u11u40u30u20u10u
+ opposite
+  0 1 2 3 4 5
+0   h g f e   
+1   d c b a   
+2             
+3             
+4   A B C D   
+5   E F G H   
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:U b:U c:U d:U e:U f:U g:U h:U
+taken own items:
+taken opposite player's items:
+escaped own player's items:
+escaped opposite player's items:
+[Log] Loop prevention: random choice from 3
+AIの手選択(bitboard): (1,4) to 3
+本来のアイテムA is at (1,4)
+MOV:A,WEST
+
+OK 
+OK 
+rest:
+MOV?04B24R34R44R15R25B35B45B41u31u21u11u50u30u20u10u
+MOV?04B24R34R44R15R25B35B45B41u31u21u11u50u30u20u10u
+rest:
+waitBoardInfo:MOV?04B24R34R44R15R25B35B45B41u31u21u11u50u30u20u10u
+ opposite
+  0 1 2 3 4 5
+0   h g f   e 
+1   d c b a   
+2             
+3             
+4 A   B C D   
+5   E F G H   
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:U b:U c:U d:U e:U f:U g:U h:U
+taken own items:
+taken opposite player's items:
+escaped own player's items:
+escaped opposite player's items:
+[Log] Loop prevention: random choice from 2
+AIの手選択(bitboard): (0,4) to 0
+本来のアイテムA is at (0,4)
+MOV:A,NORTH
+
+OK 
+OK 
+rest:
+MOV?03B24R34R44R15R25B35B45B41u31u21u11u40u30u20u10u
+MOV?03B24R34R44R15R25B35B45B41u31u21u11u40u30u20u10u
+rest:
+waitBoardInfo:MOV?03B24R34R44R15R25B35B45B41u31u21u11u40u30u20u10u
+ opposite
+  0 1 2 3 4 5
+0   h g f e   
+1   d c b a   
+2             
+3 A           
+4     B C D   
+5   E F G H   
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:U b:U c:U d:U e:U f:U g:U h:U
+taken own items:
+taken opposite player's items:
+escaped own player's items:
+escaped opposite player's items:
+[Log] Loop prevention: random choice from 2
+AIの手選択(bitboard): (4,5) to 1
+本来のアイテムH is at (4,5)
+MOV:H,EAST
+
+OK 
+OK 
+rest:
+MOV?03B24R34R44R15R25B35B55B41u31u21u11u50u30u20u10u
+MOV?03B24R34R44R15R25B35B55B41u31u21u11u50u30u20u10u
+rest:
+waitBoardInfo:MOV?03B24R34R44R15R25B35B55B41u31u21u11u50u30u20u10u
+ opposite
+  0 1 2 3 4 5
+0   h g f   e 
+1   d c b a   
+2             
+3 A           
+4     B C D   
+5   E F G   H 
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:U b:U c:U d:U e:U f:U g:U h:U
+taken own items:
+taken opposite player's items:
+escaped own player's items:
+escaped opposite player's items:
+[Log] Loop prevention: random choice from 3
+AIの手選択(bitboard): (0,3) to 0
+本来のアイテムA is at (0,3)
+MOV:A,NORTH
+
+OK 
+OK 
+rest:
+MOV?02B24R34R44R15R25B35B55B41u31u21u11u50u40u20u10u
+MOV?02B24R34R44R15R25B35B55B41u31u21u11u50u40u20u10u
+rest:
+waitBoardInfo:MOV?02B24R34R44R15R25B35B55B41u31u21u11u50u40u20u10u
+ opposite
+  0 1 2 3 4 5
+0   h g   f e 
+1   d c b a   
+2 A           
+3             
+4     B C D   
+5   E F G   H 
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:U b:U c:U d:U e:U f:U g:U h:U
+taken own items:
+taken opposite player's items:
+escaped own player's items:
+escaped opposite player's items:
+[Log] Loop prevention: random choice from 2
+AIの手選択(bitboard): (5,5) to 0
+本来のアイテムH is at (5,5)
+MOV:H,NORTH
+
+OK 
+OK 
+rest:
+MOV?02B24R34R44R15R25B35B54B42u31u21u11u50u40u20u10u
+MOV?02B24R34R44R15R25B35B54B42u31u21u11u50u40u20u10u
+rest:
+waitBoardInfo:MOV?02B24R34R44R15R25B35B54B42u31u21u11u50u40u20u10u
+ opposite
+  0 1 2 3 4 5
+0   h g   f e 
+1   d c b     
+2 A       a   
+3             
+4     B C D H 
+5   E F G     
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:U b:U c:U d:U e:U f:U g:U h:U
+taken own items:
+taken opposite player's items:
+escaped own player's items:
+escaped opposite player's items:
+[Log] Loop prevention: random choice from 2
+AIの手選択(bitboard): (3,5) to 1
+本来のアイテムG is at (3,5)
+MOV:G,EAST
+
+OK 
+OK 
+rest:
+MOV?02B24R34R44R15R25B45B54B42u31u21u12u50u40u20u10u
+MOV?02B24R34R44R15R25B45B54B42u31u21u12u50u40u20u10u
+rest:
+waitBoardInfo:MOV?02B24R34R44R15R25B45B54B42u31u21u12u50u40u20u10u
+ opposite
+  0 1 2 3 4 5
+0   h g   f e 
+1     c b     
+2 A d     a   
+3             
+4     B C D H 
+5   E F   G   
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:U b:U c:U d:U e:U f:U g:U h:U
+taken own items:
+taken opposite player's items:
+escaped own player's items:
+escaped opposite player's items:
+[Log] Loop prevention: random choice from 4
+AIの手選択(bitboard): (5,4) to 0
+本来のアイテムH is at (5,4)
+MOV:H,NORTH
+
+OK 
+OK 
+rest:
+MOV?02B24R34R44R15R25B45B53B42u31u11u12u50u40u20u10u
+MOV?02B24R34R44R15R25B45B53B42u31u11u12u50u40u20u10u
+rest:
+waitBoardInfo:MOV?02B24R34R44R15R25B45B53B42u31u11u12u50u40u20u10u
+ opposite
+  0 1 2 3 4 5
+0   h g   f e 
+1   c   b     
+2 A d     a   
+3           H 
+4     B C D   
+5   E F   G   
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:U b:U c:U d:U e:U f:U g:U h:U
+taken own items:
+taken opposite player's items:
+escaped own player's items:
+escaped opposite player's items:
+[Log] Loop prevention: random choice from 14
+AIの手選択(bitboard): (5,3) to 0
+本来のアイテムH is at (5,3)
+MOV:H,NORTH
+
+OK 
+OK 
+rest:
+MOV?02B24R34R44R15R25B45B52B42u41u11u12u50u40u20u10u
+MOV?02B24R34R44R15R25B45B52B42u41u11u12u50u40u20u10u
+rest:
+waitBoardInfo:MOV?02B24R34R44R15R25B45B52B42u41u11u12u50u40u20u10u
+ opposite
+  0 1 2 3 4 5
+0   h g   f e 
+1   c     b   
+2 A d     a H 
+3             
+4     B C D   
+5   E F   G   
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:U b:U c:U d:U e:U f:U g:U h:U
+taken own items:
+taken opposite player's items:
+escaped own player's items:
+escaped opposite player's items:
+[Log] Loop prevention: random choice from 14
+AIの手選択(bitboard): (1,5) to 0
+本来のアイテムE is at (1,5)
+MOV:E,NORTH
+
+OK 
+OK 
+rest:
+MOV?02B24R34R44R14R25B45B52B42u31u11u12u50u40u20u10u
+MOV?02B24R34R44R14R25B45B52B42u31u11u12u50u40u20u10u
+rest:
+waitBoardInfo:MOV?02B24R34R44R14R25B45B52B42u31u11u12u50u40u20u10u
+ opposite
+  0 1 2 3 4 5
+0   h g   f e 
+1   c   b     
+2 A d     a H 
+3             
+4   E B C D   
+5     F   G   
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:U b:U c:U d:U e:U f:U g:U h:U
+taken own items:
+taken opposite player's items:
+escaped own player's items:
+escaped opposite player's items:
+[Log] Loop prevention: random choice from 13
+AIの手選択(bitboard): (2,5) to 3
+本来のアイテムF is at (2,5)
+MOV:F,WEST
+
+OK 
+OK 
+rest:
+MOV?02B24R34R44R14R15B45B52B43u31u11u12u50u40u20u10u
+MOV?02B24R34R44R14R15B45B52B43u31u11u12u50u40u20u10u
+rest:
+waitBoardInfo:MOV?02B24R34R44R14R15B45B52B43u31u11u12u50u40u20u10u
+ opposite
+  0 1 2 3 4 5
+0   h g   f e 
+1   c   b     
+2 A d       H 
+3         a   
+4   E B C D   
+5   F     G   
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:U b:U c:U d:U e:U f:U g:U h:U
+taken own items:
+taken opposite player's items:
+escaped own player's items:
+escaped opposite player's items:
+[Log] Loop prevention: random choice from 4
+AIの手選択(bitboard): (4,5) to 3
+本来のアイテムG is at (4,5)
+MOV:G,WEST
+
+OK 
+OK 
+rest:
+MOV?02B24R34R44R14R15B35B52B43u31u11u12u50u40u30u10u
+MOV?02B24R34R44R14R15B35B52B43u31u11u12u50u40u30u10u
+rest:
+waitBoardInfo:MOV?02B24R34R44R14R15B35B52B43u31u11u12u50u40u30u10u
+ opposite
+  0 1 2 3 4 5
+0   h   g f e 
+1   c   b     
+2 A d       H 
+3         a   
+4   E B C D   
+5   F   G     
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:U b:U c:U d:U e:U f:U g:U h:U
+taken own items:
+taken opposite player's items:
+escaped own player's items:
+escaped opposite player's items:
+[Log] Loop prevention: random choice from 4
+AIの手選択(bitboard): (1,5) to 1
+本来のアイテムF is at (1,5)
+MOV:F,EAST
+
+OK 
+OK 
+rest:
+MOV?02B24R34R44R14R25B35B52B53u31u11u12u50u40u30u10u
+MOV?02B24R34R44R14R25B35B52B53u31u11u12u50u40u30u10u
+rest:
+waitBoardInfo:MOV?02B24R34R44R14R25B35B52B53u31u11u12u50u40u30u10u
+ opposite
+  0 1 2 3 4 5
+0   h   g f e 
+1   c   b     
+2 A d       H 
+3           a 
+4   E B C D   
+5     F G     
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:U b:U c:U d:U e:U f:U g:U h:U
+taken own items:
+taken opposite player's items:
+escaped own player's items:
+escaped opposite player's items:
+[Log] Loop prevention: random choice from 13
+AIの手選択(bitboard): (3,4) to 0
+本来のアイテムC is at (3,4)
+MOV:C,NORTH
+
+OK 
+OK 
+rest:
+MOV?02B24R33R44R14R25B35B52B53u31u11u12u50u41u30u10u
+MOV?02B24R33R44R14R25B35B52B53u31u11u12u50u41u30u10u
+rest:
+waitBoardInfo:MOV?02B24R33R44R14R25B35B52B53u31u11u12u50u41u30u10u
+ opposite
+  0 1 2 3 4 5
+0   h   g   e 
+1   c   b f   
+2 A d       H 
+3       C   a 
+4   E B   D   
+5     F G     
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:U b:U c:U d:U e:U f:U g:U h:U
+taken own items:
+taken opposite player's items:
+escaped own player's items:
+escaped opposite player's items:
+[Log] Loop prevention: random choice from 19
+AIの手選択(bitboard): (4,4) to 3
+本来のアイテムD is at (4,4)
+MOV:D,WEST
+
+OK 
+OK 
+rest:
+MOV?02B24R33R34R14R25B35B52B53u31u01u12u50u41u30u10u
+MOV?02B24R33R34R14R25B35B52B53u31u01u12u50u41u30u10u
+rest:
+waitBoardInfo:MOV?02B24R33R34R14R25B35B52B53u31u01u12u50u41u30u10u
+ opposite
+  0 1 2 3 4 5
+0   h   g   e 
+1 c     b f   
+2 A d       H 
+3       C   a 
+4   E B D     
+5     F G     
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:U b:U c:U d:U e:U f:U g:U h:U
+taken own items:
+taken opposite player's items:
+escaped own player's items:
+escaped opposite player's items:
+[Log] Loop prevention: random choice from 3
+AIの手選択(bitboard): (3,5) to 1
+本来のアイテムG is at (3,5)
+MOV:G,EAST
+
+OK 
+OK 
+rest:
+MOV?02B24R33R34R14R25B45B52B53u31u01u12u50u41u30u11u
+MOV?02B24R33R34R14R25B45B52B53u31u01u12u50u41u30u11u
+rest:
+waitBoardInfo:MOV?02B24R33R34R14R25B45B52B53u31u01u12u50u41u30u11u
+ opposite
+  0 1 2 3 4 5
+0       g   e 
+1 c h   b f   
+2 A d       H 
+3       C   a 
+4   E B D     
+5     F   G   
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:U b:U c:U d:U e:U f:U g:U h:U
+taken own items:
+taken opposite player's items:
+escaped own player's items:
+escaped opposite player's items:
+[Log] Loop prevention: random choice from 2
+AIの手選択(bitboard): (0,2) to 1
+本来のアイテムA is at (0,2)
+MOV:A,EAST
+
+OKR
+OKR
+rest:
+MOV?12B24R33R34R14R25B45B52B53u31u02u99r50u41u30u11u
+MOV?12B24R33R34R14R25B45B52B53u31u02u99r50u41u30u11u
+rest:
+waitBoardInfo:MOV?12B24R33R34R14R25B45B52B53u31u02u99r50u41u30u11u
+ opposite
+  0 1 2 3 4 5
+0       g   e 
+1   h   b f   
+2 c A       H 
+3       C   a 
+4   E B D     
+5     F   G   
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:U b:U c:U d:R e:U f:U g:U h:U
+taken own items:
+taken opposite player's items: d:R
+escaped own player's items:
+escaped opposite player's items:
+[Log] Loop prevention: random choice from 4
+AIの手選択(bitboard): (2,5) to 3
+本来のアイテムF is at (2,5)
+MOV:F,WEST
+
+OK 
+OK 
+rest:
+MOV?12B24R33R34R14R15B45B52B53u31u02u99r50u42u30u11u
+MOV?12B24R33R34R14R15B45B52B53u31u02u99r50u42u30u11u
+rest:
+waitBoardInfo:MOV?12B24R33R34R14R15B45B52B53u31u02u99r50u42u30u11u
+ opposite
+  0 1 2 3 4 5
+0       g   e 
+1   h   b     
+2 c A     f H 
+3       C   a 
+4   E B D     
+5   F     G   
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:U b:U c:U d:R e:U f:U g:U h:U
+taken own items:
+taken opposite player's items: d:R
+escaped own player's items:
+escaped opposite player's items:
+[Log] Loop prevention: random choice from 5
+AIの手選択(bitboard): (1,5) to 3
+本来のアイテムF is at (1,5)
+MOV:F,WEST
+
+OK 
+OK 
+rest:
+MOV?12B24R33R34R14R05B45B52B53u31u03u99r50u42u30u11u
+MOV?12B24R33R34R14R05B45B52B53u31u03u99r50u42u30u11u
+rest:
+waitBoardInfo:MOV?12B24R33R34R14R05B45B52B53u31u03u99r50u42u30u11u
+ opposite
+  0 1 2 3 4 5
+0       g   e 
+1   h   b     
+2   A     f H 
+3 c     C   a 
+4   E B D     
+5 F       G   
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:U b:U c:U d:R e:U f:U g:U h:U
+taken own items:
+taken opposite player's items: d:R
+escaped own player's items:
+escaped opposite player's items:
+[Log] Loop prevention: random choice from 4
+AIの手選択(bitboard): (4,5) to 0
+本来のアイテムG is at (4,5)
+MOV:G,NORTH
+
+OK 
+OK 
+rest:
+MOV?12B24R33R34R14R05B44B52B53u32u03u99r50u42u30u11u
+MOV?12B24R33R34R14R05B44B52B53u32u03u99r50u42u30u11u
+rest:
+waitBoardInfo:MOV?12B24R33R34R14R05B44B52B53u32u03u99r50u42u30u11u
+ opposite
+  0 1 2 3 4 5
+0       g   e 
+1   h         
+2   A   b f H 
+3 c     C   a 
+4   E B D G   
+5 F           
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:U b:U c:U d:R e:U f:U g:U h:U
+taken own items:
+taken opposite player's items: d:R
+escaped own player's items:
+escaped opposite player's items:
+[Log] Loop prevention: random choice from 3
+AIの手選択(bitboard): (1,2) to 0
+本来のアイテムA is at (1,2)
+MOV:A,NORTH
+
+OKB
+OKB
+rest:
+MOV?11B24R33R34R14R05B44B52B53u22u03u99r50u42u30u99b
+MOV?11B24R33R34R14R05B44B52B53u22u03u99r50u42u30u99b
+rest:
+waitBoardInfo:MOV?11B24R33R34R14R05B44B52B53u22u03u99r50u42u30u99b
+ opposite
+  0 1 2 3 4 5
+0       g   e 
+1   A         
+2     b   f H 
+3 c     C   a 
+4   E B D G   
+5 F           
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:U b:U c:U d:R e:U f:U g:U h:B
+taken own items:
+taken opposite player's items: d:R h:B
+escaped own player's items:
+escaped opposite player's items:
+[Log] Loop prevention: random choice from 2
+AIの手選択(bitboard): (1,1) to 0
+本来のアイテムA is at (1,1)
+MOV:A,NORTH
+
+OK 
+OK 
+rest:
+MOV?10B24R33R34R14R05B44B52B53u22u03u99r50u41u30u99b
+MOV?10B24R33R34R14R05B44B52B53u22u03u99r50u41u30u99b
+rest:
+waitBoardInfo:MOV?10B24R33R34R14R05B44B52B53u22u03u99r50u41u30u99b
+ opposite
+  0 1 2 3 4 5
+0   A   g   e 
+1         f   
+2     b     H 
+3 c     C   a 
+4   E B D G   
+5 F           
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:U b:U c:U d:R e:U f:U g:U h:B
+taken own items:
+taken opposite player's items: d:R h:B
+escaped own player's items:
+escaped opposite player's items:
+AIの手選択(bitboard): (1,0) to 3
+本来のアイテムA is at (1,0)
+MOV:A,WEST
+
+OK 
+OK 
+rest:
+MOV?00B24R33R34R14R05B44B52B53u22u03u99r50u41u31u99b
+MOV?00B24R33R34R14R05B44B52B53u22u03u99r50u41u31u99b
+rest:
+waitBoardInfo:MOV?00B24R33R34R14R05B44B52B53u22u03u99r50u41u31u99b
+ opposite
+  0 1 2 3 4 5
+0 A         e 
+1       g f   
+2     b     H 
+3 c     C   a 
+4   E B D G   
+5 F           
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:U b:U c:U d:R e:U f:U g:U h:B
+taken own items:
+taken opposite player's items: d:R h:B
+escaped own player's items:
+escaped opposite player's items:
+探索に失敗しました. ランダムフォールバック.
+MOV:A,NORTH
+
+OK 
+OK 
+rest:
+WON:00B24R33R34R14R05B44B52B53u22u03u99r50u41u31u99b
+WON:00B24R33R34R14R05B44B52B53u22u03u99r50u41u31u99b
+rest:
+waitBoardInfo:WON:00B24R33R34R14R05B44B52B53u22u03u99r50u41u31u99b
+
+# 1 8 35 62 89 116 143 170 197 224 251 278 305 332 359 386 413 440 467 494 521 548 575 601 #
+
+###
+Account: a20
+Mode: TCP
+Path: C:\Program Files\Java\jre1.8.0_461\bin\java.exe
+Arg: -jar C:\Users\perco\OneDrive\ドキュメント\kochi-techlesson\GST_windows_20250524_5_4_3\windows\sample_code\sample_code\TCP\src\Naotti2.jar
+Name: 
+Version: 
+###

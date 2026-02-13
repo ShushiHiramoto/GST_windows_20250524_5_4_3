@@ -1,0 +1,856 @@
+This is TEMPORARILY file. You can use it for DEBUG.
+* 1:31pm Dec 23, 2025
+* a21 vs a20
+* 4 4 4 4
+* - X X X X -
+* - X X X X -
+* - - - - - -
+* - - - - - -
+* - B R R R -
+* - R B B B -
+* time 0
+* 1. H,EAST h,WEST
+* 2. C,NORTH c,SOUTH
+* 3. E,WEST e,EAST
+* 4. H,WEST g,WEST
+* 5. G,NORTH c,NORTH
+* 6. B,NORTH b,SOUTH
+* 7. D,NORTH h,SOUTH
+* 8. D,SOUTH h,SOUTH
+* 9. F,NORTH h,SOUTH
+* 10. F,SOUTH b,WEST
+* 11. D,EAST b,EAST
+* 12. H,NORTH b,WEST
+* 13. D,SOUTH g,WEST
+* 14. A,EAST c,EAST
+* 15. D,NORTH b,EAST
+* 16. D,SOUTH b,WEST
+* 17. D,WEST b,EAST
+* 18. D,EAST b,WEST
+* 19. D,NORTH b,EAST
+* 20. D,SOUTH 
+* Comment 0 0
+0. 1766464289971
+1. 1766464289971
+2. 1766464289996
+3. 1766464290006
+4. 1766464290016
+5. 1766464290029
+6. 1766464290039
+7. 1766464290048
+8. 1766464290058
+9. 1766464290070
+10. 1766464290078
+11. 1766464290089
+12. 1766464290099
+13. 1766464290113
+14. 1766464290124
+15. 1766464290135
+16. 1766464290146
+17. 1766464290158
+18. 1766464290170
+19. 1766464290184
+20. 1766464290197
+21. 1766464290211
+22. 1766464290223
+23. 1766464290239
+24. 1766464290255
+25. 1766464290272
+26. 1766464290285
+27. 1766464290303
+28. 1766464290315
+29. 1766464290328
+30. 1766464290340
+31. 1766464290352
+32. 1766464290364
+33. 1766464290376
+34. 1766464290388
+35. 1766464290400
+36. 1766464290412
+37. 1766464290425
+38. 1766464290435
+39. 1766464290446
+
+# 1 9 48 87 126 165 204 243 282 321 360 399 438 477 516 555 594 633 672 711 750 #
+SET?
+SET?
+rest:
+SET:BCDE
+
+OK 
+OK 
+rest:
+true
+MOV?14B24R34R44R15R25B35B45B41u31u21u11u40u30u20u10u
+MOV?14B24R34R44R15R25B35B45B41u31u21u11u40u30u20u10u
+rest:
+waitBoardInfo:MOV?14B24R34R44R15R25B35B45B41u31u21u11u40u30u20u10u
+ opposite
+  0 1 2 3 4 5
+0   h g f e   
+1   d c b a   
+2             
+3             
+4   A B C D   
+5   E F G H   
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:U b:U c:U d:U e:U f:U g:U h:U
+taken own items:
+taken opposite player's items:
+escaped own player's items:
+escaped opposite player's items:
+MOV:H,EAST
+
+OK 
+OK 
+rest:
+ opposite
+  0 1 2 3 4 5
+0   h g f e   
+1   d c b a   
+2             
+3             
+4   A B C D   
+5   E F G H   
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:U b:U c:U d:U e:U f:U g:U h:U
+taken own items:
+taken opposite player's items:
+escaped own player's items:
+escaped opposite player's items:
+MOV?14B24R34R44R15R25B35B55B41u31u21u11u40u30u20u00u
+MOV?14B24R34R44R15R25B35B55B41u31u21u11u40u30u20u00u
+rest:
+waitBoardInfo:MOV?14B24R34R44R15R25B35B55B41u31u21u11u40u30u20u00u
+ opposite
+  0 1 2 3 4 5
+0 h   g f e   
+1   d c b a   
+2             
+3             
+4   A B C D   
+5   E F G   H 
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:U b:U c:U d:U e:U f:U g:U h:U
+taken own items:
+taken opposite player's items:
+escaped own player's items:
+escaped opposite player's items:
+MOV:C,NORTH
+
+OK 
+OK 
+rest:
+ opposite
+  0 1 2 3 4 5
+0 h   g f e   
+1   d c b a   
+2             
+3             
+4   A B C D   
+5   E F G   H 
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:U b:U c:U d:U e:U f:U g:U h:U
+taken own items:
+taken opposite player's items:
+escaped own player's items:
+escaped opposite player's items:
+MOV?14B24R33R44R15R25B35B55B41u31u22u11u40u30u20u00u
+MOV?14B24R33R44R15R25B35B55B41u31u22u11u40u30u20u00u
+rest:
+waitBoardInfo:MOV?14B24R33R44R15R25B35B55B41u31u22u11u40u30u20u00u
+ opposite
+  0 1 2 3 4 5
+0 h   g f e   
+1   d   b a   
+2     c       
+3       C     
+4   A B   D   
+5   E F G   H 
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:U b:U c:U d:U e:U f:U g:U h:U
+taken own items:
+taken opposite player's items:
+escaped own player's items:
+escaped opposite player's items:
+MOV:E,WEST
+
+OK 
+OK 
+rest:
+ opposite
+  0 1 2 3 4 5
+0 h   g f e   
+1   d   b a   
+2     c       
+3       C     
+4   A B   D   
+5   E F G   H 
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:U b:U c:U d:U e:U f:U g:U h:U
+taken own items:
+taken opposite player's items:
+escaped own player's items:
+escaped opposite player's items:
+MOV?14B24R33R44R05R25B35B55B41u31u22u11u50u30u20u00u
+MOV?14B24R33R44R05R25B35B55B41u31u22u11u50u30u20u00u
+rest:
+waitBoardInfo:MOV?14B24R33R44R05R25B35B55B41u31u22u11u50u30u20u00u
+ opposite
+  0 1 2 3 4 5
+0 h   g f   e 
+1   d   b a   
+2     c       
+3       C     
+4   A B   D   
+5 E   F G   H 
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:U b:U c:U d:U e:U f:U g:U h:U
+taken own items:
+taken opposite player's items:
+escaped own player's items:
+escaped opposite player's items:
+MOV:H,WEST
+
+OK 
+OK 
+rest:
+ opposite
+  0 1 2 3 4 5
+0 h   g f   e 
+1   d   b a   
+2     c       
+3       C     
+4   A B   D   
+5 E   F G   H 
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:U b:U c:U d:U e:U f:U g:U h:U
+taken own items:
+taken opposite player's items:
+escaped own player's items:
+escaped opposite player's items:
+MOV?14B24R33R44R05R25B35B45B41u31u22u11u50u30u10u00u
+MOV?14B24R33R44R05R25B35B45B41u31u22u11u50u30u10u00u
+rest:
+waitBoardInfo:MOV?14B24R33R44R05R25B35B45B41u31u22u11u50u30u10u00u
+ opposite
+  0 1 2 3 4 5
+0 h g   f   e 
+1   d   b a   
+2     c       
+3       C     
+4   A B   D   
+5 E   F G H   
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:U b:U c:U d:U e:U f:U g:U h:U
+taken own items:
+taken opposite player's items:
+escaped own player's items:
+escaped opposite player's items:
+MOV:G,NORTH
+
+OK 
+OK 
+rest:
+ opposite
+  0 1 2 3 4 5
+0 h g   f   e 
+1   d   b a   
+2     c       
+3       C     
+4   A B   D   
+5 E   F G H   
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:U b:U c:U d:U e:U f:U g:U h:U
+taken own items:
+taken opposite player's items:
+escaped own player's items:
+escaped opposite player's items:
+MOV?14B24R33R44R05R25B34B45B41u31u21u11u50u30u10u00u
+MOV?14B24R33R44R05R25B34B45B41u31u21u11u50u30u10u00u
+rest:
+waitBoardInfo:MOV?14B24R33R44R05R25B34B45B41u31u21u11u50u30u10u00u
+ opposite
+  0 1 2 3 4 5
+0 h g   f   e 
+1   d c b a   
+2             
+3       C     
+4   A B G D   
+5 E   F   H   
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:U b:U c:U d:U e:U f:U g:U h:U
+taken own items:
+taken opposite player's items:
+escaped own player's items:
+escaped opposite player's items:
+MOV:B,NORTH
+
+OK 
+OK 
+rest:
+ opposite
+  0 1 2 3 4 5
+0 h g   f   e 
+1   d c b a   
+2             
+3       C     
+4   A B G D   
+5 E   F   H   
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:U b:U c:U d:U e:U f:U g:U h:U
+taken own items:
+taken opposite player's items:
+escaped own player's items:
+escaped opposite player's items:
+MOV?14B23R33R44R05R25B34B45B41u32u21u11u50u30u10u00u
+MOV?14B23R33R44R05R25B34B45B41u32u21u11u50u30u10u00u
+rest:
+waitBoardInfo:MOV?14B23R33R44R05R25B34B45B41u32u21u11u50u30u10u00u
+ opposite
+  0 1 2 3 4 5
+0 h g   f   e 
+1   d c   a   
+2       b     
+3     B C     
+4   A   G D   
+5 E   F   H   
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:U b:U c:U d:U e:U f:U g:U h:U
+taken own items:
+taken opposite player's items:
+escaped own player's items:
+escaped opposite player's items:
+MOV:D,NORTH
+
+OK 
+OK 
+rest:
+ opposite
+  0 1 2 3 4 5
+0 h g   f   e 
+1   d c   a   
+2       b     
+3     B C     
+4   A   G D   
+5 E   F   H   
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:U b:U c:U d:U e:U f:U g:U h:U
+taken own items:
+taken opposite player's items:
+escaped own player's items:
+escaped opposite player's items:
+MOV?14B23R33R43R05R25B34B45B41u32u21u11u50u30u10u01u
+MOV?14B23R33R43R05R25B34B45B41u32u21u11u50u30u10u01u
+rest:
+waitBoardInfo:MOV?14B23R33R43R05R25B34B45B41u32u21u11u50u30u10u01u
+ opposite
+  0 1 2 3 4 5
+0   g   f   e 
+1 h d c   a   
+2       b     
+3     B C D   
+4   A   G     
+5 E   F   H   
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:U b:U c:U d:U e:U f:U g:U h:U
+taken own items:
+taken opposite player's items:
+escaped own player's items:
+escaped opposite player's items:
+MOV:D,SOUTH
+
+OK 
+OK 
+rest:
+ opposite
+  0 1 2 3 4 5
+0   g   f   e 
+1 h d c   a   
+2       b     
+3     B C D   
+4   A   G     
+5 E   F   H   
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:U b:U c:U d:U e:U f:U g:U h:U
+taken own items:
+taken opposite player's items:
+escaped own player's items:
+escaped opposite player's items:
+MOV?14B23R33R44R05R25B34B45B41u32u21u11u50u30u10u02u
+MOV?14B23R33R44R05R25B34B45B41u32u21u11u50u30u10u02u
+rest:
+waitBoardInfo:MOV?14B23R33R44R05R25B34B45B41u32u21u11u50u30u10u02u
+ opposite
+  0 1 2 3 4 5
+0   g   f   e 
+1   d c   a   
+2 h     b     
+3     B C     
+4   A   G D   
+5 E   F   H   
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:U b:U c:U d:U e:U f:U g:U h:U
+taken own items:
+taken opposite player's items:
+escaped own player's items:
+escaped opposite player's items:
+MOV:F,NORTH
+
+OK 
+OK 
+rest:
+ opposite
+  0 1 2 3 4 5
+0   g   f   e 
+1   d c   a   
+2 h     b     
+3     B C     
+4   A   G D   
+5 E   F   H   
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:U b:U c:U d:U e:U f:U g:U h:U
+taken own items:
+taken opposite player's items:
+escaped own player's items:
+escaped opposite player's items:
+MOV?14B23R33R44R05R24B34B45B41u32u21u11u50u30u10u03u
+MOV?14B23R33R44R05R24B34B45B41u32u21u11u50u30u10u03u
+rest:
+waitBoardInfo:MOV?14B23R33R44R05R24B34B45B41u32u21u11u50u30u10u03u
+ opposite
+  0 1 2 3 4 5
+0   g   f   e 
+1   d c   a   
+2       b     
+3 h   B C     
+4   A F G D   
+5 E       H   
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:U b:U c:U d:U e:U f:U g:U h:U
+taken own items:
+taken opposite player's items:
+escaped own player's items:
+escaped opposite player's items:
+MOV:F,SOUTH
+
+OK 
+OK 
+rest:
+ opposite
+  0 1 2 3 4 5
+0   g   f   e 
+1   d c   a   
+2       b     
+3 h   B C     
+4   A F G D   
+5 E       H   
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:U b:U c:U d:U e:U f:U g:U h:U
+taken own items:
+taken opposite player's items:
+escaped own player's items:
+escaped opposite player's items:
+MOV?14B23R33R44R05R25B34B45B41u22u21u11u50u30u10u03u
+MOV?14B23R33R44R05R25B34B45B41u22u21u11u50u30u10u03u
+rest:
+waitBoardInfo:MOV?14B23R33R44R05R25B34B45B41u22u21u11u50u30u10u03u
+ opposite
+  0 1 2 3 4 5
+0   g   f   e 
+1   d c   a   
+2     b       
+3 h   B C     
+4   A   G D   
+5 E   F   H   
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:U b:U c:U d:U e:U f:U g:U h:U
+taken own items:
+taken opposite player's items:
+escaped own player's items:
+escaped opposite player's items:
+MOV:D,EAST
+
+OK 
+OK 
+rest:
+ opposite
+  0 1 2 3 4 5
+0   g   f   e 
+1   d c   a   
+2     b       
+3 h   B C     
+4   A   G D   
+5 E   F   H   
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:U b:U c:U d:U e:U f:U g:U h:U
+taken own items:
+taken opposite player's items:
+escaped own player's items:
+escaped opposite player's items:
+MOV?14B23R33R54R05R25B34B45B41u32u21u11u50u30u10u03u
+MOV?14B23R33R54R05R25B34B45B41u32u21u11u50u30u10u03u
+rest:
+waitBoardInfo:MOV?14B23R33R54R05R25B34B45B41u32u21u11u50u30u10u03u
+ opposite
+  0 1 2 3 4 5
+0   g   f   e 
+1   d c   a   
+2       b     
+3 h   B C     
+4   A   G   D 
+5 E   F   H   
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:U b:U c:U d:U e:U f:U g:U h:U
+taken own items:
+taken opposite player's items:
+escaped own player's items:
+escaped opposite player's items:
+MOV:H,NORTH
+
+OK 
+OK 
+rest:
+ opposite
+  0 1 2 3 4 5
+0   g   f   e 
+1   d c   a   
+2       b     
+3 h   B C     
+4   A   G   D 
+5 E   F   H   
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:U b:U c:U d:U e:U f:U g:U h:U
+taken own items:
+taken opposite player's items:
+escaped own player's items:
+escaped opposite player's items:
+MOV?14B23R33R54R05R25B34B44B41u22u21u11u50u30u10u03u
+MOV?14B23R33R54R05R25B34B44B41u22u21u11u50u30u10u03u
+rest:
+waitBoardInfo:MOV?14B23R33R54R05R25B34B44B41u22u21u11u50u30u10u03u
+ opposite
+  0 1 2 3 4 5
+0   g   f   e 
+1   d c   a   
+2     b       
+3 h   B C     
+4   A   G H D 
+5 E   F       
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:U b:U c:U d:U e:U f:U g:U h:U
+taken own items:
+taken opposite player's items:
+escaped own player's items:
+escaped opposite player's items:
+MOV:D,SOUTH
+
+OK 
+OK 
+rest:
+ opposite
+  0 1 2 3 4 5
+0   g   f   e 
+1   d c   a   
+2     b       
+3 h   B C     
+4   A   G H D 
+5 E   F       
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:U b:U c:U d:U e:U f:U g:U h:U
+taken own items:
+taken opposite player's items:
+escaped own player's items:
+escaped opposite player's items:
+MOV?14B23R33R55R05R25B34B44B41u22u21u11u50u30u00u03u
+MOV?14B23R33R55R05R25B34B44B41u22u21u11u50u30u00u03u
+rest:
+waitBoardInfo:MOV?14B23R33R55R05R25B34B44B41u22u21u11u50u30u00u03u
+ opposite
+  0 1 2 3 4 5
+0 g     f   e 
+1   d c   a   
+2     b       
+3 h   B C     
+4   A   G H   
+5 E   F     D 
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:U b:U c:U d:U e:U f:U g:U h:U
+taken own items:
+taken opposite player's items:
+escaped own player's items:
+escaped opposite player's items:
+MOV:A,EAST
+
+OK 
+OK 
+rest:
+ opposite
+  0 1 2 3 4 5
+0 g     f   e 
+1   d c   a   
+2     b       
+3 h   B C     
+4   A   G H   
+5 E   F     D 
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:U b:U c:U d:U e:U f:U g:U h:U
+taken own items:
+taken opposite player's items:
+escaped own player's items:
+escaped opposite player's items:
+MOV?24B23R33R55R05R25B34B44B41u22u31u11u50u30u00u03u
+MOV?24B23R33R55R05R25B34B44B41u22u31u11u50u30u00u03u
+rest:
+waitBoardInfo:MOV?24B23R33R55R05R25B34B44B41u22u31u11u50u30u00u03u
+ opposite
+  0 1 2 3 4 5
+0 g     f   e 
+1   d   c a   
+2     b       
+3 h   B C     
+4     A G H   
+5 E   F     D 
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:U b:U c:U d:U e:U f:U g:U h:U
+taken own items:
+taken opposite player's items:
+escaped own player's items:
+escaped opposite player's items:
+MOV:D,NORTH
+
+OK 
+OK 
+rest:
+ opposite
+  0 1 2 3 4 5
+0 g     f   e 
+1   d   c a   
+2     b       
+3 h   B C     
+4     A G H   
+5 E   F     D 
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:U b:U c:U d:U e:U f:U g:U h:U
+taken own items:
+taken opposite player's items:
+escaped own player's items:
+escaped opposite player's items:
+MOV?24B23R33R54R05R25B34B44B41u32u31u11u50u30u00u03u
+MOV?24B23R33R54R05R25B34B44B41u32u31u11u50u30u00u03u
+rest:
+waitBoardInfo:MOV?24B23R33R54R05R25B34B44B41u32u31u11u50u30u00u03u
+ opposite
+  0 1 2 3 4 5
+0 g     f   e 
+1   d   c a   
+2       b     
+3 h   B C     
+4     A G H D 
+5 E   F       
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:U b:U c:U d:U e:U f:U g:U h:U
+taken own items:
+taken opposite player's items:
+escaped own player's items:
+escaped opposite player's items:
+MOV:D,SOUTH
+
+OK 
+OK 
+rest:
+ opposite
+  0 1 2 3 4 5
+0 g     f   e 
+1   d   c a   
+2       b     
+3 h   B C     
+4     A G H D 
+5 E   F       
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:U b:U c:U d:U e:U f:U g:U h:U
+taken own items:
+taken opposite player's items:
+escaped own player's items:
+escaped opposite player's items:
+MOV?24B23R33R55R05R25B34B44B41u22u31u11u50u30u00u03u
+MOV?24B23R33R55R05R25B34B44B41u22u31u11u50u30u00u03u
+rest:
+waitBoardInfo:MOV?24B23R33R55R05R25B34B44B41u22u31u11u50u30u00u03u
+ opposite
+  0 1 2 3 4 5
+0 g     f   e 
+1   d   c a   
+2     b       
+3 h   B C     
+4     A G H   
+5 E   F     D 
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:U b:U c:U d:U e:U f:U g:U h:U
+taken own items:
+taken opposite player's items:
+escaped own player's items:
+escaped opposite player's items:
+MOV:D,WEST
+
+OK 
+OK 
+rest:
+ opposite
+  0 1 2 3 4 5
+0 g     f   e 
+1   d   c a   
+2     b       
+3 h   B C     
+4     A G H   
+5 E   F     D 
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:U b:U c:U d:U e:U f:U g:U h:U
+taken own items:
+taken opposite player's items:
+escaped own player's items:
+escaped opposite player's items:
+MOV?24B23R33R45R05R25B34B44B41u32u31u11u50u30u00u03u
+MOV?24B23R33R45R05R25B34B44B41u32u31u11u50u30u00u03u
+rest:
+waitBoardInfo:MOV?24B23R33R45R05R25B34B44B41u32u31u11u50u30u00u03u
+ opposite
+  0 1 2 3 4 5
+0 g     f   e 
+1   d   c a   
+2       b     
+3 h   B C     
+4     A G H   
+5 E   F   D   
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:U b:U c:U d:U e:U f:U g:U h:U
+taken own items:
+taken opposite player's items:
+escaped own player's items:
+escaped opposite player's items:
+MOV:D,EAST
+
+OK 
+OK 
+rest:
+ opposite
+  0 1 2 3 4 5
+0 g     f   e 
+1   d   c a   
+2       b     
+3 h   B C     
+4     A G H   
+5 E   F   D   
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:U b:U c:U d:U e:U f:U g:U h:U
+taken own items:
+taken opposite player's items:
+escaped own player's items:
+escaped opposite player's items:
+MOV?24B23R33R55R05R25B34B44B41u22u31u11u50u30u00u03u
+MOV?24B23R33R55R05R25B34B44B41u22u31u11u50u30u00u03u
+rest:
+waitBoardInfo:MOV?24B23R33R55R05R25B34B44B41u22u31u11u50u30u00u03u
+ opposite
+  0 1 2 3 4 5
+0 g     f   e 
+1   d   c a   
+2     b       
+3 h   B C     
+4     A G H   
+5 E   F     D 
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:U b:U c:U d:U e:U f:U g:U h:U
+taken own items:
+taken opposite player's items:
+escaped own player's items:
+escaped opposite player's items:
+MOV:D,NORTH
+
+OK 
+OK 
+rest:
+ opposite
+  0 1 2 3 4 5
+0 g     f   e 
+1   d   c a   
+2     b       
+3 h   B C     
+4     A G H   
+5 E   F     D 
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:U b:U c:U d:U e:U f:U g:U h:U
+taken own items:
+taken opposite player's items:
+escaped own player's items:
+escaped opposite player's items:
+MOV?24B23R33R54R05R25B34B44B41u32u31u11u50u30u00u03u
+MOV?24B23R33R54R05R25B34B44B41u32u31u11u50u30u00u03u
+rest:
+waitBoardInfo:MOV?24B23R33R54R05R25B34B44B41u32u31u11u50u30u00u03u
+ opposite
+  0 1 2 3 4 5
+0 g     f   e 
+1   d   c a   
+2       b     
+3 h   B C     
+4     A G H D 
+5 E   F       
+ own side
+own items: A:B B:R C:R D:R E:R F:B G:B H:B
+opposite player's items: a:U b:U c:U d:U e:U f:U g:U h:U
+taken own items:
+taken opposite player's items:
+escaped own player's items:
+escaped opposite player's items:
+MOV:D,SOUTH
+
+
+# 1 9 48 87 126 165 204 243 282 321 360 399 438 477 516 555 594 633 672 711 750 #
+
+###
+Account: a21
+Mode: TCP
+Path: C:\Program Files\Java\jre1.8.0_461\bin\java.exe
+Arg: -jar C:\Users\perco\OneDrive\ÉhÉLÉÖÉÅÉìÉg\kochi-techlesson\GST_windows_20250524_5_4_3\windows\sample_code\sample_code\TCP\src\AlphaBeta.jar
+Name: 
+Version: 
+###

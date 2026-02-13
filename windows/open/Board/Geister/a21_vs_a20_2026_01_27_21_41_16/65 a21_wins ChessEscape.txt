@@ -1,0 +1,363 @@
+INITIAL
+* 9:47pm Jan 27, 2026
+* a21 vs a20
+* 4 4 4 4
+* - b b b r -
+* - r r r b -
+* - - - - - -
+* - - - - - -
+* - B R R R -
+* - R B B B -
+* time 0
+* 1. A,WEST D,EAST
+* 2. H,EAST A,WEST
+* 3. A,NORTH H,NORTH
+* 4. G,EAST A,SOUTH
+* 5. H,NORTH B,WEST
+* 6. G,EAST F,NORTH
+* 7. H,NORTH D,SOUTH
+* 8. G,NORTH F,SOUTH
+* 9. H,NORTH F,NORTH
+* 10. A,NORTH F,NORTH
+* 11. E,WEST D,NORTH
+* 12. A,NORTH F,WEST
+* 13. A,NORTH E,EAST
+* 14. A,NORTH
+* ChessEscape a21 wins 1.000000,0.000000
+* Comment 0 0
+0. 1769518072682
+1. 1769518072682
+2. 1769518072693
+3. 1769518072715
+4. 1769518072719
+5. 1769518072733
+6. 1769518072739
+7. 1769518072756
+8. 1769518072763
+9. 1769518072776
+10. 1769518072783
+11. 1769518072795
+12. 1769518072802
+13. 1769518072815
+14. 1769518072822
+15. 1769518072834
+16. 1769518072846
+17. 1769518072857
+18. 1769518072863
+19. 1769518072879
+20. 1769518072885
+21. 1769518072910
+22. 1769518072916
+23. 1769518072931
+24. 1769518072938
+25. 1769518072953
+26. 1769518072962
+27. 1769518072969
+0. 0
+1. 0
+2. 0
+3. 0
+4. 0
+5. 0
+6. 0
+7. 0
+8. 0
+9. 0
+10. 0
+11. 0
+12. 0
+13. 0
+14. 0
+15. 0
+16. 0
+17. 0
+18. 0
+19. 0
+20. 0
+21. 0
+22. 1
+23. 0
+24. 0
+25. 0
+26. 0
+
+# 1 8 18 37 56 75 94 113 132 151 170 189 208 227 246 #
+SET?
+SET?
+rest:
+SET:BCDE
+
+OK 
+OK 
+rest:
+MOV?14B24R34R44R15R25B35B45B41u31u21u11u40u30u20u10u
+MOV?14B24R34R44R15R25B35B45B41u31u21u11u40u30u20u10u
+rest:
+waitBoardInfo:MOV?14B24R34R44R15R25B35B45B41u31u21u11u40u30u20u10u
+2311
+MOV:A,WEST
+
+OK 
+OK 
+rest:
+MOV?04B24R34R44R15R25B35B45B41u31u21u01u40u30u20u10u
+MOV?04B24R34R44R15R25B35B45B41u31u21u01u40u30u20u10u
+rest:
+waitBoardInfo:MOV?04B24R34R44R15R25B35B45B41u31u21u01u40u30u20u10u
+=== Redness Debug Board ===
+   0      1      2      3      4      5
+0   .       -680    -85    -85   -680   .     
+1   -323   .        -85    -85   -680   .     
+2   .       .       .       .       .       .     
+3   .       .       .       .       .       .     
+4   B       .       R       R       R       .     
+5   .       R       B       B       B       .     
+===========================
+6438
+MOV:H,EAST
+
+OK 
+OK 
+rest:
+MOV?04B24R34R44R15R25B35B55B51u31u21u01u40u30u20u10u
+MOV?04B24R34R44R15R25B35B55B51u31u21u01u40u30u20u10u
+rest:
+waitBoardInfo:MOV?04B24R34R44R15R25B35B55B51u31u21u01u40u30u20u10u
+=== Redness Debug Board ===
+   0      1      2      3      4      5
+0   .       -680    -72    -72   -680   .     
+1   -680   .        -72    -72   .       -323 
+2   .       .       .       .       .       .     
+3   .       .       .       .       .       .     
+4   B       .       R       R       R       .     
+5   .       R       B       B       .       B     
+===========================
+12758
+MOV:A,NORTH
+
+OK 
+OK 
+rest:
+MOV?03B24R34R44R15R25B35B55B51u31u21u01u40u30u20u11u
+MOV?03B24R34R44R15R25B35B55B51u31u21u01u40u30u20u11u
+rest:
+waitBoardInfo:MOV?03B24R34R44R15R25B35B55B51u31u21u01u40u30u20u11u
+=== Redness Debug Board ===
+   0      1      2      3      4      5
+0   .       .        -61    -61   -680   .     
+1   -680   -578    -61    -61   .       -680 
+2   .       .       .       .       .       .     
+3   B       .       .       .       .       .     
+4   .       .       R       R       R       .     
+5   .       R       B       B       .       B     
+===========================
+25645
+MOV:G,EAST
+
+OK 
+OK 
+rest:
+MOV?03B24R34R44R15R25B45B55B50u31u21u01u40u30u20u11u
+MOV?03B24R34R44R15R25B45B55B50u31u21u01u40u30u20u11u
+rest:
+waitBoardInfo:MOV?03B24R34R44R15R25B45B55B50u31u21u01u40u30u20u11u
+=== Redness Debug Board ===
+   0      1      2      3      4      5
+0   .       .        -52    -52   -680   -425 
+1   -680   -680    -52    -52   .       .     
+2   .       .       .       .       .       .     
+3   B       .       .       .       .       .     
+4   .       .       R       R       R       .     
+5   .       R       B       .       B       B     
+===========================
+35936
+MOV:H,NORTH
+
+OK 
+OK 
+rest:
+MOV?03B24R34R44R15R25B45B54B50u41u21u01u40u30u20u11u
+MOV?03B24R34R44R15R25B45B54B50u41u21u01u40u30u20u11u
+rest:
+waitBoardInfo:MOV?03B24R34R44R15R25B45B54B50u41u21u01u40u30u20u11u
+=== Redness Debug Board ===
+   0      1      2      3      4      5
+0   .       .        -44    -44   -680   -680 
+1   -680   -680    -44   .       -323   .     
+2   .       .       .       .       .       .     
+3   B       .       .       .       .       .     
+4   .       .       R       R       R       B     
+5   .       R       B       .       B       .     
+===========================
+47940
+MOV:G,EAST
+
+OK 
+OK 
+rest:
+MOV?03B24R34R44R15R25B55B54B50u41u21u01u40u31u20u11u
+MOV?03B24R34R44R15R25B55B54B50u41u21u01u40u31u20u11u
+rest:
+waitBoardInfo:MOV?03B24R34R44R15R25B55B54B50u41u21u01u40u31u20u11u
+=== Redness Debug Board ===
+   0      1      2      3      4      5
+0   .       .        -38   .       -680   -680 
+1   -680   -680    -38     64   -680   .     
+2   .       .       .       .       .       .     
+3   B       .       .       .       .       .     
+4   .       .       R       R       R       B     
+5   .       R       B       .       .       B     
+===========================
+60354
+MOV:H,NORTH
+
+OK 
+OK 
+rest:
+MOV?03B24R34R44R15R25B55B53B50u41u21u00u40u31u20u11u
+MOV?03B24R34R44R15R25B55B53B50u41u21u00u40u31u20u11u
+rest:
+waitBoardInfo:MOV?03B24R34R44R15R25B55B53B50u41u21u00u40u31u20u11u
+=== Redness Debug Board ===
+   0      1      2      3      4      5
+0   -425   .        -32   .       -680   -680 
+1   .       -680    -32     55   -680   .     
+2   .       .       .       .       .       .     
+3   B       .       .       .       .       B     
+4   .       .       R       R       R       .     
+5   .       R       B       .       .       B     
+===========================
+70232
+MOV:G,NORTH
+
+OK 
+OK 
+rest:
+MOV?03B24R34R44R15R25B54B53B50u41u21u00u40u30u20u11u
+MOV?03B24R34R44R15R25B54B53B50u41u21u00u40u30u20u11u
+rest:
+waitBoardInfo:MOV?03B24R34R44R15R25B54B53B50u41u21u00u40u30u20u11u
+=== Redness Debug Board ===
+   0      1      2      3      4      5
+0   -680   .        -27    -27   -680   -680 
+1   .       -680    -27   .       -680   .     
+2   .       .       .       .       .       .     
+3   B       .       .       .       .       B     
+4   .       .       R       R       R       B     
+5   .       R       B       .       .       .     
+===========================
+79009
+MOV:H,NORTH
+
+OK 
+OK 
+rest:
+MOV?03B24R34R44R15R25B54B52B50u41u21u00u40u31u20u11u
+MOV?03B24R34R44R15R25B54B52B50u41u21u00u40u31u20u11u
+rest:
+waitBoardInfo:MOV?03B24R34R44R15R25B54B52B50u41u21u00u40u31u20u11u
+=== Redness Debug Board ===
+   0      1      2      3      4      5
+0   -680   .        -23   .       -680   -680 
+1   .       -680    -23    141   -680   .     
+2   .       .       .       .       .       B     
+3   B       .       .       .       .       .     
+4   .       .       R       R       R       B     
+5   .       R       B       .       .       .     
+===========================
+93311
+MOV:A,NORTH
+
+OK 
+OK 
+rest:
+MOV?02B24R34R44R15R25B54B52B50u41u21u00u40u32u20u11u
+MOV?02B24R34R44R15R25B54B52B50u41u21u00u40u32u20u11u
+rest:
+waitBoardInfo:MOV?02B24R34R44R15R25B54B52B50u41u21u00u40u32u20u11u
+=== Redness Debug Board ===
+   0      1      2      3      4      5
+0   -680   .        -20   .       -680   -680 
+1   .       -680    -20   .       -680   .     
+2   B       .       .        102   .       B     
+3   .       .       .       .       .       .     
+4   .       .       R       R       R       B     
+5   .       R       B       .       .       .     
+===========================
+163257
+MOV:E,WEST
+
+OK 
+OK 
+rest:
+MOV?02B24R34R44R05R25B54B52B50u41u21u01u40u32u20u11u
+MOV?02B24R34R44R05R25B54B52B50u41u21u01u40u32u20u11u
+rest:
+waitBoardInfo:MOV?02B24R34R44R05R25B54B52B50u41u21u01u40u32u20u11u
+=== Redness Debug Board ===
+   0      1      2      3      4      5
+0   .       .        -17   .       -680   -680 
+1   -578   -680    -17   .       -680   .     
+2   B       .       .         87   .       B     
+3   .       .       .       .       .       .     
+4   .       .       R       R       R       B     
+5   R       .       B       .       .       .     
+===========================
+182346
+MOV:A,NORTH
+
+OKR
+OKR
+rest:
+MOV?01B24R34R44R05R25B54B52B50u41u21u99r40u42u20u11u
+MOV?01B24R34R44R05R25B54B52B50u41u21u99r40u42u20u11u
+rest:
+waitBoardInfo:MOV?01B24R34R44R05R25B54B52B50u41u21u99r40u42u20u11u
+=== Redness Debug Board ===
+   0      1      2      3      4      5
+0   .       .        -14   .       -680   -680 
+1   B       -680    -14   .       -680   .     
+2   .       .       .       .        102   B     
+3   .       .       .       .       .       .     
+4   .       .       R       R       R       B     
+5   R       .       B       .       .       .     
+===========================
+189245
+MOV:A,NORTH
+
+OK 
+OK 
+rest:
+MOV?00B24R34R44R05R25B54B52B50u41u21u99r30u42u20u11u
+MOV?00B24R34R44R05R25B54B52B50u41u21u99r30u42u20u11u
+rest:
+waitBoardInfo:MOV?00B24R34R44R05R25B54B52B50u41u21u99r30u42u20u11u
+=== Redness Debug Board ===
+   0      1      2      3      4      5
+0   B       .        -12     90   .       -680 
+1   .       -680    -12   .       -680   .     
+2   .       .       .       .         87   B     
+3   .       .       .       .       .       .     
+4   .       .       R       R       R       B     
+5   R       .       B       .       .       .     
+===========================
+MOV:A,NORTH
+
+OK 
+OK 
+rest:
+WON:00B24R34R44R05R25B54B52B50u41u21u99r30u42u20u11u
+WON:00B24R34R44R05R25B54B52B50u41u21u99r30u42u20u11u
+rest:
+waitBoardInfo:WON:00B24R34R44R05R25B54B52B50u41u21u99r30u42u20u11u
+
+# 1 8 18 37 56 75 94 113 132 151 170 189 208 227 246 #
+
+###
+Account: a21
+Mode: TCP
+Path: C:\Program Files\Java\jre1.8.0_461\bin\java.exe
+Arg: -jar C:\Users\perco\OneDrive\ÉhÉLÉÖÉÅÉìÉg\kochi-techlesson\GST_windows_20250524_5_4_3\windows\sample_code\sample_code\TCP\src\Sample.jar
+Name: 
+Version: 
+###
